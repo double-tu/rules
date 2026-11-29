@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T03:53:37Z",
+  "generated_at": "2026-11-29T04:02:25Z",
   "categories": {
     "adblock": {
       "entries": 8343,
@@ -240,10 +240,10 @@
       "origin": "auto"
     },
     "proxy-global": {
-      "entries": 32385,
+      "entries": 32407,
       "by_kind": {
-        "DOMAIN-SUFFIX": 31078,
-        "DOMAIN": 802,
+        "DOMAIN-SUFFIX": 31098,
+        "DOMAIN": 804,
         "DOMAIN-KEYWORD": 13,
         "USER-AGENT": 5,
         "IP-CIDR": 391,

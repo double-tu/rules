@@ -1252,6 +1252,7 @@ payload:
   - DOMAIN-SUFFIX,aiasahi.jp
   - DOMAIN-SUFFIX,aibaobei.me
   - DOMAIN-SUFFIX,aicoin.com
+  - DOMAIN-SUFFIX,aicu.cc
   - DOMAIN-SUFFIX,aidc.com.tw
   - DOMAIN-SUFFIX,aihub.top
   - DOMAIN-SUFFIX,aimei133.com
@@ -5390,6 +5391,7 @@ payload:
   - DOMAIN-SUFFIX,cachefly.com
   - DOMAIN-SUFFIX,cachefly.net
   - DOMAIN-SUFFIX,cachinese.com
+  - DOMAIN-SUFFIX,cachix.org
   - DOMAIN-SUFFIX,cacnw.com
   - DOMAIN-SUFFIX,cactusvpn.com
   - DOMAIN-SUFFIX,cad-mep.com
@@ -7141,6 +7143,7 @@ payload:
   - DOMAIN-SUFFIX,danlancare.com
   - DOMAIN-SUFFIX,danlanlove.cn
   - DOMAIN-SUFFIX,danlanlove.com
+  - DOMAIN-SUFFIX,danmakus.com
   - DOMAIN-SUFFIX,danmarkbeatsbydrdre.com
   - DOMAIN-SUFFIX,danmarner.com
   - DOMAIN-SUFFIX,danskpornofilm.com
@@ -9900,10 +9903,12 @@ payload:
   - DOMAIN-SUFFIX,fastlane.tools
   - DOMAIN-SUFFIX,fastly-analytics.com
   - DOMAIN-SUFFIX,fastly-edge.com
+  - DOMAIN-SUFFIX,fastly-insights.com
   - DOMAIN-SUFFIX,fastly-terrarium.com
   - DOMAIN-SUFFIX,fastly.com
   - DOMAIN-SUFFIX,fastly.io
   - DOMAIN-SUFFIX,fastly.net
+  - DOMAIN-SUFFIX,fastlydns.net
   - DOMAIN-SUFFIX,fastlylabs.com
   - DOMAIN-SUFFIX,fastlylb.net
   - DOMAIN-SUFFIX,fastmail.com
@@ -9977,6 +9982,7 @@ payload:
   - DOMAIN-SUFFIX,fc2web.com
   - DOMAIN-SUFFIX,fcacebook.com
   - DOMAIN-SUFFIX,fcaebook.com
+  - DOMAIN-SUFFIX,fce.gg
   - DOMAIN-SUFFIX,fcebook.com
   - DOMAIN-SUFFIX,fcebookk.com
   - DOMAIN-SUFFIX,fcfacebook.com
@@ -11311,6 +11317,7 @@ payload:
   - DOMAIN-SUFFIX,gemfire.net
   - DOMAIN-SUFFIX,gemfury.com
   - DOMAIN-SUFFIX,gemini.com
+  - DOMAIN-SUFFIX,gemma.ai
   - DOMAIN-SUFFIX,gen.lib.rus.ec
   - DOMAIN-SUFFIX,genbank.ru
   - DOMAIN-SUFFIX,gencraft.com
@@ -17386,6 +17393,7 @@ payload:
   - DOMAIN-SUFFIX,megacamz.com
   - DOMAIN-SUFFIX,megaeth.com
   - DOMAIN-SUFFIX,megafilmporno.com
+  - DOMAIN-SUFFIX,megafon.cloud
   - DOMAIN-SUFFIX,megafon.com
   - DOMAIN-SUFFIX,megafon.ru
   - DOMAIN-SUFFIX,megafonpro.ru
@@ -17393,6 +17401,7 @@ payload:
   - DOMAIN-SUFFIX,megalodon.jp
   - DOMAIN-SUFFIX,megamon.co.kr
   - DOMAIN-SUFFIX,megapay.nz
+  - DOMAIN-SUFFIX,megapbx.ru
   - DOMAIN-SUFFIX,megaphone.fm
   - DOMAIN-SUFFIX,megapornfreehd.com
   - DOMAIN-SUFFIX,megaporno.com.br
@@ -17401,6 +17410,7 @@ payload:
   - DOMAIN-SUFFIX,megarotic.com
   - DOMAIN-SUFFIX,megas4.com
   - DOMAIN-SUFFIX,megasrv.de
+  - DOMAIN-SUFFIX,megatech-it.ru
   - DOMAIN-SUFFIX,megatitsminka.com
   - DOMAIN-SUFFIX,megaup.net
   - DOMAIN-SUFFIX,megaupload.com
@@ -17514,6 +17524,7 @@ payload:
   - DOMAIN-SUFFIX,mgo.com
   - DOMAIN-SUFFIX,mgoon.com
   - DOMAIN-SUFFIX,mgstage.com
+  - DOMAIN-SUFFIX,mgts.ru
   - DOMAIN-SUFFIX,mh4u.org
   - DOMAIN-SUFFIX,mhcb.ru
   - DOMAIN-SUFFIX,mhcbr.ru
@@ -18136,6 +18147,7 @@ payload:
   - DOMAIN-SUFFIX,mobile01.com
   - DOMAIN-SUFFIX,mobilefacebook.com
   - DOMAIN-SUFFIX,mobileicq.com
+  - DOMAIN-SUFFIX,mobileid.ru
   - DOMAIN-SUFFIX,mobileinternational.com
   - DOMAIN-SUFFIX,mobilelive-hamivideo.cdn.hinet.net
   - DOMAIN-SUFFIX,mobilemarketo.com
@@ -18581,6 +18593,7 @@ payload:
   - DOMAIN-SUFFIX,mullvad.net
   - DOMAIN-SUFFIX,mult34.com
   - DOMAIN-SUFFIX,multicurrencycashpassport.com
+  - DOMAIN-SUFFIX,multifon.ru
   - DOMAIN-SUFFIX,multiplay.cn
   - DOMAIN-SUFFIX,multiply.com
   - DOMAIN-SUFFIX,multiplydiversity.com
@@ -20042,6 +20055,7 @@ payload:
   - DOMAIN-SUFFIX,o3t.ru
   - DOMAIN-SUFFIX,o3team.ru
   - DOMAIN-SUFFIX,o50.jp
+  - DOMAIN-SUFFIX,o7.com
   - DOMAIN-SUFFIX,oaistatic.com
   - DOMAIN-SUFFIX,oaistatsig.com
   - DOMAIN-SUFFIX,oaiusercontent.com
@@ -20281,6 +20295,7 @@ payload:
   - DOMAIN-SUFFIX,onion.ly
   - DOMAIN-SUFFIX,onionshare.org
   - DOMAIN-SUFFIX,onkakao.net
+  - DOMAIN-SUFFIX,onlime.ru
   - DOMAIN-SUFFIX,online-deals.net
   - DOMAIN-SUFFIX,online-instagram.com
   - DOMAIN-SUFFIX,online.recoveryversion.org
@@ -23028,6 +23043,7 @@ payload:
   - DOMAIN-SUFFIX,roshy.tv
   - DOMAIN-SUFFIX,rossiyasegodnya.com
   - DOMAIN-SUFFIX,rostaxi.org
+  - DOMAIN-SUFFIX,rostelecom-rb.ru
   - DOMAIN-SUFFIX,rostelecom.ru
   - DOMAIN-SUFFIX,rotten.com
   - DOMAIN-SUFFIX,rottentomatoes.com
@@ -24787,6 +24803,7 @@ payload:
   - DOMAIN-SUFFIX,soylentnews.org
   - DOMAIN-SUFFIX,sp.cool
   - DOMAIN-SUFFIX,spacebattles.com
+  - DOMAIN-SUFFIX,spacedesk.net
   - DOMAIN-SUFFIX,spaceexplored.com
   - DOMAIN-SUFFIX,spaceforce.mil
   - DOMAIN-SUFFIX,spacely.com.au
@@ -24817,6 +24834,7 @@ payload:
   - DOMAIN-SUFFIX,spb.com
   - DOMAIN-SUFFIX,spbexchange.ru
   - DOMAIN-SUFFIX,spcc-sp.com
+  - DOMAIN-SUFFIX,spd-mgts.ru
   - DOMAIN-SUFFIX,speakerdeck.com
   - DOMAIN-SUFFIX,spearhead.kr
   - DOMAIN-SUFFIX,spec.org
@@ -28150,6 +28168,7 @@ payload:
   - DOMAIN-SUFFIX,vivaldi.com
   - DOMAIN-SUFFIX,vivatube.com
   - DOMAIN-SUFFIX,vivaxnxx.com
+  - DOMAIN-SUFFIX,vivox.com
   - DOMAIN-SUFFIX,vivthomas.com
   - DOMAIN-SUFFIX,vixen.com
   - DOMAIN-SUFFIX,vixengroup.com
@@ -29715,6 +29734,7 @@ payload:
   - DOMAIN-SUFFIX,xn--d1abkf4ap.fun
   - DOMAIN-SUFFIX,xn--d1acpjx3f.xn--p1ai
   - DOMAIN-SUFFIX,xn--d4ty0ojsqzfd.com
+  - DOMAIN-SUFFIX,xn--e1aapchhekkk.xn--p1ai
   - DOMAIN-SUFFIX,xn--e1adjldbbpv.xn--90ais
   - DOMAIN-SUFFIX,xn--e1aigb.xn--p1ai
   - DOMAIN-SUFFIX,xn--fiq80y.hk
@@ -31143,6 +31163,7 @@ payload:
   - DOMAIN,assets.ppy.sh
   - DOMAIN,audio-ak-spotify-com.akamaized.net
   - DOMAIN,audio4-ak-spotify-com.akamaized.net
+  - DOMAIN,aurora-customization-usw2.lithium.com
   - DOMAIN,avatargarenanow-a.akamaihd.net
   - DOMAIN,az764295.vo.msecnd.net
   - DOMAIN,azure.microsoft.com
@@ -31192,6 +31213,7 @@ payload:
   - DOMAIN,copilot-telemetry.githubusercontent.com
   - DOMAIN,copilot-workspace.githubnext.com
   - DOMAIN,copilotprodattachments.blob.core.windows.net
+  - DOMAIN,courses.myecnu.org
   - DOMAIN,crl.microsoft.com
   - DOMAIN,crl.versign.net
   - DOMAIN,csis-prod.s3.amazonaws.com

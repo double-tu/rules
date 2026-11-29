@@ -570,7 +570,7 @@
       "status": "ok",
       "via": "direct",
       "bytes": 315089,
-      "ms": 126,
+      "ms": 665,
       "format": "egern",
       "parsed": 17451
     },
@@ -578,10 +578,10 @@
       "url": "https://raw.githubusercontent.com/Loyalsoldier/surge-rules/release/ruleset/proxy.txt",
       "status": "ok",
       "via": "direct",
-      "bytes": 781079,
-      "ms": 173,
+      "bytes": 781680,
+      "ms": 393,
       "format": "surge",
-      "parsed": 27271
+      "parsed": 27293
     }
   ],
   "adblock": [
@@ -639,7 +639,7 @@
       "status": "ok",
       "via": "direct",
       "bytes": 3262452,
-      "ms": 482,
+      "ms": 450,
       "format": "surge",
       "parsed": 123112
     },
@@ -648,7 +648,7 @@
       "status": "ok",
       "via": "direct",
       "bytes": 2936632,
-      "ms": 238,
+      "ms": 232,
       "format": "surge",
       "parsed": 110250
     },
@@ -657,7 +657,7 @@
       "status": "ok",
       "via": "direct",
       "bytes": 823,
-      "ms": 166,
+      "ms": 136,
       "format": "egern",
       "parsed": 34
     }

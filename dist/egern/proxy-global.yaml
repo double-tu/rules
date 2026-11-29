@@ -1253,6 +1253,7 @@ domain_suffix_set:
   - aiasahi.jp
   - aibaobei.me
   - aicoin.com
+  - aicu.cc
   - aidc.com.tw
   - aihub.top
   - aimei133.com
@@ -5391,6 +5392,7 @@ domain_suffix_set:
   - cachefly.com
   - cachefly.net
   - cachinese.com
+  - cachix.org
   - cacnw.com
   - cactusvpn.com
   - cad-mep.com
@@ -7142,6 +7144,7 @@ domain_suffix_set:
   - danlancare.com
   - danlanlove.cn
   - danlanlove.com
+  - danmakus.com
   - danmarkbeatsbydrdre.com
   - danmarner.com
   - danskpornofilm.com
@@ -9901,10 +9904,12 @@ domain_suffix_set:
   - fastlane.tools
   - fastly-analytics.com
   - fastly-edge.com
+  - fastly-insights.com
   - fastly-terrarium.com
   - fastly.com
   - fastly.io
   - fastly.net
+  - fastlydns.net
   - fastlylabs.com
   - fastlylb.net
   - fastmail.com
@@ -9978,6 +9983,7 @@ domain_suffix_set:
   - fc2web.com
   - fcacebook.com
   - fcaebook.com
+  - fce.gg
   - fcebook.com
   - fcebookk.com
   - fcfacebook.com
@@ -11312,6 +11318,7 @@ domain_suffix_set:
   - gemfire.net
   - gemfury.com
   - gemini.com
+  - gemma.ai
   - gen.lib.rus.ec
   - genbank.ru
   - gencraft.com
@@ -17387,6 +17394,7 @@ domain_suffix_set:
   - megacamz.com
   - megaeth.com
   - megafilmporno.com
+  - megafon.cloud
   - megafon.com
   - megafon.ru
   - megafonpro.ru
@@ -17394,6 +17402,7 @@ domain_suffix_set:
   - megalodon.jp
   - megamon.co.kr
   - megapay.nz
+  - megapbx.ru
   - megaphone.fm
   - megapornfreehd.com
   - megaporno.com.br
@@ -17402,6 +17411,7 @@ domain_suffix_set:
   - megarotic.com
   - megas4.com
   - megasrv.de
+  - megatech-it.ru
   - megatitsminka.com
   - megaup.net
   - megaupload.com
@@ -17515,6 +17525,7 @@ domain_suffix_set:
   - mgo.com
   - mgoon.com
   - mgstage.com
+  - mgts.ru
   - mh4u.org
   - mhcb.ru
   - mhcbr.ru
@@ -18137,6 +18148,7 @@ domain_suffix_set:
   - mobile01.com
   - mobilefacebook.com
   - mobileicq.com
+  - mobileid.ru
   - mobileinternational.com
   - mobilelive-hamivideo.cdn.hinet.net
   - mobilemarketo.com
@@ -18582,6 +18594,7 @@ domain_suffix_set:
   - mullvad.net
   - mult34.com
   - multicurrencycashpassport.com
+  - multifon.ru
   - multiplay.cn
   - multiply.com
   - multiplydiversity.com
@@ -20043,6 +20056,7 @@ domain_suffix_set:
   - o3t.ru
   - o3team.ru
   - o50.jp
+  - o7.com
   - oaistatic.com
   - oaistatsig.com
   - oaiusercontent.com
@@ -20282,6 +20296,7 @@ domain_suffix_set:
   - onion.ly
   - onionshare.org
   - onkakao.net
+  - onlime.ru
   - online-deals.net
   - online-instagram.com
   - online.recoveryversion.org
@@ -23029,6 +23044,7 @@ domain_suffix_set:
   - roshy.tv
   - rossiyasegodnya.com
   - rostaxi.org
+  - rostelecom-rb.ru
   - rostelecom.ru
   - rotten.com
   - rottentomatoes.com
@@ -24788,6 +24804,7 @@ domain_suffix_set:
   - soylentnews.org
   - sp.cool
   - spacebattles.com
+  - spacedesk.net
   - spaceexplored.com
   - spaceforce.mil
   - spacely.com.au
@@ -24818,6 +24835,7 @@ domain_suffix_set:
   - spb.com
   - spbexchange.ru
   - spcc-sp.com
+  - spd-mgts.ru
   - speakerdeck.com
   - spearhead.kr
   - spec.org
@@ -28151,6 +28169,7 @@ domain_suffix_set:
   - vivaldi.com
   - vivatube.com
   - vivaxnxx.com
+  - vivox.com
   - vivthomas.com
   - vixen.com
   - vixengroup.com
@@ -29716,6 +29735,7 @@ domain_suffix_set:
   - xn--d1abkf4ap.fun
   - xn--d1acpjx3f.xn--p1ai
   - xn--d4ty0ojsqzfd.com
+  - xn--e1aapchhekkk.xn--p1ai
   - xn--e1adjldbbpv.xn--90ais
   - xn--e1aigb.xn--p1ai
   - xn--fiq80y.hk
@@ -31146,6 +31166,7 @@ domain_set:
   - assets.ppy.sh
   - audio-ak-spotify-com.akamaized.net
   - audio4-ak-spotify-com.akamaized.net
+  - aurora-customization-usw2.lithium.com
   - avatargarenanow-a.akamaihd.net
   - az764295.vo.msecnd.net
   - azure.microsoft.com
@@ -31195,6 +31216,7 @@ domain_set:
   - copilot-telemetry.githubusercontent.com
   - copilot-workspace.githubnext.com
   - copilotprodattachments.blob.core.windows.net
+  - courses.myecnu.org
   - crl.microsoft.com
   - crl.versign.net
   - csis-prod.s3.amazonaws.com
