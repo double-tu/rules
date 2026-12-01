@@ -128,6 +128,7 @@ HOST-SUFFIX,grok.com
 HOST-SUFFIX,grok.x.com
 HOST-SUFFIX,grokbot.com
 HOST-SUFFIX,grokipedia.com
+HOST-SUFFIX,grokusercontent.com
 HOST-SUFFIX,groq.com
 HOST-SUFFIX,h2o.ai
 HOST-SUFFIX,hermes-agent.nousresearch.com
@@ -234,6 +235,7 @@ HOST-SUFFIX,sillylittleguy.org
 HOST-SUFFIX,smoot.apple.com
 HOST-SUFFIX,sora.com
 HOST-SUFFIX,sourcegraph.com
+HOST-SUFFIX,spacexsi.com
 HOST-SUFFIX,spicywriter.com
 HOST-SUFFIX,sso.amazonaws.com
 HOST-SUFFIX,stability.ai
