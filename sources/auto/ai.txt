@@ -1,5 +1,5 @@
 # AI 服务（VPSDance / Repcz / QuixoticHeart / blackmatrix7）
-# auto: 7 成功 / 0 走缓存 / 0 失败，去重后如下
+# auto: 6 成功 / 0 走缓存 / 0 失败，去重后如下
 # 由 scripts/collect.py 生成，勿手改（改 upstreams.yml）
 
 DOMAIN-SUFFIX,abtestvm-sg.bytedance.com
@@ -7,12 +7,7 @@ DOMAIN-SUFFIX,agentclientprotocol.com
 DOMAIN-SUFFIX,ai.azure.com
 DOMAIN-SUFFIX,ai.cloudflare.com
 DOMAIN-SUFFIX,ai.com
-DOMAIN-SUFFIX,ai.google.dev
 DOMAIN-SUFFIX,ai.studio
-DOMAIN-SUFFIX,aicode.googleapis.com
-DOMAIN-SUFFIX,aida.googleapis.com
-DOMAIN-SUFFIX,aisandbox-pa.googleapis.com
-DOMAIN-SUFFIX,aistudio.google.com
 DOMAIN-SUFFIX,algolia.net
 DOMAIN-SUFFIX,ampcode.com
 DOMAIN-SUFFIX,ampworkers.com
@@ -21,13 +16,10 @@ DOMAIN-SUFFIX,anthropic.com
 DOMAIN-SUFFIX,anthropic.com.cn
 DOMAIN-SUFFIX,anthropic.team
 DOMAIN-SUFFIX,antigravity-unleash.goog
-DOMAIN-SUFFIX,antigravity.google
-DOMAIN-SUFFIX,antigravity.google.com
 DOMAIN-SUFFIX,antspace.dev
 DOMAIN-SUFFIX,anythingllm.com
 DOMAIN-SUFFIX,api.microsoftapp.net
 DOMAIN-SUFFIX,api.statsig.com
-DOMAIN-SUFFIX,apis.google.com
 DOMAIN-SUFFIX,apps.mzstatic.com
 DOMAIN-SUFFIX,arena.ai
 DOMAIN-SUFFIX,artificialanalysis.ai
@@ -37,7 +29,6 @@ DOMAIN-SUFFIX,auth0.com
 DOMAIN-SUFFIX,aws.dev
 DOMAIN-SUFFIX,awsapps.com
 DOMAIN-SUFFIX,awsstatic.com
-DOMAIN-SUFFIX,bard.google.com
 DOMAIN-SUFFIX,bfl.ai
 DOMAIN-SUFFIX,bing-shopping.microsoft-falcon.io
 DOMAIN-SUFFIX,bolt.new
@@ -73,7 +64,6 @@ DOMAIN-SUFFIX,clawhub.ai
 DOMAIN-SUFFIX,client-api.arkoselabs.com
 DOMAIN-SUFFIX,cline.bot
 DOMAIN-SUFFIX,clipdrop.co
-DOMAIN-SUFFIX,cloudcode-pa.googleapis.com
 DOMAIN-SUFFIX,codeium.com
 DOMAIN-SUFFIX,codeiumdata.com
 DOMAIN-SUFFIX,coderabbit.ai
@@ -101,8 +91,6 @@ DOMAIN-SUFFIX,cursor.sh
 DOMAIN-SUFFIX,cursorapi.com
 DOMAIN-SUFFIX,cursorvm.com
 DOMAIN-SUFFIX,deepinfra.com
-DOMAIN-SUFFIX,deepmind.com
-DOMAIN-SUFFIX,deepmind.google
 DOMAIN-SUFFIX,deepwiki.com
 DOMAIN-SUFFIX,deepwiki.org
 DOMAIN-SUFFIX,descript.com
@@ -127,19 +115,11 @@ DOMAIN-SUFFIX,featuregates.org
 DOMAIN-SUFFIX,firefly.adobe.com
 DOMAIN-SUFFIX,firefly.adobe.io
 DOMAIN-SUFFIX,fireworks.ai
-DOMAIN-SUFFIX,flow.google
-DOMAIN-SUFFIX,flow.google.com
 DOMAIN-SUFFIX,g.ai
 DOMAIN-SUFFIX,gamma.app
 DOMAIN-SUFFIX,gateway.ai.cloudflare.com
 DOMAIN-SUFFIX,gateway.icloud.com
-DOMAIN-SUFFIX,geller-pa.googleapis.com
-DOMAIN-SUFFIX,gemini.google
-DOMAIN-SUFFIX,gemini.google.com
-DOMAIN-SUFFIX,gemini.gstatic.com
 DOMAIN-SUFFIX,gemma.ai
-DOMAIN-SUFFIX,generativeai.google
-DOMAIN-SUFFIX,generativelanguage.googleapis.com
 DOMAIN-SUFFIX,genspark.ai
 DOMAIN-SUFFIX,githubcopilot.com
 DOMAIN-SUFFIX,grammarly.com
@@ -149,7 +129,6 @@ DOMAIN-SUFFIX,grok.com
 DOMAIN-SUFFIX,grok.x.com
 DOMAIN-SUFFIX,grokbot.com
 DOMAIN-SUFFIX,grokipedia.com
-DOMAIN-SUFFIX,grokusercontent.com
 DOMAIN-SUFFIX,groq.com
 DOMAIN-SUFFIX,h2o.ai
 DOMAIN-SUFFIX,hermes-agent.nousresearch.com
@@ -166,15 +145,10 @@ DOMAIN-SUFFIX,intercomcdn.com
 DOMAIN-SUFFIX,interface.feedback
 DOMAIN-SUFFIX,jasper.ai
 DOMAIN-SUFFIX,jetbrains.ai
-DOMAIN-SUFFIX,jules.google
-DOMAIN-SUFFIX,jules.google.com
 DOMAIN-SUFFIX,kilo.ai
 DOMAIN-SUFFIX,kilo.codes
 DOMAIN-SUFFIX,kimi.ai
 DOMAIN-SUFFIX,kiro.dev
-DOMAIN-SUFFIX,labs.google
-DOMAIN-SUFFIX,labs.google.com
-DOMAIN-SUFFIX,labstailwind.pa.googleapis.com
 DOMAIN-SUFFIX,langchain.com
 DOMAIN-SUFFIX,launchdarkly.com
 DOMAIN-SUFFIX,lcicat.org
@@ -192,7 +166,6 @@ DOMAIN-SUFFIX,lovart.ai
 DOMAIN-SUFFIX,lpsnmedia.net
 DOMAIN-SUFFIX,lumalabs.ai
 DOMAIN-SUFFIX,magnific.com
-DOMAIN-SUFFIX,makersuite.google.com
 DOMAIN-SUFFIX,manus.im
 DOMAIN-SUFFIX,manuscdn.com
 DOMAIN-SUFFIX,marscode.com
@@ -211,10 +184,6 @@ DOMAIN-SUFFIX,moonshot.ai
 DOMAIN-SUFFIX,mozilla.ai
 DOMAIN-SUFFIX,muse.ai
 DOMAIN-SUFFIX,muthos.com
-DOMAIN-SUFFIX,notebook.google
-DOMAIN-SUFFIX,notebook.google.com
-DOMAIN-SUFFIX,notebooklm.google
-DOMAIN-SUFFIX,notebooklm.google.com
 DOMAIN-SUFFIX,notegpt.io
 DOMAIN-SUFFIX,nousresearch.com
 DOMAIN-SUFFIX,novelai.net
@@ -224,8 +193,6 @@ DOMAIN-SUFFIX,oaistatsig.com
 DOMAIN-SUFFIX,oaiusercontent.com
 DOMAIN-SUFFIX,observeit.net
 DOMAIN-SUFFIX,ollama.com
-DOMAIN-SUFFIX,opal.google
-DOMAIN-SUFFIX,opal.google.com
 DOMAIN-SUFFIX,openai.com
 DOMAIN-SUFFIX,openai.com.cdn.cloudflare.net
 DOMAIN-SUFFIX,openai.org
@@ -247,7 +214,6 @@ DOMAIN-SUFFIX,plannotator.ai
 DOMAIN-SUFFIX,poe.com
 DOMAIN-SUFFIX,poecdn.net
 DOMAIN-SUFFIX,pplx.ai
-DOMAIN-SUFFIX,proactivebackend-pa.googleapis.com
 DOMAIN-SUFFIX,q.eu-central-1.amazonaws.com
 DOMAIN-SUFFIX,q.us-east-1.amazonaws.com
 DOMAIN-SUFFIX,qoder.com
@@ -259,7 +225,6 @@ DOMAIN-SUFFIX,replicate.delivery
 DOMAIN-SUFFIX,replit.app
 DOMAIN-SUFFIX,replit.com
 DOMAIN-SUFFIX,replit.dev
-DOMAIN-SUFFIX,robinfrontend-pa.googleapis.com
 DOMAIN-SUFFIX,runway.com
 DOMAIN-SUFFIX,runwayml.com
 DOMAIN-SUFFIX,segment.io
@@ -270,13 +235,11 @@ DOMAIN-SUFFIX,sillylittleguy.org
 DOMAIN-SUFFIX,smoot.apple.com
 DOMAIN-SUFFIX,sora.com
 DOMAIN-SUFFIX,sourcegraph.com
-DOMAIN-SUFFIX,spacexsi.com
 DOMAIN-SUFFIX,spicywriter.com
 DOMAIN-SUFFIX,sso.amazonaws.com
 DOMAIN-SUFFIX,stability.ai
 DOMAIN-SUFFIX,starling.zijieapi.com
 DOMAIN-SUFFIX,statsigapi.net
-DOMAIN-SUFFIX,stitch.withgoogle.com
 DOMAIN-SUFFIX,stripe.com
 DOMAIN-SUFFIX,suno.ai
 DOMAIN-SUFFIX,suno.com
@@ -307,21 +270,12 @@ DOMAIN-SUFFIX,youmind.site
 DOMAIN-SUFFIX,zed.dev
 DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
 DOMAIN,ai.developer.meta.com
-DOMAIN,ai.google.dev
 DOMAIN,ai.meta.com
-DOMAIN,aicode.googleapis.com
-DOMAIN,aida.googleapis.com
 DOMAIN,aidemos.meta.com
-DOMAIN,aisandbox-pa.googleapis.com
-DOMAIN,alkalicore-pa.clients6.google.com
-DOMAIN,alkalimakersuite-pa.clients6.google.com
 DOMAIN,anthropic-com.ghost.io
 DOMAIN,anthropic.auth0.com
 DOMAIN,anthropic.com.cdn.cloudflare.net
-DOMAIN,antigravity-pa.googleapis.com
 DOMAIN,antigravity-unleash.goog
-DOMAIN,antigravity.google
-DOMAIN,antigravity.googleapis.com
 DOMAIN,api.cloudflare.com
 DOMAIN,api.github.com
 DOMAIN,api.jetbrains.ai
@@ -332,9 +286,6 @@ DOMAIN,apple-relay.apple.com
 DOMAIN,apple-relay.cloudflare.com
 DOMAIN,apple-relay.fastly-edge.com
 DOMAIN,apple-relay.mask.apple-dns.net
-DOMAIN,appsgenaiserver-pa.clients.google.com
-DOMAIN,appsgenaiserver-pa.clients6.google.com
-DOMAIN,appsgenaiserver-pa.googleapis.com
 DOMAIN,assets.msn.com
 DOMAIN,aws-language-servers.us-east-1.amazonaws.com
 DOMAIN,aws-toolkit-language-servers.amazonaws.com
@@ -347,8 +298,6 @@ DOMAIN,chat.openai.com.cdn.cloudflare.net
 DOMAIN,claude.site
 DOMAIN,client-telemetry.us-east-1.amazonaws.com
 DOMAIN,cloud.zed.dev
-DOMAIN,cloudaicompanion.googleapis.com
-DOMAIN,cloudcode-pa.googleapis.com
 DOMAIN,codewhisperer.us-east-1.amazonaws.com
 DOMAIN,cognito-identity.us-east-1.amazonaws.com
 DOMAIN,copilot-proxy.githubusercontent.com
@@ -358,15 +307,11 @@ DOMAIN,copilot-workspace.githubnext.com
 DOMAIN,copilot.microsoft.com
 DOMAIN,copilotprodattachments.blob.core.windows.net
 DOMAIN,cp4.cloudflare.com
-DOMAIN,daily-cloudcode-pa.googleapis.com
-DOMAIN,daily-cloudcode-pa.sandbox.googleapis.com
 DOMAIN,developer.meta.com
 DOMAIN,file.oaiusercontent.com
 DOMAIN,gateway.ai.cloudflare.com
 DOMAIN,gateway.bingviz.microsoft.net
 DOMAIN,gateway.bingviz.microsoftapp.net
-DOMAIN,geminiweb-pa.clients.google.com
-DOMAIN,geminiweb-pa.clients6.google.com
 DOMAIN,graph.facebook.com
 DOMAIN,gspe1-ssl.ls.apple.com
 DOMAIN,guzzoni.apple.com
@@ -375,12 +320,8 @@ DOMAIN,idetoolkits-hostedfiles.amazonaws.com
 DOMAIN,idetoolkits.amazonwebservices.com
 DOMAIN,imagine.meta.com
 DOMAIN,in.appcenter.ms
-DOMAIN,jules.google.com
 DOMAIN,llama.developer.meta.com
 DOMAIN,location.microsoft.com
-DOMAIN,makersuite.google.com
-DOMAIN,notebooklm-pa.googleapis.com
-DOMAIN,notebooklm.googleapis.com
 DOMAIN,o1158394.ingest.us.sentry.io
 DOMAIN,o33249.ingest.sentry.io
 DOMAIN,o33249.ingest.us.sentry.io
@@ -398,28 +339,19 @@ DOMAIN,production-copilot-host-westus.webpubsub.azure.com
 DOMAIN,production-openaicom-storage.azureedge.net
 DOMAIN,q-developer-integration.us-east-1.api.aws
 DOMAIN,r.bing.com
-DOMAIN,robinfrontend-pa.googleapis.com
 DOMAIN,self.events.data.microsoft.com
 DOMAIN,servd-anthropic-website.b-cdn.net
 DOMAIN,server.codeium.com
 DOMAIN,server.self-serve.windsurf.com
 DOMAIN,services.bingapis.com
 DOMAIN,static.cloudflareinsights.com
-DOMAIN,storage.googleapis.com
 DOMAIN,sydney.bing.com
-DOMAIN,webchannel-alkalimakersuite-pa.clients6.google.com
 DOMAIN,www.bing.com
-DOMAIN-KEYWORD,alkalimakersuite-pa.clients6.google.com
 DOMAIN-KEYWORD,anthropic
 DOMAIN-KEYWORD,antigravity
 DOMAIN-KEYWORD,chatgpt-async-webps-prod
 DOMAIN-KEYWORD,claude
-DOMAIN-KEYWORD,colab
 DOMAIN-KEYWORD,datadog
-DOMAIN-KEYWORD,developerprofiles
-DOMAIN-KEYWORD,generativelanguage
-DOMAIN-KEYWORD,labs.google
-DOMAIN-KEYWORD,notebooklm.google
 DOMAIN-KEYWORD,openai
 DOMAIN-KEYWORD,openaiapi
 DOMAIN-KEYWORD,openaicom
@@ -429,7 +361,6 @@ DOMAIN-KEYWORD,sift
 DOMAIN-REGEX,^chatgpt-async-webps-prod-\\s+-\\d+\\.webpubsub\\.azure\\.com$
 DOMAIN-REGEX,^chatgpt-async-webps-prod-\s+-\d+\.webpubsub\.azure\.com$
 DOMAIN-WILDCARD,scontent-*.xx.fbcdn.net
-URL-REGEX,https://www\.google\.com/.*continue=https://gemini\.google\.com.+
 IP-CIDR,160.79.104.0/21
 IP-CIDR,199.47.142.0/23
 IP-CIDR,24.199.123.28/32

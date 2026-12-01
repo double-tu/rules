@@ -7,12 +7,7 @@ domain_suffix_set:
   - ai.azure.com
   - ai.cloudflare.com
   - ai.com
-  - ai.google.dev
   - ai.studio
-  - aicode.googleapis.com
-  - aida.googleapis.com
-  - aisandbox-pa.googleapis.com
-  - aistudio.google.com
   - algolia.net
   - ampcode.com
   - ampworkers.com
@@ -21,13 +16,10 @@ domain_suffix_set:
   - anthropic.com.cn
   - anthropic.team
   - antigravity-unleash.goog
-  - antigravity.google
-  - antigravity.google.com
   - antspace.dev
   - anythingllm.com
   - api.microsoftapp.net
   - api.statsig.com
-  - apis.google.com
   - apps.mzstatic.com
   - arena.ai
   - artificialanalysis.ai
@@ -37,7 +29,6 @@ domain_suffix_set:
   - aws.dev
   - awsapps.com
   - awsstatic.com
-  - bard.google.com
   - bfl.ai
   - bing-shopping.microsoft-falcon.io
   - bolt.new
@@ -73,7 +64,6 @@ domain_suffix_set:
   - client-api.arkoselabs.com
   - cline.bot
   - clipdrop.co
-  - cloudcode-pa.googleapis.com
   - codeium.com
   - codeiumdata.com
   - coderabbit.ai
@@ -101,8 +91,6 @@ domain_suffix_set:
   - cursorapi.com
   - cursorvm.com
   - deepinfra.com
-  - deepmind.com
-  - deepmind.google
   - deepwiki.com
   - deepwiki.org
   - descript.com
@@ -127,19 +115,11 @@ domain_suffix_set:
   - firefly.adobe.com
   - firefly.adobe.io
   - fireworks.ai
-  - flow.google
-  - flow.google.com
   - g.ai
   - gamma.app
   - gateway.ai.cloudflare.com
   - gateway.icloud.com
-  - geller-pa.googleapis.com
-  - gemini.google
-  - gemini.google.com
-  - gemini.gstatic.com
   - gemma.ai
-  - generativeai.google
-  - generativelanguage.googleapis.com
   - genspark.ai
   - githubcopilot.com
   - grammarly.com
@@ -149,7 +129,6 @@ domain_suffix_set:
   - grok.x.com
   - grokbot.com
   - grokipedia.com
-  - grokusercontent.com
   - groq.com
   - h2o.ai
   - hermes-agent.nousresearch.com
@@ -166,15 +145,10 @@ domain_suffix_set:
   - interface.feedback
   - jasper.ai
   - jetbrains.ai
-  - jules.google
-  - jules.google.com
   - kilo.ai
   - kilo.codes
   - kimi.ai
   - kiro.dev
-  - labs.google
-  - labs.google.com
-  - labstailwind.pa.googleapis.com
   - langchain.com
   - launchdarkly.com
   - lcicat.org
@@ -192,7 +166,6 @@ domain_suffix_set:
   - lpsnmedia.net
   - lumalabs.ai
   - magnific.com
-  - makersuite.google.com
   - manus.im
   - manuscdn.com
   - marscode.com
@@ -211,10 +184,6 @@ domain_suffix_set:
   - mozilla.ai
   - muse.ai
   - muthos.com
-  - notebook.google
-  - notebook.google.com
-  - notebooklm.google
-  - notebooklm.google.com
   - notegpt.io
   - nousresearch.com
   - novelai.net
@@ -224,8 +193,6 @@ domain_suffix_set:
   - oaiusercontent.com
   - observeit.net
   - ollama.com
-  - opal.google
-  - opal.google.com
   - openai.com
   - openai.com.cdn.cloudflare.net
   - openai.org
@@ -247,7 +214,6 @@ domain_suffix_set:
   - poe.com
   - poecdn.net
   - pplx.ai
-  - proactivebackend-pa.googleapis.com
   - q.eu-central-1.amazonaws.com
   - q.us-east-1.amazonaws.com
   - qoder.com
@@ -259,7 +225,6 @@ domain_suffix_set:
   - replit.app
   - replit.com
   - replit.dev
-  - robinfrontend-pa.googleapis.com
   - runway.com
   - runwayml.com
   - segment.io
@@ -270,13 +235,11 @@ domain_suffix_set:
   - smoot.apple.com
   - sora.com
   - sourcegraph.com
-  - spacexsi.com
   - spicywriter.com
   - sso.amazonaws.com
   - stability.ai
   - starling.zijieapi.com
   - statsigapi.net
-  - stitch.withgoogle.com
   - stripe.com
   - suno.ai
   - suno.com
@@ -309,21 +272,12 @@ domain_suffix_set:
 domain_set:
   - 7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
   - ai.developer.meta.com
-  - ai.google.dev
   - ai.meta.com
-  - aicode.googleapis.com
-  - aida.googleapis.com
   - aidemos.meta.com
-  - aisandbox-pa.googleapis.com
-  - alkalicore-pa.clients6.google.com
-  - alkalimakersuite-pa.clients6.google.com
   - anthropic-com.ghost.io
   - anthropic.auth0.com
   - anthropic.com.cdn.cloudflare.net
-  - antigravity-pa.googleapis.com
   - antigravity-unleash.goog
-  - antigravity.google
-  - antigravity.googleapis.com
   - api.cloudflare.com
   - api.github.com
   - api.jetbrains.ai
@@ -334,9 +288,6 @@ domain_set:
   - apple-relay.cloudflare.com
   - apple-relay.fastly-edge.com
   - apple-relay.mask.apple-dns.net
-  - appsgenaiserver-pa.clients.google.com
-  - appsgenaiserver-pa.clients6.google.com
-  - appsgenaiserver-pa.googleapis.com
   - assets.msn.com
   - aws-language-servers.us-east-1.amazonaws.com
   - aws-toolkit-language-servers.amazonaws.com
@@ -349,8 +300,6 @@ domain_set:
   - claude.site
   - client-telemetry.us-east-1.amazonaws.com
   - cloud.zed.dev
-  - cloudaicompanion.googleapis.com
-  - cloudcode-pa.googleapis.com
   - codewhisperer.us-east-1.amazonaws.com
   - cognito-identity.us-east-1.amazonaws.com
   - copilot-proxy.githubusercontent.com
@@ -360,15 +309,11 @@ domain_set:
   - copilot.microsoft.com
   - copilotprodattachments.blob.core.windows.net
   - cp4.cloudflare.com
-  - daily-cloudcode-pa.googleapis.com
-  - daily-cloudcode-pa.sandbox.googleapis.com
   - developer.meta.com
   - file.oaiusercontent.com
   - gateway.ai.cloudflare.com
   - gateway.bingviz.microsoft.net
   - gateway.bingviz.microsoftapp.net
-  - geminiweb-pa.clients.google.com
-  - geminiweb-pa.clients6.google.com
   - graph.facebook.com
   - gspe1-ssl.ls.apple.com
   - guzzoni.apple.com
@@ -377,12 +322,8 @@ domain_set:
   - idetoolkits.amazonwebservices.com
   - imagine.meta.com
   - in.appcenter.ms
-  - jules.google.com
   - llama.developer.meta.com
   - location.microsoft.com
-  - makersuite.google.com
-  - notebooklm-pa.googleapis.com
-  - notebooklm.googleapis.com
   - o1158394.ingest.us.sentry.io
   - o33249.ingest.sentry.io
   - o33249.ingest.us.sentry.io
@@ -400,30 +341,21 @@ domain_set:
   - production-openaicom-storage.azureedge.net
   - q-developer-integration.us-east-1.api.aws
   - r.bing.com
-  - robinfrontend-pa.googleapis.com
   - self.events.data.microsoft.com
   - servd-anthropic-website.b-cdn.net
   - server.codeium.com
   - server.self-serve.windsurf.com
   - services.bingapis.com
   - static.cloudflareinsights.com
-  - storage.googleapis.com
   - sydney.bing.com
-  - webchannel-alkalimakersuite-pa.clients6.google.com
   - www.bing.com
 
 domain_keyword_set:
-  - alkalimakersuite-pa.clients6.google.com
   - anthropic
   - antigravity
   - chatgpt-async-webps-prod
   - claude
-  - colab
   - datadog
-  - developerprofiles
-  - generativelanguage
-  - labs.google
-  - notebooklm.google
   - openai
   - openaiapi
   - openaicom
@@ -437,9 +369,6 @@ domain_regex_set:
 
 domain_wildcard_set:
   - scontent-*.xx.fbcdn.net
-
-url_regex_set:
-  - https://www\.google\.com/.*continue=https://gemini\.google\.com.+
 
 ip_cidr_set:
   - 160.79.104.0/21

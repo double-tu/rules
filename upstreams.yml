@@ -13,8 +13,18 @@ ai:
     - url: https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/egern/ai.yaml
     - url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/OpenAI/OpenAI.list
     - url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Claude/Claude.list
-    - url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Gemini/Gemini.list
     - url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Copilot/Copilot.list
+  exclude:
+    # 谷歌自家域名统一归「谷歌服务」：AI 组的链路加宽对谷歌不合适
+    - google.com
+    - googleapis.com
+    - google
+    - google.dev
+    - gstatic.com
+    - withgoogle.com
+    - deepmind.com
+    - generativelanguage
+    - 'https://www\.google\.com/.*continue=https://gemini\.google\.com.+'
 
 google:
   title: 谷歌服务
