@@ -223,10 +223,6 @@ HOST-SUFFIX,sorcerersarena.com
 HOST-SUFFIX,spaindisney.com
 HOST-SUFFIX,star-brasil.com
 HOST-SUFFIX,star-latam.com
-HOST-SUFFIX,star.api.edge.bamgrid.com
-HOST-SUFFIX,star.connections.edge.bamgrid.com
-HOST-SUFFIX,star.content.edge.bamgrid.com
-HOST-SUFFIX,star.playback.edge.bamgrid.com
 HOST-SUFFIX,starott.com
 HOST-SUFFIX,starplus.com
 HOST-SUFFIX,starwars.com
@@ -243,9 +239,3 @@ HOST-SUFFIX,waltdisneystudios.com
 HOST-SUFFIX,watchdisneyfe.com
 HOST-SUFFIX,watchespn.com
 HOST-SUFFIX,wwwhuluplus.com
-HOST,disney.my.sentry.io
-HOST,disneyplus.com.ssl.sc.omtrdc.net
-HOST,espn.api.edge.bamgrid.com
-HOST,espn.hb.omtrdc.net
-HOST,espndotcom.tt.omtrdc.net
-HOST,hulu.playback.edge.bamgrid.com

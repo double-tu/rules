@@ -149,6 +149,7 @@ domain_suffix_set:
   - grok.x.com
   - grokbot.com
   - grokipedia.com
+  - grokusercontent.com
   - groq.com
   - h2o.ai
   - hermes-agent.nousresearch.com
@@ -269,6 +270,7 @@ domain_suffix_set:
   - smoot.apple.com
   - sora.com
   - sourcegraph.com
+  - spacexsi.com
   - spicywriter.com
   - sso.amazonaws.com
   - stability.ai
@@ -305,7 +307,7 @@ domain_suffix_set:
   - zed.dev
 
 domain_set:
-  - 7h15.ru1353t.1s.m4d3.by.5ukk4w.skk.moe
+  - 7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
   - ai.developer.meta.com
   - ai.google.dev
   - ai.meta.com

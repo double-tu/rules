@@ -4,26 +4,26 @@
       "url": "https://cdn.jsdelivr.net/gh/VPSDance/ai-proxy-rules@main/rules/egern/global.yaml",
       "status": "ok",
       "via": "direct",
-      "bytes": 8030,
-      "ms": 611,
+      "bytes": 8075,
+      "ms": 568,
       "format": "egern",
-      "parsed": 325
+      "parsed": 327
     },
     {
       "url": "https://raw.githubusercontent.com/Repcz/Tool/X/Egern/Rules/AI.yaml",
       "status": "ok",
       "via": "direct",
-      "bytes": 1449,
-      "ms": 138,
+      "bytes": 1465,
+      "ms": 139,
       "format": "egern",
-      "parsed": 60
+      "parsed": 61
     },
     {
       "url": "https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/egern/ai.yaml",
       "status": "ok",
       "via": "direct",
       "bytes": 5309,
-      "ms": 153,
+      "ms": 161,
       "format": "egern",
       "parsed": 261
     },
@@ -32,7 +32,7 @@
       "status": "ok",
       "via": "direct",
       "bytes": 1353,
-      "ms": 119,
+      "ms": 70,
       "format": "surge",
       "parsed": 34
     },
@@ -41,7 +41,7 @@
       "status": "ok",
       "via": "direct",
       "bytes": 244,
-      "ms": 93,
+      "ms": 75,
       "format": "surge",
       "parsed": 3
     },
@@ -50,7 +50,7 @@
       "status": "ok",
       "via": "direct",
       "bytes": 605,
-      "ms": 90,
+      "ms": 175,
       "format": "surge",
       "parsed": 13
     },
@@ -59,7 +59,7 @@
       "status": "ok",
       "via": "direct",
       "bytes": 1822,
-      "ms": 100,
+      "ms": 72,
       "format": "surge",
       "parsed": 49
     }
@@ -70,7 +70,7 @@
       "status": "ok",
       "via": "direct",
       "bytes": 19985,
-      "ms": 105,
+      "ms": 72,
       "format": "surge",
       "parsed": 698
     },
@@ -79,7 +79,7 @@
       "status": "ok",
       "via": "direct",
       "bytes": 23684,
-      "ms": 109,
+      "ms": 148,
       "format": "surge",
       "parsed": 710
     },
@@ -88,7 +88,7 @@
       "status": "ok",
       "via": "direct",
       "bytes": 471,
-      "ms": 122,
+      "ms": 127,
       "format": "egern",
       "parsed": 25
     },
@@ -97,7 +97,7 @@
       "status": "ok",
       "via": "direct",
       "bytes": 169447,
-      "ms": 139,
+      "ms": 205,
       "format": "egern",
       "parsed": 7800
     }
@@ -108,7 +108,7 @@
       "status": "ok",
       "via": "direct",
       "bytes": 5451,
-      "ms": 82,
+      "ms": 49,
       "format": "surge",
       "parsed": 190
     },
@@ -117,7 +117,7 @@
       "status": "ok",
       "via": "direct",
       "bytes": 335,
-      "ms": 138,
+      "ms": 136,
       "format": "egern",
       "parsed": 14
     },
@@ -126,7 +126,7 @@
       "status": "ok",
       "via": "direct",
       "bytes": 2930,
-      "ms": 128,
+      "ms": 291,
       "format": "egern",
       "parsed": 184
     }
@@ -137,7 +137,7 @@
       "status": "ok",
       "via": "direct",
       "bytes": 1117,
-      "ms": 83,
+      "ms": 237,
       "format": "surge",
       "parsed": 31
     },
@@ -146,7 +146,7 @@
       "status": "ok",
       "via": "direct",
       "bytes": 170,
-      "ms": 125,
+      "ms": 263,
       "format": "egern",
       "parsed": 6
     },
@@ -154,10 +154,10 @@
       "url": "https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/egern/gits.yaml",
       "status": "ok",
       "via": "direct",
-      "bytes": 2246,
-      "ms": 158,
+      "bytes": 2269,
+      "ms": 139,
       "format": "egern",
-      "parsed": 77
+      "parsed": 78
     }
   ],
   "microsoft": [
@@ -166,7 +166,7 @@
       "status": "ok",
       "via": "direct",
       "bytes": 20605,
-      "ms": 103,
+      "ms": 37,
       "format": "surge",
       "parsed": 671
     },
@@ -175,7 +175,7 @@
       "status": "ok",
       "via": "direct",
       "bytes": 735,
-      "ms": 88,
+      "ms": 253,
       "format": "surge",
       "parsed": 16
     },
@@ -184,7 +184,7 @@
       "status": "ok",
       "via": "direct",
       "bytes": 13789,
-      "ms": 124,
+      "ms": 139,
       "format": "egern",
       "parsed": 669
     },
@@ -193,7 +193,7 @@
       "status": "ok",
       "via": "direct",
       "bytes": 14168,
-      "ms": 144,
+      "ms": 140,
       "format": "egern",
       "parsed": 768
     }
@@ -204,7 +204,7 @@
       "status": "ok",
       "via": "direct",
       "bytes": 1805,
-      "ms": 83,
+      "ms": 51,
       "format": "surge",
       "parsed": 43
     },
@@ -213,7 +213,7 @@
       "status": "ok",
       "via": "direct",
       "bytes": 66708,
-      "ms": 131,
+      "ms": 180,
       "format": "surge",
       "parsed": 1872
     },
@@ -222,7 +222,7 @@
       "status": "ok",
       "via": "direct",
       "bytes": 894,
-      "ms": 74,
+      "ms": 42,
       "format": "surge",
       "parsed": 29
     },
@@ -231,7 +231,7 @@
       "status": "ok",
       "via": "direct",
       "bytes": 1469,
-      "ms": 146,
+      "ms": 254,
       "format": "egern",
       "parsed": 67
     },
@@ -239,17 +239,17 @@
       "url": "https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/egern/apple.yaml",
       "status": "ok",
       "via": "direct",
-      "bytes": 31579,
-      "ms": 326,
+      "bytes": 31500,
+      "ms": 148,
       "format": "egern",
-      "parsed": 1585
+      "parsed": 1583
     },
     {
       "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/AppStore/AppStore.list",
       "status": "ok",
       "via": "direct",
       "bytes": 196,
-      "ms": 146,
+      "ms": 246,
       "format": "surge",
       "parsed": 2
     },
@@ -269,7 +269,7 @@
       "status": "ok",
       "via": "direct",
       "bytes": 40424,
-      "ms": 81,
+      "ms": 137,
       "format": "surge",
       "parsed": 1157
     },
@@ -278,7 +278,7 @@
       "status": "ok",
       "via": "direct",
       "bytes": 10501,
-      "ms": 108,
+      "ms": 133,
       "format": "egern",
       "parsed": 498
     },
@@ -287,7 +287,7 @@
       "status": "ok",
       "via": "direct",
       "bytes": 20981,
-      "ms": 226,
+      "ms": 116,
       "format": "egern",
       "parsed": 1161
     }
@@ -298,7 +298,7 @@
       "status": "ok",
       "via": "direct",
       "bytes": 5674,
-      "ms": 77,
+      "ms": 111,
       "format": "surge",
       "parsed": 173
     },
@@ -306,17 +306,17 @@
       "url": "https://raw.githubusercontent.com/Repcz/Tool/X/Egern/Rules/Disney.yaml",
       "status": "ok",
       "via": "direct",
-      "bytes": 5253,
-      "ms": 116,
+      "bytes": 3742,
+      "ms": 131,
       "format": "egern",
-      "parsed": 248
+      "parsed": 173
     },
     {
       "url": "https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/egern/disney.yaml",
       "status": "ok",
       "via": "direct",
       "bytes": 4380,
-      "ms": 224,
+      "ms": 118,
       "format": "egern",
       "parsed": 235
     }
@@ -327,7 +327,7 @@
       "status": "ok",
       "via": "direct",
       "bytes": 1784,
-      "ms": 92,
+      "ms": 53,
       "format": "surge",
       "parsed": 49
     },
@@ -335,17 +335,17 @@
       "url": "https://raw.githubusercontent.com/Repcz/Tool/X/Egern/Rules/HBO.yaml",
       "status": "ok",
       "via": "direct",
-      "bytes": 1938,
-      "ms": 116,
+      "bytes": 1239,
+      "ms": 139,
       "format": "egern",
-      "parsed": 94
+      "parsed": 51
     },
     {
       "url": "https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/egern/hbo.yaml",
       "status": "ok",
       "via": "direct",
       "bytes": 1560,
-      "ms": 149,
+      "ms": 121,
       "format": "egern",
       "parsed": 89
     }
@@ -356,7 +356,7 @@
       "status": "ok",
       "via": "direct",
       "bytes": 749,
-      "ms": 105,
+      "ms": 89,
       "format": "surge",
       "parsed": 18
     },
@@ -364,17 +364,17 @@
       "url": "https://raw.githubusercontent.com/Repcz/Tool/X/Egern/Rules/PrimeVideo.yaml",
       "status": "ok",
       "via": "direct",
-      "bytes": 691,
-      "ms": 117,
+      "bytes": 718,
+      "ms": 143,
       "format": "egern",
-      "parsed": 24
+      "parsed": 27
     },
     {
       "url": "https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/egern/primevideo.yaml",
       "status": "ok",
       "via": "direct",
       "bytes": 768,
-      "ms": 156,
+      "ms": 126,
       "format": "egern",
       "parsed": 31
     }
@@ -385,7 +385,7 @@
       "status": "ok",
       "via": "direct",
       "bytes": 1246,
-      "ms": 108,
+      "ms": 106,
       "format": "surge",
       "parsed": 30
     },
@@ -394,7 +394,7 @@
       "status": "ok",
       "via": "direct",
       "bytes": 542,
-      "ms": 113,
+      "ms": 97,
       "format": "egern",
       "parsed": 20
     },
@@ -414,7 +414,7 @@
       "status": "ok",
       "via": "direct",
       "bytes": 1242,
-      "ms": 106,
+      "ms": 120,
       "format": "surge",
       "parsed": 35
     },
@@ -423,7 +423,7 @@
       "status": "ok",
       "via": "direct",
       "bytes": 1768,
-      "ms": 120,
+      "ms": 132,
       "format": "egern",
       "parsed": 81
     },
@@ -432,7 +432,7 @@
       "status": "ok",
       "via": "direct",
       "bytes": 3000,
-      "ms": 133,
+      "ms": 121,
       "format": "egern",
       "parsed": 125
     }
@@ -443,7 +443,7 @@
       "status": "ok",
       "via": "direct",
       "bytes": 1680,
-      "ms": 103,
+      "ms": 118,
       "format": "surge",
       "parsed": 35
     },
@@ -452,7 +452,7 @@
       "status": "ok",
       "via": "direct",
       "bytes": 1011,
-      "ms": 115,
+      "ms": 116,
       "format": "egern",
       "parsed": 46
     }
@@ -463,7 +463,7 @@
       "status": "ok",
       "via": "direct",
       "bytes": 1116,
-      "ms": 94,
+      "ms": 110,
       "format": "surge",
       "parsed": 33
     },
@@ -472,7 +472,7 @@
       "status": "ok",
       "via": "direct",
       "bytes": 669,
-      "ms": 118,
+      "ms": 181,
       "format": "egern",
       "parsed": 34
     }
@@ -483,7 +483,7 @@
       "status": "ok",
       "via": "direct",
       "bytes": 287,
-      "ms": 120,
+      "ms": 100,
       "format": "surge",
       "parsed": 4
     },
@@ -492,7 +492,7 @@
       "status": "ok",
       "via": "direct",
       "bytes": 1076,
-      "ms": 102,
+      "ms": 131,
       "format": "surge",
       "parsed": 29
     },
@@ -501,7 +501,7 @@
       "status": "ok",
       "via": "direct",
       "bytes": 14873,
-      "ms": 164,
+      "ms": 133,
       "format": "egern",
       "parsed": 851
     }
@@ -512,7 +512,7 @@
       "status": "ok",
       "via": "direct",
       "bytes": 19725,
-      "ms": 143,
+      "ms": 106,
       "format": "surge",
       "parsed": 612
     },
@@ -521,7 +521,7 @@
       "status": "ok",
       "via": "direct",
       "bytes": 2571,
-      "ms": 80,
+      "ms": 118,
       "format": "surge",
       "parsed": 69
     },
@@ -530,7 +530,7 @@
       "status": "ok",
       "via": "direct",
       "bytes": 11928,
-      "ms": 122,
+      "ms": 131,
       "format": "egern",
       "parsed": 547
     },
@@ -550,7 +550,7 @@
       "status": "ok",
       "via": "direct",
       "bytes": 4742,
-      "ms": 87,
+      "ms": 38,
       "format": "surge",
       "parsed": 127
     },
@@ -559,7 +559,7 @@
       "status": "ok",
       "via": "direct",
       "bytes": 3228,
-      "ms": 131,
+      "ms": 125,
       "format": "egern",
       "parsed": 128
     }
@@ -590,7 +590,7 @@
       "status": "ok",
       "via": "direct",
       "bytes": 26895,
-      "ms": 101,
+      "ms": 287,
       "format": "surge",
       "parsed": 781
     },
@@ -599,7 +599,7 @@
       "status": "ok",
       "via": "direct",
       "bytes": 148421,
-      "ms": 122,
+      "ms": 164,
       "format": "egern",
       "parsed": 7638
     },
@@ -608,7 +608,7 @@
       "status": "ok",
       "via": "direct",
       "bytes": 28277,
-      "ms": 129,
+      "ms": 149,
       "format": "surge",
       "parsed": 998
     }
@@ -619,7 +619,7 @@
       "status": "ok",
       "via": "direct",
       "bytes": 273,
-      "ms": 104,
+      "ms": 132,
       "format": "egern",
       "parsed": 14
     },
@@ -628,7 +628,7 @@
       "status": "ok",
       "via": "direct",
       "bytes": 1143,
-      "ms": 33,
+      "ms": 125,
       "format": "surge",
       "parsed": 37
     }
@@ -668,7 +668,7 @@
       "status": "ok",
       "via": "direct",
       "bytes": 325,
-      "ms": 111,
+      "ms": 105,
       "format": "egern",
       "parsed": 11
     }
@@ -679,7 +679,7 @@
       "status": "ok",
       "via": "direct",
       "bytes": 2398,
-      "ms": 202,
+      "ms": 126,
       "format": "egern",
       "parsed": 101
     }
@@ -690,7 +690,7 @@
       "status": "ok",
       "via": "direct",
       "bytes": 7859,
-      "ms": 86,
+      "ms": 47,
       "format": "surge",
       "parsed": 248
     },
@@ -699,7 +699,7 @@
       "status": "ok",
       "via": "direct",
       "bytes": 4719,
-      "ms": 133,
+      "ms": 138,
       "format": "egern",
       "parsed": 247
     },
@@ -708,7 +708,7 @@
       "status": "ok",
       "via": "direct",
       "bytes": 4878,
-      "ms": 175,
+      "ms": 186,
       "format": "clash",
       "parsed": 46
     },
@@ -717,7 +717,7 @@
       "status": "ok",
       "via": "direct",
       "bytes": 2942,
-      "ms": 219,
+      "ms": 168,
       "format": "surge",
       "parsed": 62
     },
@@ -726,7 +726,7 @@
       "status": "ok",
       "via": "direct",
       "bytes": 3106,
-      "ms": 137,
+      "ms": 151,
       "format": "surge",
       "parsed": 89
     },
@@ -735,7 +735,7 @@
       "status": "ok",
       "via": "direct",
       "bytes": 674,
-      "ms": 130,
+      "ms": 160,
       "format": "surge",
       "parsed": 22
     }

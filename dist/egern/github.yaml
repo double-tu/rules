@@ -13,6 +13,7 @@ domain_suffix_set:
   - gitbook.zendesk.com
   - gitee.com
   - gitee.io
+  - giteeusercontent.com
   - github-atom-io-herokuapp-com.freetls.fastly.net
   - github-avatars.oss-cn-hongkong.aliyuncs.com
   - github-cloud.s3.amazonaws.com
