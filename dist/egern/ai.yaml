@@ -7,7 +7,9 @@ domain_suffix_set:
   - ai.azure.com
   - ai.cloudflare.com
   - ai.com
+  - ai.meta.com
   - ai.studio
+  - aidemos.meta.com
   - algolia.net
   - ampcode.com
   - ampworkers.com
@@ -262,6 +264,7 @@ domain_suffix_set:
   - udio.com
   - v0.app
   - v0.dev
+  - vibes.ai
   - windsurf.build
   - windsurf.com
   - x.ai

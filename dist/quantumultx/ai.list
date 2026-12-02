@@ -6,7 +6,9 @@ HOST-SUFFIX,agentclientprotocol.com
 HOST-SUFFIX,ai.azure.com
 HOST-SUFFIX,ai.cloudflare.com
 HOST-SUFFIX,ai.com
+HOST-SUFFIX,ai.meta.com
 HOST-SUFFIX,ai.studio
+HOST-SUFFIX,aidemos.meta.com
 HOST-SUFFIX,algolia.net
 HOST-SUFFIX,ampcode.com
 HOST-SUFFIX,ampworkers.com
@@ -261,6 +263,7 @@ HOST-SUFFIX,typesafe.ai
 HOST-SUFFIX,udio.com
 HOST-SUFFIX,v0.app
 HOST-SUFFIX,v0.dev
+HOST-SUFFIX,vibes.ai
 HOST-SUFFIX,windsurf.build
 HOST-SUFFIX,windsurf.com
 HOST-SUFFIX,x.ai
