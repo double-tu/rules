@@ -561,7 +561,7 @@
       "status": "ok",
       "via": "direct",
       "bytes": 315110,
-      "ms": 804,
+      "ms": 325,
       "format": "egern",
       "parsed": 17452
     },
@@ -569,10 +569,10 @@
       "url": "https://raw.githubusercontent.com/Loyalsoldier/surge-rules/release/ruleset/proxy.txt",
       "status": "ok",
       "via": "direct",
-      "bytes": 781709,
-      "ms": 748,
+      "bytes": 781597,
+      "ms": 148,
       "format": "surge",
-      "parsed": 27294
+      "parsed": 27291
     }
   ],
   "adblock": [
@@ -630,7 +630,7 @@
       "status": "ok",
       "via": "direct",
       "bytes": 3262452,
-      "ms": 637,
+      "ms": 202,
       "format": "surge",
       "parsed": 123112
     },
@@ -638,17 +638,17 @@
       "url": "https://raw.githubusercontent.com/Loyalsoldier/surge-rules/release/ruleset/direct.txt",
       "status": "ok",
       "via": "direct",
-      "bytes": 2936632,
-      "ms": 1061,
+      "bytes": 2936782,
+      "ms": 496,
       "format": "surge",
-      "parsed": 110250
+      "parsed": 110256
     },
     {
       "url": "https://raw.githubusercontent.com/Repcz/Tool/X/Egern/Rules/Direct.yaml",
       "status": "ok",
       "via": "direct",
       "bytes": 823,
-      "ms": 595,
+      "ms": 135,
       "format": "egern",
       "parsed": 34
     }

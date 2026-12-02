@@ -1556,6 +1556,7 @@ HOST-SUFFIX,alibabacloud.com.hk
 HOST-SUFFIX,alibabacloud.com.my
 HOST-SUFFIX,alibabacloud.com.sg
 HOST-SUFFIX,alibabacloud.com.tw
+HOST-SUFFIX,alibabacloudsso.com
 HOST-SUFFIX,alicejapan.co.jp
 HOST-SUFFIX,alicesoft.com
 HOST-SUFFIX,alicloud.com
@@ -31153,7 +31154,6 @@ HOST,api2.amplitude.com
 HOST,apkmirror.disqus.com
 HOST,apl-hamivideo.cdn.hinet.net
 HOST,apple-tv-plus-press.apple.com
-HOST,apple.com.akadns.net
 HOST,appleworldwidedeveloper.hb-api.omtrdc.net
 HOST,appleworldwidedeveloper.sc.omtrdc.net
 HOST,appsgenaiserver-pa.clients.google.com
@@ -31209,7 +31209,6 @@ HOST,cloudaicompanion.googleapis.com
 HOST,cloudcode-pa.googleapis.com
 HOST,cloudsync-prod.s3.amazonaws.com
 HOST,community.oneplus.com
-HOST,configuration-lb.ls-apple.com.akadns.net
 HOST,copilot-proxy.githubusercontent.com
 HOST,copilot-telemetry-service.githubusercontent.com
 HOST,copilot-telemetry.githubusercontent.com
@@ -31538,7 +31537,6 @@ HOST,psg-int-eastus.cloudapp.net
 HOST,pubg1.battleye.com
 HOST,public-us-pingsx.api.clonoth.com
 HOST,publicca.googleapis.com
-HOST,push-apple.com.akadns.net
 HOST,pvr-hamivideo.cdn.hinet.net
 HOST,q676790b.pmhcjk.com
 HOST,qualcomm.sc.omtrdc.net
@@ -31896,7 +31894,6 @@ HOST,wwis-dubc1-vip96.adobe.com
 HOST,wwis-dubc1-vip97.adobe.com
 HOST,wwis-dubc1-vip98.adobe.com
 HOST,wwis-dubc1-vip99.adobe.com
-HOST,www-cdn.icloud.com.akadns.net
 HOST,www.microsoft.com
 HOST,www.quora.com.cdn.cloudflare.net
 HOST,xtls.github.io
