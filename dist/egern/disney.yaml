@@ -242,7 +242,7 @@ domain_suffix_set:
   - wwwhuluplus.com
 
 domain_regex_set:
-  - ^hses[1-7]?\.akamaized\.net$
+  - "^hses[1-7]?\\.akamaized\\.net$"
 
 user_agent_set:
-  - disney+*
+  - "disney+*"

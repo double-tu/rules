@@ -43,5 +43,5 @@ domain_keyword_set:
   - avoddashs
 
 user_agent_set:
-  - instantvideo.us*
-  - prime%20video*
+  - "instantvideo.us*"
+  - "prime%20video*"

@@ -95,5 +95,5 @@ domain_suffix_set:
   - youboranqs01.com
 
 user_agent_set:
-  - hbo%20now*
-  - hbomax*
+  - "hbo%20now*"
+  - "hbomax*"

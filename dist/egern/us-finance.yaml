@@ -453,4 +453,4 @@ domain_keyword_set:
   - zellepay
 
 user_agent_set:
-  - paypal*
+  - "paypal*"

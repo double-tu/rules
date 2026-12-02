@@ -101,6 +101,18 @@ def single_labels(rules):
     return out
 
 
+_BARE = re.compile(r"^[A-Za-z0-9._:/+\-]+$")
+
+
+def yv(v):
+    """YAML 标量：普通域名/IP 裸写；以 % * & ! 开头或含空格等特殊字符的加引号。
+
+    不加引号时 % 开头的 UA 规则会变成 YAML 指令、* 开头的会变成 alias，
+    整个规则集无法解析（Egern 会直接加载失败）。
+    """
+    return v if _BARE.match(v) and not v.startswith("*") else json.dumps(v, ensure_ascii=False)
+
+
 def write(path, text):
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(text, encoding="utf-8")
@@ -146,9 +158,15 @@ def emit(name, title, rules):
         if not vals:
             continue
         parts.append(f"{EGERN_KEY[k]}:")
-        parts += [f"  - {v}" for v in vals]
+        parts += [f"  - {yv(v)}" for v in vals]
         parts.append("")
-    write(DIST / "egern" / f"{name}.yaml", "\n".join(parts))
+    text = "\n".join(parts)
+    try:
+        import yaml
+        yaml.safe_load(text)          # 自检：产物必须能被 YAML 解析，否则客户端整份丢规则
+    except ImportError:
+        pass
+    write(DIST / "egern" / f"{name}.yaml", text)
 
     # sing-box rule-set（source JSON，version 1）
     rule = {}

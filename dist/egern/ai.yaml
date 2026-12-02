@@ -366,11 +366,11 @@ domain_keyword_set:
   - sift
 
 domain_regex_set:
-  - ^chatgpt-async-webps-prod-\\s+-\\d+\\.webpubsub\\.azure\\.com$
-  - ^chatgpt-async-webps-prod-\s+-\d+\.webpubsub\.azure\.com$
+  - "^chatgpt-async-webps-prod-\\\\s+-\\\\d+\\\\.webpubsub\\\\.azure\\\\.com$"
+  - "^chatgpt-async-webps-prod-\\s+-\\d+\\.webpubsub\\.azure\\.com$"
 
 domain_wildcard_set:
-  - scontent-*.xx.fbcdn.net
+  - "scontent-*.xx.fbcdn.net"
 
 ip_cidr_set:
   - 160.79.104.0/21

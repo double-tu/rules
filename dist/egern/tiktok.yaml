@@ -173,4 +173,4 @@ domain_keyword_set:
   - ttlivecdn.com.
 
 user_agent_set:
-  - tiktok*
+  - "tiktok*"

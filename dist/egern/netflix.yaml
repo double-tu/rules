@@ -45,13 +45,13 @@ domain_keyword_set:
   - netflixdnstest
 
 domain_regex_set:
-  - (^|\.)apiproxy-device-prod-nlb-.+\.amazonaws\.com$
-  - (^|\.)apiproxy-website-nlb-prod-.+\.amazonaws\.com$
-  - (^|\.)dualstack\.apiproxy-.+\.amazonaws\.com$
-  - (^|\.)dualstack\.ichnaea-web-.+\.amazonaws\.com$
+  - "(^|\\.)apiproxy-device-prod-nlb-.+\\.amazonaws\\.com$"
+  - "(^|\\.)apiproxy-website-nlb-prod-.+\\.amazonaws\\.com$"
+  - "(^|\\.)dualstack\\.apiproxy-.+\\.amazonaws\\.com$"
+  - "(^|\\.)dualstack\\.ichnaea-web-.+\\.amazonaws\\.com$"
 
 user_agent_set:
-  - argo*
+  - "argo*"
 
 ip_cidr_set:
   - 103.87.204.0/22

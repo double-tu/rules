@@ -803,6 +803,6 @@ domain_keyword_set:
   - skydrive
 
 user_agent_set:
-  - microsoft*
-  - onedrive*
-  - onedriveiosapp*
+  - "microsoft*"
+  - "onedrive*"
+  - "onedriveiosapp*"
