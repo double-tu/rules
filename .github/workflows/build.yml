@@ -20,8 +20,8 @@ permissions:
   contents: write
 
 concurrency:
-  group: build-${{ github.ref }}
-  cancel-in-progress: true
+  group: rules-write          # 与 build-heavy 共用，避免两者同时推送 main
+  cancel-in-progress: false
 
 jobs:
   build:
@@ -63,13 +63,6 @@ jobs:
       - name: 提交
         if: github.event_name != 'pull_request'
         run: |
-          git config user.name  "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add dist sources/auto data STATUS.md
-          if git diff --cached --quiet; then
-            echo "无变更"
-            exit 0
-          fi
+          git add -A -- dist || true
           CHANGED=$(git diff --cached --numstat -- dist | awk '{a+=$1; d+=$2} END {print a"+ "d"-"}')
-          git commit -m "chore: 自动刷新规则 (${CHANGED:-no code diff}, $(date -u +%Y-%m-%dT%H:%MZ))"
-          git push
+          bash scripts/commit_push.sh "chore: 自动刷新规则 (${CHANGED:-no code diff}, $(date -u +%Y-%m-%dT%H:%MZ))"
