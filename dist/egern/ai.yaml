@@ -359,6 +359,7 @@ domain_keyword_set:
   - chatgpt-async-webps-prod
   - claude
   - datadog
+  - geminiweb-pa.clients
   - openai
   - openaiapi
   - openaicom
