@@ -103,14 +103,25 @@ def single_labels(rules):
 
 _BARE = re.compile(r"^[A-Za-z0-9._:/+\-]+$")
 
+# YAML 1.1 会把这些裸词解析成 bool/null/数字，域名 no、on 之类会被悄悄改写
+_AMBIGUOUS = re.compile(
+    r"^(?:true|false|yes|no|on|off|null|nan|inf|y|n|~|"
+    r"[-+]?\d[\d_]*\.?[\d_]*(?:[eE][-+]?\d+)?|[-+]?\.\d+|\.inf|\.nan|"
+    r"\d{4}-\d{1,2}-\d{1,2}(?:[Tt ].*)?)$",
+    re.I,
+)
+
 
 def yv(v):
-    """YAML 标量：普通域名/IP 裸写；以 % * & ! 开头或含空格等特殊字符的加引号。
+    """YAML 标量转义。
 
-    不加引号时 % 开头的 UA 规则会变成 YAML 指令、* 开头的会变成 alias，
-    整个规则集无法解析（Egern 会直接加载失败）。
+    - 以 % * & ! 开头或含空格等字符的必须加引号：% 会被当成指令、* 会被当成 alias，
+      整份规则集无法解析（Egern 直接加载失败，事故 2026-12-02）。
+    - no / on / false / 纯数字这类会被 YAML 解析成 bool 或数字，也必须加引号。
     """
-    return v if _BARE.match(v) and not v.startswith("*") else json.dumps(v, ensure_ascii=False)
+    if v.startswith("*") or not _BARE.match(v) or _AMBIGUOUS.match(v):
+        return json.dumps(v, ensure_ascii=False)
+    return v
 
 
 def write(path, text):

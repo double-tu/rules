@@ -59,6 +59,8 @@ jobs:
 
       - name: 产物校验
         run: python scripts/check.py
+      - name: 产物格式校验
+        run: python scripts/validate.py
 
       - name: 提交
         if: github.event_name != 'pull_request'

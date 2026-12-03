@@ -44,6 +44,7 @@ jobs:
       - run: python scripts/guard.py --threshold 30
       - run: python scripts/status.py
       - run: python scripts/check.py
+      - run: python scripts/validate.py
 
       - name: 提交
         if: github.event_name != 'pull_request'

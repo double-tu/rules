@@ -19662,7 +19662,7 @@ domain_suffix_set:
   - nmsl.website
   - nna.jp
   - nnews.eu
-  - no
+  - "no"
   - no-ip.com
   - no-ip.org
   - nobel.se
