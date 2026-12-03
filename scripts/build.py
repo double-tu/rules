@@ -261,6 +261,12 @@ def main():
     print(f"重建 {len(names)} 个类目 · 全库 {len(counts)} 个 · "
           f"{sum(c['entries'] for c in counts.values())} 条规则")
 
+    # 产物自检：格式 + 值。和 CI 里的 validate.py 同源，保证本地构建也不会产出坏文件。
+    sys.path.insert(0, str(ROOT / "scripts"))
+    import validate
+    if validate.main([]) != 0:
+        sys.exit(1)
+
 
 if __name__ == "__main__":
     main()

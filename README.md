@@ -13,6 +13,7 @@ scripts/build.py          手写 + 采集 合并去重 → 4 种客户端产物 
 scripts/guard.py          和上一个提交比，单类目掉 >30% 直接失败
 scripts/status.py         生成 STATUS.md（每类目条目数 + 每上游拉取状态）
 scripts/check.py          产物校验（非空/无重复/分组有序/三端一致）
+scripts/validate.py       产物语法与取值校验（YAML/JSON/列表 + IP/域名/正则/通配符）
 dist/{surge,quantumultx,clash,egern}/*.list|.yaml
 ```
 
@@ -60,6 +61,19 @@ dist/{surge,quantumultx,clash,egern}/*.list|.yaml
 
 国内 raw 不稳时把 `https://raw.githubusercontent.com/<你>/rules/main/` 换成
 `https://cdn.jsdelivr.net/gh/<你>/rules@main/`（有 12–24h 缓存延迟）。
+
+## 产物格式的硬规则
+
+- `dist/egern/*.yaml`、`dist/clash/*.yaml` 必须能被 YAML 解析。`build.py` 的 `yv()` 会给这些值加引号，
+  不加会整份文件解析失败或悄悄改值：
+  - 以 `%` 开头（YAML 指令）、以 `*` 开头（alias）
+  - 含空格、`#`、`,` 等非 `[A-Za-z0-9._:/+-]` 字符
+  - `no`/`on`/`off`/`true`/`false`/`null`/纯数字/日期（YAML 1.1 会解析成 bool 或数字）
+- `build.py` 结束会自动跑 `scripts/validate.py`；CI 另有一道独立步骤，坏产物直接失败。
+- 校验只拦「确定非法」：IP/CIDR 用 `ipaddress`、正则用 `re.compile`、通配符转正则后编译、
+  域名按 DNS 标签；IDN、下划线域名等只在 `STATUS.md` 之外打印告警，不失败。
+- `python scripts/validate.py --self-test` 确认校验器没误杀合法内容（IPv6、`::`、含逗号的正则、
+  `%`/`*` 开头的 UA、带端口域名等）。
 
 ## 规则集
 
