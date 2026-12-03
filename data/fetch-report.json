@@ -561,7 +561,7 @@
       "status": "ok",
       "via": "direct",
       "bytes": 315110,
-      "ms": 347,
+      "ms": 118,
       "format": "egern",
       "parsed": 17452
     },
@@ -570,7 +570,7 @@
       "status": "ok",
       "via": "direct",
       "bytes": 781646,
-      "ms": 419,
+      "ms": 166,
       "format": "surge",
       "parsed": 27293
     }
@@ -630,7 +630,7 @@
       "status": "ok",
       "via": "direct",
       "bytes": 3262452,
-      "ms": 473,
+      "ms": 385,
       "format": "surge",
       "parsed": 123112
     },
@@ -639,7 +639,7 @@
       "status": "ok",
       "via": "direct",
       "bytes": 2936888,
-      "ms": 153,
+      "ms": 213,
       "format": "surge",
       "parsed": 110260
     },
@@ -648,7 +648,7 @@
       "status": "ok",
       "via": "direct",
       "bytes": 823,
-      "ms": 128,
+      "ms": 147,
       "format": "egern",
       "parsed": 34
     }
