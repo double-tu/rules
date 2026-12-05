@@ -201,6 +201,7 @@ domain_suffix_set:
   - openai.org
   - openaiapi-site.azureedge.net
   - openaicom.imgix.net
+  - openaimerge.com
   - openart.ai
   - openclaw.ai
   - opencode.ai
@@ -230,6 +231,7 @@ domain_suffix_set:
   - replit.dev
   - runway.com
   - runwayml.com
+  - searchgpt.com
   - segment.io
   - sentry.io
   - sf16-short-sg.bytedapm.com
@@ -328,6 +330,8 @@ domain_set:
   - llama.developer.meta.com
   - location.microsoft.com
   - o1158394.ingest.us.sentry.io
+  - o207216.ingest.sentry.io
+  - o207216.ingest.us.sentry.io
   - o33249.ingest.sentry.io
   - o33249.ingest.us.sentry.io
   - odc.officeapps.live.com

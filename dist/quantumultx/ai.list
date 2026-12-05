@@ -200,6 +200,7 @@ HOST-SUFFIX,openai.com.cdn.cloudflare.net
 HOST-SUFFIX,openai.org
 HOST-SUFFIX,openaiapi-site.azureedge.net
 HOST-SUFFIX,openaicom.imgix.net
+HOST-SUFFIX,openaimerge.com
 HOST-SUFFIX,openart.ai
 HOST-SUFFIX,openclaw.ai
 HOST-SUFFIX,opencode.ai
@@ -229,6 +230,7 @@ HOST-SUFFIX,replit.com
 HOST-SUFFIX,replit.dev
 HOST-SUFFIX,runway.com
 HOST-SUFFIX,runwayml.com
+HOST-SUFFIX,searchgpt.com
 HOST-SUFFIX,segment.io
 HOST-SUFFIX,sentry.io
 HOST-SUFFIX,sf16-short-sg.bytedapm.com
@@ -325,6 +327,8 @@ HOST,in.appcenter.ms
 HOST,llama.developer.meta.com
 HOST,location.microsoft.com
 HOST,o1158394.ingest.us.sentry.io
+HOST,o207216.ingest.sentry.io
+HOST,o207216.ingest.us.sentry.io
 HOST,o33249.ingest.sentry.io
 HOST,o33249.ingest.us.sentry.io
 HOST,odc.officeapps.live.com

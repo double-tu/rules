@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T11:38:57Z",
+  "generated_at": "2026-12-05T04:39:34Z",
   "categories": {
     "adblock": {
       "entries": 8409,
@@ -18,10 +18,10 @@
       "origin": "auto"
     },
     "ai": {
-      "entries": 369,
+      "entries": 373,
       "by_kind": {
-        "DOMAIN-SUFFIX": 271,
-        "DOMAIN": 77,
+        "DOMAIN-SUFFIX": 273,
+        "DOMAIN": 79,
         "DOMAIN-KEYWORD": 12,
         "DOMAIN-REGEX": 2,
         "DOMAIN-WILDCARD": 1,
