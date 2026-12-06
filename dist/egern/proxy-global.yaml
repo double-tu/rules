@@ -5349,6 +5349,9 @@ domain_suffix_set:
   - bybit.biz
   - bybit.cloud
   - bybit.com
+  - bybit.eu
+  - bybit.kz
+  - bybit.org
   - bybitglobal.com
   - bycbe.com
   - bycsi.com
@@ -10075,7 +10078,9 @@ domain_suffix_set:
   - fevernet.com
   - ff.im
   - ffacebook.com
+  - ffbbbdc6d3c353211fe2ba39c9f744cd.com
   - ffddff.com
+  - ffe390afd658c19dcbf707e0597b846d.de
   - fffdm.com
   - fffff.at
   - fffucked.com
@@ -20369,6 +20374,7 @@ domain_suffix_set:
   - openaiapi-site.azureedge.net
   - openaicom-api-bdcpf8c6d2e9atf6.z01.azurefd.net
   - openaicomproductionae4b.blob.core.windows.net
+  - openaimerge.com
   - openallweb.com
   - openamt.com
   - openapiplatform.com
@@ -20943,6 +20949,7 @@ domain_suffix_set:
   - paywb.com
   - paywb.ru
   - payypal.com
+  - payzonaecom.com
   - pbabes.com
   - pbjar1205.pro
   - pbs.org
@@ -22296,6 +22303,7 @@ domain_suffix_set:
   - qctconnect.com
   - qdiehzz7.me
   - qdmomentum.com
+  - qgcmz.com
   - qgirl.com.tw
   - qhigh.com
   - qi-gong.me
@@ -23622,6 +23630,7 @@ domain_suffix_set:
   - search.aol.com
   - search.com
   - search.xxx
+  - searchgpt.com
   - searchlightpictures.com
   - searchtruth.com
   - searx.me
@@ -24279,6 +24288,7 @@ domain_suffix_set:
   - sing-box.app
   - sing4.lat
   - sing68.com
+  - singaporeair.com
   - singaporepools.com.sg
   - singfortibet.com
   - singlelogin.app
@@ -28645,6 +28655,7 @@ domain_suffix_set:
   - waffle1999.com
   - wahas.com
   - waifu2x.net
+  - waifulabs.com
   - waigaobu.com
   - waikeung.org
   - wailaike.net
@@ -29355,6 +29366,7 @@ domain_suffix_set:
   - wsjplus.com
   - wsjshop.com
   - wsjwine.com
+  - wsot2022.com
   - wtbn.org
   - wtfpass.com
   - wtfpeople.com
@@ -29791,6 +29803,7 @@ domain_suffix_set:
   - xn--ruq8a011kt6y.xn--hxt814e
   - xn--sgt856gbjl.cc
   - xn--sjqr38j.com
+  - xn--tiq30f9x7a5ym3tz.com
   - xn--tkry91n.com
   - xn--u2u927b.com
   - xn--ubt498knmf.com
