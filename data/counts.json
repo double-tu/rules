@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T07:52:16Z",
+  "generated_at": "2026-12-10T11:29:46Z",
   "categories": {
     "adblock": {
       "entries": 8409,
@@ -18,9 +18,9 @@
       "origin": "auto"
     },
     "ai": {
-      "entries": 373,
+      "entries": 375,
       "by_kind": {
-        "DOMAIN-SUFFIX": 273,
+        "DOMAIN-SUFFIX": 275,
         "DOMAIN": 79,
         "DOMAIN-KEYWORD": 12,
         "DOMAIN-REGEX": 2,
@@ -137,14 +137,14 @@
       "origin": "auto"
     },
     "google": {
-      "entries": 7712,
+      "entries": 7605,
       "by_kind": {
         "DOMAIN-SUFFIX": 901,
         "DOMAIN": 15,
         "DOMAIN-KEYWORD": 5,
         "USER-AGENT": 3,
-        "IP-CIDR": 3026,
-        "IP-CIDR6": 3762
+        "IP-CIDR": 3048,
+        "IP-CIDR6": 3633
       },
       "title": "谷歌服务",
       "heavy": false,

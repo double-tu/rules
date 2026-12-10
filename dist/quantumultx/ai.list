@@ -220,6 +220,8 @@ HOST-SUFFIX,pplx.ai
 HOST-SUFFIX,q.eu-central-1.amazonaws.com
 HOST-SUFFIX,q.us-east-1.amazonaws.com
 HOST-SUFFIX,qoder.com
+HOST-SUFFIX,qwen.ai
+HOST-SUFFIX,qwenlm.ai
 HOST-SUFFIX,recraft.ai
 HOST-SUFFIX,repl.co
 HOST-SUFFIX,repl.it
