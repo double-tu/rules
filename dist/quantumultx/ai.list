@@ -221,6 +221,7 @@ HOST-SUFFIX,q.eu-central-1.amazonaws.com
 HOST-SUFFIX,q.us-east-1.amazonaws.com
 HOST-SUFFIX,qoder.com
 HOST-SUFFIX,qwen.ai
+HOST-SUFFIX,qwen.com
 HOST-SUFFIX,qwenlm.ai
 HOST-SUFFIX,recraft.ai
 HOST-SUFFIX,repl.co
@@ -282,6 +283,7 @@ HOST,anthropic-com.ghost.io
 HOST,anthropic.auth0.com
 HOST,anthropic.com.cdn.cloudflare.net
 HOST,antigravity-unleash.goog
+HOST,antigravity.static.usercontent.goog
 HOST,api.cloudflare.com
 HOST,api.github.com
 HOST,api.jetbrains.ai

@@ -222,6 +222,7 @@ domain_suffix_set:
   - q.us-east-1.amazonaws.com
   - qoder.com
   - qwen.ai
+  - qwen.com
   - qwenlm.ai
   - recraft.ai
   - repl.co
@@ -285,6 +286,7 @@ domain_set:
   - anthropic.auth0.com
   - anthropic.com.cdn.cloudflare.net
   - antigravity-unleash.goog
+  - antigravity.static.usercontent.goog
   - api.cloudflare.com
   - api.github.com
   - api.jetbrains.ai
