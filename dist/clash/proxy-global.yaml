@@ -5301,6 +5301,7 @@ payload:
   - DOMAIN-SUFFIX,buycheapbeatsdreuk.com
   - DOMAIN-SUFFIX,buydrdrebeatbox.com
   - DOMAIN-SUFFIX,buyfast-paysmart.net
+  - DOMAIN-SUFFIX,buygpt.pro
   - DOMAIN-SUFFIX,buyingfacebooklikes.com
   - DOMAIN-SUFFIX,buyitnow.com
   - DOMAIN-SUFFIX,buyitnow.net
@@ -19842,7 +19843,6 @@ payload:
   - DOMAIN-SUFFIX,ntp.t.ring.gr.jp
   - DOMAIN-SUFFIX,ntp.tohoku.ac.jp
   - DOMAIN-SUFFIX,ntp.tut.ac.jp
-  - DOMAIN-SUFFIX,ntp.ufe.cz
   - DOMAIN-SUFFIX,ntp0.ring.gr.jp
   - DOMAIN-SUFFIX,ntp1.jst.mfeed.ad.jp
   - DOMAIN-SUFFIX,ntp1.plala.or.jp
@@ -22441,6 +22441,9 @@ payload:
   - DOMAIN-SUFFIX,qwant.de
   - DOMAIN-SUFFIX,qwant.fr
   - DOMAIN-SUFFIX,qwant.it
+  - DOMAIN-SUFFIX,qwen.ai
+  - DOMAIN-SUFFIX,qwen.com
+  - DOMAIN-SUFFIX,qwenlm.ai
   - DOMAIN-SUFFIX,qx.net
   - DOMAIN-SUFFIX,qysg.cc
   - DOMAIN-SUFFIX,qysg7.buzz
@@ -26382,7 +26385,6 @@ payload:
   - DOMAIN-SUFFIX,time-messenger.ru
   - DOMAIN-SUFFIX,time.com
   - DOMAIN-SUFFIX,time.gov
-  - DOMAIN-SUFFIX,time.nrc.ca
   - DOMAIN-SUFFIX,timefxapp.com
   - DOMAIN-SUFFIX,timeinc.net
   - DOMAIN-SUFFIX,timelinestoryteller.com
@@ -31144,7 +31146,11 @@ payload:
   - DOMAIN,afa7f374f51cc8991.awsglobalaccelerator.com
   - DOMAIN,agb9r0ad.qllfkl.com
   - DOMAIN,ai.google.dev
+  - DOMAIN,aicode.clients.google.com
+  - DOMAIN,aicode.clients6.google.com
+  - DOMAIN,alkalicore-pa.clients.google.com
   - DOMAIN,alkalicore-pa.clients6.google.com
+  - DOMAIN,alkalimakersuite-pa.clients.google.com
   - DOMAIN,alkalimakersuite-pa.clients6.google.com
   - DOMAIN,alt1-mtalk.google.com
   - DOMAIN,alt2-mtalk.google.com
@@ -31160,6 +31166,7 @@ payload:
   - DOMAIN,anime-rule34-world.b-cdn.net
   - DOMAIN,antigravity-pa.googleapis.com
   - DOMAIN,antigravity.googleapis.com
+  - DOMAIN,antigravity.static.usercontent.goog
   - DOMAIN,aod-pod-uk-live.akamaized.net
   - DOMAIN,api-p.videomarket.jp
   - DOMAIN,api.avax.network
@@ -31475,12 +31482,9 @@ payload:
   - DOMAIN,ntdofifreepc-tgc.cdn.hinet.net
   - DOMAIN,ntdofifreetv-tgc.cdn.hinet.net
   - DOMAIN,ntdofifreevcpc-tgc.cdn.hinet.net
-  - DOMAIN,ntp-b.nist.gov
-  - DOMAIN,ntp-c.colorado.edu
-  - DOMAIN,ntp-d.nist.gov
-  - DOMAIN,ntp-wwv.nist.gov
   - DOMAIN,ntp.time.nl
   - DOMAIN,ntp.ubuntu.com
+  - DOMAIN,ntp.ufe.cz
   - DOMAIN,ntp0.ntp-servers.net
   - DOMAIN,ntp1.ntp-servers.net
   - DOMAIN,ntp1.time.nl
@@ -31679,6 +31683,7 @@ payload:
   - DOMAIN,statics-marketingsites-eas-ms-com.akamaized.net
   - DOMAIN,statics-marketingsites-eus-ms-com.akamaized.net
   - DOMAIN,statics-marketingsites-wcus-ms-com.akamaized.net
+  - DOMAIN,stdtime.gov.hk
   - DOMAIN,steambroadcast.akamaized.net
   - DOMAIN,steamcdn-a.akamaihd.net
   - DOMAIN,steamcloudsweden.blob.core.windows.net
@@ -31722,11 +31727,16 @@ payload:
   - DOMAIN,time.apple.com
   - DOMAIN,time.asia.apple.com
   - DOMAIN,time.aws.com
+  - DOMAIN,time.chu.nrc.ca
   - DOMAIN,time.cloudflare.com
   - DOMAIN,time.euro.apple.com
   - DOMAIN,time.facebook.com
   - DOMAIN,time.google.com
+  - DOMAIN,time.hko.hk
   - DOMAIN,time.nist.gov
+  - DOMAIN,time.nrc.ca
+  - DOMAIN,time.smg.gov.mo
+  - DOMAIN,time.ufe.cz
   - DOMAIN,time.windows.com
   - DOMAIN,time1.facebook.com
   - DOMAIN,time1.google.com
@@ -31772,11 +31782,7 @@ payload:
   - DOMAIN,ubistatic8-a.akamaihd.net
   - DOMAIN,ubistatic9-a.akamaihd.net
   - DOMAIN,ulrichsweb.serialssolutions.com
-  - DOMAIN,ut1-time.colorado.edu
   - DOMAIN,ut1-wwv.nist.gov
-  - DOMAIN,utcnist.colorado.edu
-  - DOMAIN,utcnist2.colorado.edu
-  - DOMAIN,utcnist3.colorado.edu
   - DOMAIN,uts-api.itunes.apple.com
   - DOMAIN,ve-dash-uk-live.akamaized.net
   - DOMAIN,ve-uhd-push-uk-live.akamaized.net
@@ -31800,6 +31806,7 @@ payload:
   - DOMAIN,vscode.search.windows.net
   - DOMAIN,vsmarketplacebadge.apphb.com
   - DOMAIN,wb-agora-hydra-file-storage-k1.s3.amazonaws.com
+  - DOMAIN,webchannel-alkalimakersuite-pa.clients.google.com
   - DOMAIN,webchannel-alkalimakersuite-pa.clients6.google.com
   - DOMAIN,weblive-hamivideo.cdn.hinet.net
   - DOMAIN,weblivea-hamivideo.cdn.hinet.net

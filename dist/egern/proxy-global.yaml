@@ -5302,6 +5302,7 @@ domain_suffix_set:
   - buycheapbeatsdreuk.com
   - buydrdrebeatbox.com
   - buyfast-paysmart.net
+  - buygpt.pro
   - buyingfacebooklikes.com
   - buyitnow.com
   - buyitnow.net
@@ -19843,7 +19844,6 @@ domain_suffix_set:
   - ntp.t.ring.gr.jp
   - ntp.tohoku.ac.jp
   - ntp.tut.ac.jp
-  - ntp.ufe.cz
   - ntp0.ring.gr.jp
   - ntp1.jst.mfeed.ad.jp
   - ntp1.plala.or.jp
@@ -22442,6 +22442,9 @@ domain_suffix_set:
   - qwant.de
   - qwant.fr
   - qwant.it
+  - qwen.ai
+  - qwen.com
+  - qwenlm.ai
   - qx.net
   - qysg.cc
   - qysg7.buzz
@@ -26383,7 +26386,6 @@ domain_suffix_set:
   - time-messenger.ru
   - time.com
   - time.gov
-  - time.nrc.ca
   - timefxapp.com
   - timeinc.net
   - timelinestoryteller.com
@@ -31147,7 +31149,11 @@ domain_set:
   - afa7f374f51cc8991.awsglobalaccelerator.com
   - agb9r0ad.qllfkl.com
   - ai.google.dev
+  - aicode.clients.google.com
+  - aicode.clients6.google.com
+  - alkalicore-pa.clients.google.com
   - alkalicore-pa.clients6.google.com
+  - alkalimakersuite-pa.clients.google.com
   - alkalimakersuite-pa.clients6.google.com
   - alt1-mtalk.google.com
   - alt2-mtalk.google.com
@@ -31163,6 +31169,7 @@ domain_set:
   - anime-rule34-world.b-cdn.net
   - antigravity-pa.googleapis.com
   - antigravity.googleapis.com
+  - antigravity.static.usercontent.goog
   - aod-pod-uk-live.akamaized.net
   - api-p.videomarket.jp
   - api.avax.network
@@ -31478,12 +31485,9 @@ domain_set:
   - ntdofifreepc-tgc.cdn.hinet.net
   - ntdofifreetv-tgc.cdn.hinet.net
   - ntdofifreevcpc-tgc.cdn.hinet.net
-  - ntp-b.nist.gov
-  - ntp-c.colorado.edu
-  - ntp-d.nist.gov
-  - ntp-wwv.nist.gov
   - ntp.time.nl
   - ntp.ubuntu.com
+  - ntp.ufe.cz
   - ntp0.ntp-servers.net
   - ntp1.ntp-servers.net
   - ntp1.time.nl
@@ -31682,6 +31686,7 @@ domain_set:
   - statics-marketingsites-eas-ms-com.akamaized.net
   - statics-marketingsites-eus-ms-com.akamaized.net
   - statics-marketingsites-wcus-ms-com.akamaized.net
+  - stdtime.gov.hk
   - steambroadcast.akamaized.net
   - steamcdn-a.akamaihd.net
   - steamcloudsweden.blob.core.windows.net
@@ -31725,11 +31730,16 @@ domain_set:
   - time.apple.com
   - time.asia.apple.com
   - time.aws.com
+  - time.chu.nrc.ca
   - time.cloudflare.com
   - time.euro.apple.com
   - time.facebook.com
   - time.google.com
+  - time.hko.hk
   - time.nist.gov
+  - time.nrc.ca
+  - time.smg.gov.mo
+  - time.ufe.cz
   - time.windows.com
   - time1.facebook.com
   - time1.google.com
@@ -31775,11 +31785,7 @@ domain_set:
   - ubistatic8-a.akamaihd.net
   - ubistatic9-a.akamaihd.net
   - ulrichsweb.serialssolutions.com
-  - ut1-time.colorado.edu
   - ut1-wwv.nist.gov
-  - utcnist.colorado.edu
-  - utcnist2.colorado.edu
-  - utcnist3.colorado.edu
   - uts-api.itunes.apple.com
   - ve-dash-uk-live.akamaized.net
   - ve-uhd-push-uk-live.akamaized.net
@@ -31803,6 +31809,7 @@ domain_set:
   - vscode.search.windows.net
   - vsmarketplacebadge.apphb.com
   - wb-agora-hydra-file-storage-k1.s3.amazonaws.com
+  - webchannel-alkalimakersuite-pa.clients.google.com
   - webchannel-alkalimakersuite-pa.clients6.google.com
   - weblive-hamivideo.cdn.hinet.net
   - weblivea-hamivideo.cdn.hinet.net

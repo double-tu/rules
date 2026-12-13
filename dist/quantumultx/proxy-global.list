@@ -5301,6 +5301,7 @@ HOST-SUFFIX,buycheapbeatsbydreshop.com
 HOST-SUFFIX,buycheapbeatsdreuk.com
 HOST-SUFFIX,buydrdrebeatbox.com
 HOST-SUFFIX,buyfast-paysmart.net
+HOST-SUFFIX,buygpt.pro
 HOST-SUFFIX,buyingfacebooklikes.com
 HOST-SUFFIX,buyitnow.com
 HOST-SUFFIX,buyitnow.net
@@ -19842,7 +19843,6 @@ HOST-SUFFIX,ntp.se
 HOST-SUFFIX,ntp.t.ring.gr.jp
 HOST-SUFFIX,ntp.tohoku.ac.jp
 HOST-SUFFIX,ntp.tut.ac.jp
-HOST-SUFFIX,ntp.ufe.cz
 HOST-SUFFIX,ntp0.ring.gr.jp
 HOST-SUFFIX,ntp1.jst.mfeed.ad.jp
 HOST-SUFFIX,ntp1.plala.or.jp
@@ -22441,6 +22441,9 @@ HOST-SUFFIX,qwant.com
 HOST-SUFFIX,qwant.de
 HOST-SUFFIX,qwant.fr
 HOST-SUFFIX,qwant.it
+HOST-SUFFIX,qwen.ai
+HOST-SUFFIX,qwen.com
+HOST-SUFFIX,qwenlm.ai
 HOST-SUFFIX,qx.net
 HOST-SUFFIX,qysg.cc
 HOST-SUFFIX,qysg7.buzz
@@ -26382,7 +26385,6 @@ HOST-SUFFIX,timdir.com
 HOST-SUFFIX,time-messenger.ru
 HOST-SUFFIX,time.com
 HOST-SUFFIX,time.gov
-HOST-SUFFIX,time.nrc.ca
 HOST-SUFFIX,timefxapp.com
 HOST-SUFFIX,timeinc.net
 HOST-SUFFIX,timelinestoryteller.com
@@ -31144,7 +31146,11 @@ HOST,adobeereg.com
 HOST,afa7f374f51cc8991.awsglobalaccelerator.com
 HOST,agb9r0ad.qllfkl.com
 HOST,ai.google.dev
+HOST,aicode.clients.google.com
+HOST,aicode.clients6.google.com
+HOST,alkalicore-pa.clients.google.com
 HOST,alkalicore-pa.clients6.google.com
+HOST,alkalimakersuite-pa.clients.google.com
 HOST,alkalimakersuite-pa.clients6.google.com
 HOST,alt1-mtalk.google.com
 HOST,alt2-mtalk.google.com
@@ -31160,6 +31166,7 @@ HOST,angle.com.tw
 HOST,anime-rule34-world.b-cdn.net
 HOST,antigravity-pa.googleapis.com
 HOST,antigravity.googleapis.com
+HOST,antigravity.static.usercontent.goog
 HOST,aod-pod-uk-live.akamaized.net
 HOST,api-p.videomarket.jp
 HOST,api.avax.network
@@ -31475,12 +31482,9 @@ HOST,ntdofifreemobile-tgc.cdn.hinet.net
 HOST,ntdofifreepc-tgc.cdn.hinet.net
 HOST,ntdofifreetv-tgc.cdn.hinet.net
 HOST,ntdofifreevcpc-tgc.cdn.hinet.net
-HOST,ntp-b.nist.gov
-HOST,ntp-c.colorado.edu
-HOST,ntp-d.nist.gov
-HOST,ntp-wwv.nist.gov
 HOST,ntp.time.nl
 HOST,ntp.ubuntu.com
+HOST,ntp.ufe.cz
 HOST,ntp0.ntp-servers.net
 HOST,ntp1.ntp-servers.net
 HOST,ntp1.time.nl
@@ -31679,6 +31683,7 @@ HOST,static.siege-amazon.com
 HOST,statics-marketingsites-eas-ms-com.akamaized.net
 HOST,statics-marketingsites-eus-ms-com.akamaized.net
 HOST,statics-marketingsites-wcus-ms-com.akamaized.net
+HOST,stdtime.gov.hk
 HOST,steambroadcast.akamaized.net
 HOST,steamcdn-a.akamaihd.net
 HOST,steamcloudsweden.blob.core.windows.net
@@ -31722,11 +31727,16 @@ HOST,time-e-wwv.nist.gov
 HOST,time.apple.com
 HOST,time.asia.apple.com
 HOST,time.aws.com
+HOST,time.chu.nrc.ca
 HOST,time.cloudflare.com
 HOST,time.euro.apple.com
 HOST,time.facebook.com
 HOST,time.google.com
+HOST,time.hko.hk
 HOST,time.nist.gov
+HOST,time.nrc.ca
+HOST,time.smg.gov.mo
+HOST,time.ufe.cz
 HOST,time.windows.com
 HOST,time1.facebook.com
 HOST,time1.google.com
@@ -31772,11 +31782,7 @@ HOST,ubistatic7-a.akamaihd.net
 HOST,ubistatic8-a.akamaihd.net
 HOST,ubistatic9-a.akamaihd.net
 HOST,ulrichsweb.serialssolutions.com
-HOST,ut1-time.colorado.edu
 HOST,ut1-wwv.nist.gov
-HOST,utcnist.colorado.edu
-HOST,utcnist2.colorado.edu
-HOST,utcnist3.colorado.edu
 HOST,uts-api.itunes.apple.com
 HOST,ve-dash-uk-live.akamaized.net
 HOST,ve-uhd-push-uk-live.akamaized.net
@@ -31800,6 +31806,7 @@ HOST,vscode.blob.core.windows.net
 HOST,vscode.search.windows.net
 HOST,vsmarketplacebadge.apphb.com
 HOST,wb-agora-hydra-file-storage-k1.s3.amazonaws.com
+HOST,webchannel-alkalimakersuite-pa.clients.google.com
 HOST,webchannel-alkalimakersuite-pa.clients6.google.com
 HOST,weblive-hamivideo.cdn.hinet.net
 HOST,weblivea-hamivideo.cdn.hinet.net
