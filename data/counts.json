@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T16:57:14Z",
+  "generated_at": "2026-12-16T10:16:05Z",
   "categories": {
     "adblock": {
       "entries": 8409,
@@ -18,9 +18,9 @@
       "origin": "auto"
     },
     "ai": {
-      "entries": 377,
+      "entries": 378,
       "by_kind": {
-        "DOMAIN-SUFFIX": 276,
+        "DOMAIN-SUFFIX": 277,
         "DOMAIN": 80,
         "DOMAIN-KEYWORD": 12,
         "DOMAIN-REGEX": 2,
@@ -137,9 +137,9 @@
       "origin": "auto"
     },
     "google": {
-      "entries": 7605,
+      "entries": 7608,
       "by_kind": {
-        "DOMAIN-SUFFIX": 901,
+        "DOMAIN-SUFFIX": 904,
         "DOMAIN": 15,
         "DOMAIN-KEYWORD": 5,
         "USER-AGENT": 3,
@@ -384,9 +384,9 @@
       "origin": "manual"
     },
     "youtube": {
-      "entries": 193,
+      "entries": 194,
       "by_kind": {
-        "DOMAIN-SUFFIX": 179,
+        "DOMAIN-SUFFIX": 180,
         "DOMAIN": 3,
         "DOMAIN-KEYWORD": 1,
         "USER-AGENT": 7,
