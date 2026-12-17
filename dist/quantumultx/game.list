@@ -937,7 +937,6 @@ HOST,blzdist-ow.necdn.leihuo.netease.com
 HOST,blzdist-phx.necdn.leihuo.netease.com
 HOST,blzdist-wow.necdn.leihuo.netease.com
 HOST,c.ppy.sh
-HOST,client.hikarifield.co.jp
 HOST,cloudsync-prod.s3.amazonaws.com
 HOST,d1unuk07s6td74.cloudfront.net
 HOST,d348twzf7a8p5.cloudfront.net
@@ -945,7 +944,6 @@ HOST,datarouter.apps.netherrealm.com
 HOST,devforum-uploads.s3.dualstack.us-east-2.amazonaws.com
 HOST,dl.delivery.mp.microsoft.com
 HOST,dlgarenanow-a.akamaihd.net
-HOST,download.hikarifield.co.jp
 HOST,doy2mn9upadnk.cloudfront.net
 HOST,eaasserts-a.akamaihd.net
 HOST,epicgames-download1-1251447533.file.myqcloud.com

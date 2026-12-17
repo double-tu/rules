@@ -239,4 +239,8 @@ payload:
   - DOMAIN-SUFFIX,watchdisneyfe.com
   - DOMAIN-SUFFIX,watchespn.com
   - DOMAIN-SUFFIX,wwwhuluplus.com
+  - DOMAIN,disney.my.sentry.io
+  - DOMAIN,disneyplus.com.ssl.sc.omtrdc.net
+  - DOMAIN,espn.hb.omtrdc.net
+  - DOMAIN,espndotcom.tt.omtrdc.net
   - DOMAIN-REGEX,^hses[1-7]?\.akamaized\.net$

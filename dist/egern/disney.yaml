@@ -241,6 +241,12 @@ domain_suffix_set:
   - watchespn.com
   - wwwhuluplus.com
 
+domain_set:
+  - disney.my.sentry.io
+  - disneyplus.com.ssl.sc.omtrdc.net
+  - espn.hb.omtrdc.net
+  - espndotcom.tt.omtrdc.net
+
 domain_regex_set:
   - "^hses[1-7]?\\.akamaized\\.net$"
 

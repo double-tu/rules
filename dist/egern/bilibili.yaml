@@ -124,6 +124,7 @@ domain_set:
   - p.bstarstatic.com
   - upos-bstar-mirrorakam.akamaized.net
   - upos-bstar1-mirrorakam.akamaized.net
+  - upos-hz-mirrorakam.akamaized.net
 
 user_agent_set:
   - "*bili*"

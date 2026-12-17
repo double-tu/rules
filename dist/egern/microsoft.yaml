@@ -666,10 +666,12 @@ domain_suffix_set:
   - signalr.net
   - skydrive.wns.windows.com
   - skype
+  - skype-edf.akadns.net
   - skype.com
   - skype.net
   - skypeassets.com
   - skypeassets.net
+  - skypedata.akadns.net
   - skypeforbusiness.com
   - sovcloud-mx.cn
   - sovcloud-static.cn
@@ -794,6 +796,14 @@ domain_set:
   - github-production-repository-image-32fea6.s3.amazonaws.com
   - github-production-upload-manifest-file-7fdce7.s3.amazonaws.com
   - github-production-user-asset-6210df.s3.amazonaws.com
+  - img-prod-cms-rt-microsoft-com.akamaized.net
+  - img-s-msn-com.akamaized.net
+  - mwf-service.akamaized.net
+  - officecdn-microsoft-com.akamaized.net
+  - rink.hockeyapp.net
+  - statics-marketingsites-eas-ms-com.akamaized.net
+  - statics-marketingsites-eus-ms-com.akamaized.net
+  - statics-marketingsites-wcus-ms-com.akamaized.net
   - vsmarketplacebadge.apphb.com
 
 domain_keyword_set:

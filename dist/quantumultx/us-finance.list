@@ -443,6 +443,7 @@ HOST,ck-assets.imgix.net
 HOST,ck-content.imgix.net
 HOST,creditkarmacdn-a.akamaihd.net
 HOST,us.hsbc.com
+HOST,venmo.s3.amazonaws.com
 HOST-KEYWORD,paypal
 HOST-KEYWORD,zelle
 HOST-KEYWORD,zellepay

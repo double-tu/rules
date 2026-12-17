@@ -121,6 +121,7 @@ HOST,p-bstarstatic.akamaized.net
 HOST,p.bstarstatic.com
 HOST,upos-bstar-mirrorakam.akamaized.net
 HOST,upos-bstar1-mirrorakam.akamaized.net
+HOST,upos-hz-mirrorakam.akamaized.net
 IP-CIDR,106.75.74.76/32,no-resolve
 IP-CIDR,111.206.25.147/32,no-resolve
 IP-CIDR,119.3.238.64/32,no-resolve

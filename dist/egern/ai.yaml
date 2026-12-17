@@ -201,6 +201,7 @@ domain_suffix_set:
   - openai.org
   - openaiapi-site.azureedge.net
   - openaicom.imgix.net
+  - openaifoundation.org
   - openaimerge.com
   - openart.ai
   - openclaw.ai
@@ -254,6 +255,7 @@ domain_suffix_set:
   - suno.com
   - synthesia.io
   - syntx.ai
+  - tabbit.ai
   - tabnine.com
   - talkai.info
   - tapnow.ai

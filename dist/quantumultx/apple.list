@@ -70,7 +70,6 @@ HOST-SUFFIX,appl-e.com
 HOST-SUFFIX,appl.com
 HOST-SUFFIX,appl4e.com
 HOST-SUFFIX,appla.com
-HOST-SUFFIX,appldnld.apple.com.edgesuite.net
 HOST-SUFFIX,apple
 HOST-SUFFIX,apple-appstore.cn
 HOST-SUFFIX,apple-cloudkit.com
@@ -125,6 +124,7 @@ HOST-SUFFIX,apple.co.th
 HOST-SUFFIX,apple.co.uk
 HOST-SUFFIX,apple.com
 HOST-SUFFIX,apple.com.af
+HOST-SUFFIX,apple.com.akadns.net
 HOST-SUFFIX,apple.com.au
 HOST-SUFFIX,apple.com.bo
 HOST-SUFFIX,apple.com.br
@@ -757,6 +757,7 @@ HOST-SUFFIX,casquesbeatsaudio.com
 HOST-SUFFIX,catalina.hk
 HOST-SUFFIX,cdn-apple-mapkit.com
 HOST-SUFFIX,cdn-apple.com
+HOST-SUFFIX,cdn-apple.com.akadns.net
 HOST-SUFFIX,cheap-beats-by-dre.net
 HOST-SUFFIX,cheap-beatsbydre.com
 HOST-SUFFIX,cheapbagshoes.com
@@ -819,6 +820,7 @@ HOST-SUFFIX,cnshopin.com
 HOST-SUFFIX,cooliphonecasesstore.com
 HOST-SUFFIX,coolmonster.net
 HOST-SUFFIX,coreml.net
+HOST-SUFFIX,courier-push-apple.com.akadns.net
 HOST-SUFFIX,cozydrdrebeats.com
 HOST-SUFFIX,cqcorea.com
 HOST-SUFFIX,crashlytics.com
@@ -1011,6 +1013,7 @@ HOST-SUFFIX,icloud-isupport.com
 HOST-SUFFIX,icloud-sandbox.com
 HOST-SUFFIX,icloud.ch
 HOST-SUFFIX,icloud.com
+HOST-SUFFIX,icloud.com.akadns.net
 HOST-SUFFIX,icloud.com.cn
 HOST-SUFFIX,icloud.com.edgekey.net
 HOST-SUFFIX,icloud.de
@@ -1199,6 +1202,7 @@ HOST-SUFFIX,itun.es
 HOST-SUFFIX,itunbes.com
 HOST-SUFFIX,ituneas.com
 HOST-SUFFIX,itunes-apple.cn
+HOST-SUFFIX,itunes-apple.com.akadns.net
 HOST-SUFFIX,itunes-radio.net
 HOST-SUFFIX,itunes.ca
 HOST-SUFFIX,itunes.co
@@ -1248,6 +1252,7 @@ HOST-SUFFIX,livephotos.tv
 HOST-SUFFIX,lojaiphone.com.br
 HOST-SUFFIX,lovebeatsdr.com
 HOST-SUFFIX,lovemarca.com
+HOST-SUFFIX,ls-apple.com.akadns.net
 HOST-SUFFIX,ls.apple.com.edgesuite.net
 HOST-SUFFIX,luckyissue.com
 HOST-SUFFIX,lyzsxx.com
@@ -1413,6 +1418,7 @@ HOST-SUFFIX,onlyiphone5case.com
 HOST-SUFFIX,onsalekey.com
 HOST-SUFFIX,onsaletrend.com
 HOST-SUFFIX,organicfruitapps.com
+HOST-SUFFIX,origin-apple.com.akadns.net
 HOST-SUFFIX,outletbeatsshop.com
 HOST-SUFFIX,overapple.com
 HOST-SUFFIX,pascherbeatsmonster.com
@@ -1430,6 +1436,7 @@ HOST-SUFFIX,powerbook.eu
 HOST-SUFFIX,promonsterbeatsbydre.com
 HOST-SUFFIX,prostudiobeatscybersale.com
 HOST-SUFFIX,pullstring.net
+HOST-SUFFIX,push-apple.com.akadns.net
 HOST-SUFFIX,quatrowireless.com
 HOST-SUFFIX,quicktime.cc
 HOST-SUFFIX,quicktime.com
@@ -1623,6 +1630,7 @@ HOST,cl1-cdn.origin-apple.com.akadns.net
 HOST,cl1.apple.com
 HOST,cl2-cn.apple.com
 HOST,cl2.apple.com
+HOST,cl2.apple.com.edgekey.net.globalredir.akadns.net
 HOST,cl3-cdn.origin-apple.com.akadns.net
 HOST,cl3.apple.com
 HOST,cl4-cdn.origin-apple.com.akadns.net

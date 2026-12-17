@@ -71,7 +71,6 @@ domain_suffix_set:
   - appl.com
   - appl4e.com
   - appla.com
-  - appldnld.apple.com.edgesuite.net
   - apple
   - apple-appstore.cn
   - apple-cloudkit.com
@@ -126,6 +125,7 @@ domain_suffix_set:
   - apple.co.uk
   - apple.com
   - apple.com.af
+  - apple.com.akadns.net
   - apple.com.au
   - apple.com.bo
   - apple.com.br
@@ -758,6 +758,7 @@ domain_suffix_set:
   - catalina.hk
   - cdn-apple-mapkit.com
   - cdn-apple.com
+  - cdn-apple.com.akadns.net
   - cheap-beats-by-dre.net
   - cheap-beatsbydre.com
   - cheapbagshoes.com
@@ -820,6 +821,7 @@ domain_suffix_set:
   - cooliphonecasesstore.com
   - coolmonster.net
   - coreml.net
+  - courier-push-apple.com.akadns.net
   - cozydrdrebeats.com
   - cqcorea.com
   - crashlytics.com
@@ -1012,6 +1014,7 @@ domain_suffix_set:
   - icloud-sandbox.com
   - icloud.ch
   - icloud.com
+  - icloud.com.akadns.net
   - icloud.com.cn
   - icloud.com.edgekey.net
   - icloud.de
@@ -1200,6 +1203,7 @@ domain_suffix_set:
   - itunbes.com
   - ituneas.com
   - itunes-apple.cn
+  - itunes-apple.com.akadns.net
   - itunes-radio.net
   - itunes.ca
   - itunes.co
@@ -1249,6 +1253,7 @@ domain_suffix_set:
   - lojaiphone.com.br
   - lovebeatsdr.com
   - lovemarca.com
+  - ls-apple.com.akadns.net
   - ls.apple.com.edgesuite.net
   - luckyissue.com
   - lyzsxx.com
@@ -1414,6 +1419,7 @@ domain_suffix_set:
   - onsalekey.com
   - onsaletrend.com
   - organicfruitapps.com
+  - origin-apple.com.akadns.net
   - outletbeatsshop.com
   - overapple.com
   - pascherbeatsmonster.com
@@ -1431,6 +1437,7 @@ domain_suffix_set:
   - promonsterbeatsbydre.com
   - prostudiobeatscybersale.com
   - pullstring.net
+  - push-apple.com.akadns.net
   - quatrowireless.com
   - quicktime.cc
   - quicktime.com
@@ -1626,6 +1633,7 @@ domain_set:
   - cl1.apple.com
   - cl2-cn.apple.com
   - cl2.apple.com
+  - cl2.apple.com.edgekey.net.globalredir.akadns.net
   - cl3-cdn.origin-apple.com.akadns.net
   - cl3.apple.com
   - cl4-cdn.origin-apple.com.akadns.net

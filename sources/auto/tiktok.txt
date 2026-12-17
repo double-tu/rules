@@ -2,6 +2,8 @@
 # auto: 3 成功 / 0 走缓存 / 0 失败，去重后如下
 # 由 scripts/collect.py 生成，勿手改（改 upstreams.yml）
 
+DOMAIN-SUFFIX,abtest-sg-tiktok.byteoversea.com
+DOMAIN-SUFFIX,abtest-va-tiktok.byteoversea.com
 DOMAIN-SUFFIX,bytedance.com
 DOMAIN-SUFFIX,bytedance.net
 DOMAIN-SUFFIX,bytedapm.com
@@ -21,6 +23,7 @@ DOMAIN-SUFFIX,capcut.com
 DOMAIN-SUFFIX,capcutapi.com
 DOMAIN-SUFFIX,capcutapi.us
 DOMAIN-SUFFIX,capcutstatic.com
+DOMAIN-SUFFIX,dm-maliva16.byteoversea.com
 DOMAIN-SUFFIX,dm.bytedance.com
 DOMAIN-SUFFIX,gts.byteoversea.net
 DOMAIN-SUFFIX,ibytedtos.com
@@ -29,13 +32,21 @@ DOMAIN-SUFFIX,ipstatp.com
 DOMAIN-SUFFIX,isnssdk.com
 DOMAIN-SUFFIX,lf1-ttcdn-tos.pstatp.com
 DOMAIN-SUFFIX,marscode.com
+DOMAIN-SUFFIX,mon-va.byteoversea.com
+DOMAIN-SUFFIX,mon.byteoversea.com
 DOMAIN-SUFFIX,muscdn.com
 DOMAIN-SUFFIX,musemuse.cn
 DOMAIN-SUFFIX,musical.ly
 DOMAIN-SUFFIX,musically.ly
 DOMAIN-SUFFIX,p1-tt-ipv6.byteimg.com
 DOMAIN-SUFFIX,p1-tt.byteimg.com
+DOMAIN-SUFFIX,p16-ad-sg.ibyteimg.com
+DOMAIN-SUFFIX,p16-tiktok-sg.ibyteimg.com
+DOMAIN-SUFFIX,p16-tiktok-sign-va-h2.ibyteimg.com
+DOMAIN-SUFFIX,p16-tiktok-va-h2.ibyteimg.com
+DOMAIN-SUFFIX,p16-tiktok-va.ibyteimg.com
 DOMAIN-SUFFIX,p16-tiktokcdn-com.akamaized.net
+DOMAIN-SUFFIX,p16-va-tiktok.ibyteimg.com
 DOMAIN-SUFFIX,p16.hypstarcdn.com
 DOMAIN-SUFFIX,p26-tt.byteimg.com
 DOMAIN-SUFFIX,p3-tt-ipv6.byteimg.com
@@ -60,6 +71,7 @@ DOMAIN-SUFFIX,pull-rtmp-l6-hs.pstatp.com
 DOMAIN-SUFFIX,quic-tiktok-core-proxy-i18n-gcpva.byteoversea.net
 DOMAIN-SUFFIX,quic-tiktok-proxy-i18n-gcpva.byteoversea.net
 DOMAIN-SUFFIX,sf1-ttcdn-tos.pstatp.com
+DOMAIN-SUFFIX,sf16-ttcdn-tos.ipstatp.com
 DOMAIN-SUFFIX,sf6-ttcdn-tos.pstatp.com
 DOMAIN-SUFFIX,sgali3.l.byteoversea.net
 DOMAIN-SUFFIX,sgpstatp.com
@@ -133,6 +145,8 @@ DOMAIN-SUFFIX,ttwebview.com
 DOMAIN-SUFFIX,ttwstatic.com
 DOMAIN-SUFFIX,tzvbfs.com
 DOMAIN-SUFFIX,v16-tiktokcdn-com.akamaized.net
+DOMAIN-SUFFIX,verification-va.byteoversea.com
+DOMAIN-SUFFIX,xlog-va.byteoversea.com
 DOMAIN,api.snapkit.com
 DOMAIN,cocacola.co.jp
 DOMAIN,courses.snapsolve.com
@@ -149,6 +163,7 @@ DOMAIN,musically-alternate.app.link
 DOMAIN,musically.app.link
 DOMAIN,p1-tt-ipv6.byteimg.com
 DOMAIN,p1-tt.byteimg.com
+DOMAIN,p16-tiktok-dm-sticker-sign-sg.ibyteimg.com
 DOMAIN,p16-tiktokcdn-com.akamaized.net
 DOMAIN,p26-tt.byteimg.com
 DOMAIN,p3-tt-ipv6.byteimg.com

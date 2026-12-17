@@ -200,6 +200,7 @@ HOST-SUFFIX,openai.com.cdn.cloudflare.net
 HOST-SUFFIX,openai.org
 HOST-SUFFIX,openaiapi-site.azureedge.net
 HOST-SUFFIX,openaicom.imgix.net
+HOST-SUFFIX,openaifoundation.org
 HOST-SUFFIX,openaimerge.com
 HOST-SUFFIX,openart.ai
 HOST-SUFFIX,openclaw.ai
@@ -253,6 +254,7 @@ HOST-SUFFIX,suno.ai
 HOST-SUFFIX,suno.com
 HOST-SUFFIX,synthesia.io
 HOST-SUFFIX,syntx.ai
+HOST-SUFFIX,tabbit.ai
 HOST-SUFFIX,tabnine.com
 HOST-SUFFIX,talkai.info
 HOST-SUFFIX,tapnow.ai

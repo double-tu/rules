@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T10:16:05Z",
+  "generated_at": "2026-12-17T03:26:49Z",
   "categories": {
     "adblock": {
       "entries": 8409,
@@ -18,9 +18,9 @@
       "origin": "auto"
     },
     "ai": {
-      "entries": 378,
+      "entries": 380,
       "by_kind": {
-        "DOMAIN-SUFFIX": 277,
+        "DOMAIN-SUFFIX": 279,
         "DOMAIN": 80,
         "DOMAIN-KEYWORD": 12,
         "DOMAIN-REGEX": 2,
@@ -49,10 +49,10 @@
       "origin": "auto"
     },
     "apple": {
-      "entries": 1900,
+      "entries": 1908,
       "by_kind": {
-        "DOMAIN-SUFFIX": 1558,
-        "DOMAIN": 273,
+        "DOMAIN-SUFFIX": 1565,
+        "DOMAIN": 274,
         "DOMAIN-KEYWORD": 8,
         "DOMAIN-WILDCARD": 15,
         "USER-AGENT": 32,
@@ -66,10 +66,10 @@
       "origin": "auto"
     },
     "bilibili": {
-      "entries": 132,
+      "entries": 133,
       "by_kind": {
         "DOMAIN-SUFFIX": 67,
-        "DOMAIN": 53,
+        "DOMAIN": 54,
         "USER-AGENT": 4,
         "IP-CIDR": 8
       },
@@ -96,9 +96,10 @@
       "origin": "auto"
     },
     "disney": {
-      "entries": 240,
+      "entries": 244,
       "by_kind": {
         "DOMAIN-SUFFIX": 238,
+        "DOMAIN": 4,
         "DOMAIN-REGEX": 1,
         "USER-AGENT": 1
       },
@@ -109,10 +110,10 @@
       "origin": "auto"
     },
     "game": {
-      "entries": 1072,
+      "entries": 1070,
       "by_kind": {
         "DOMAIN-SUFFIX": 925,
-        "DOMAIN": 81,
+        "DOMAIN": 79,
         "DOMAIN-KEYWORD": 4,
         "DOMAIN-REGEX": 4,
         "IP-CIDR": 58
@@ -124,10 +125,10 @@
       "origin": "auto"
     },
     "github": {
-      "entries": 78,
+      "entries": 77,
       "by_kind": {
-        "DOMAIN-SUFFIX": 49,
-        "DOMAIN": 28,
+        "DOMAIN-SUFFIX": 46,
+        "DOMAIN": 30,
         "DOMAIN-KEYWORD": 1
       },
       "title": "GitHub",
@@ -140,11 +141,11 @@
       "entries": 7608,
       "by_kind": {
         "DOMAIN-SUFFIX": 904,
-        "DOMAIN": 15,
+        "DOMAIN": 33,
         "DOMAIN-KEYWORD": 5,
         "USER-AGENT": 3,
-        "IP-CIDR": 3048,
-        "IP-CIDR6": 3633
+        "IP-CIDR": 3035,
+        "IP-CIDR6": 3628
       },
       "title": "谷歌服务",
       "heavy": false,
@@ -153,9 +154,9 @@
       "origin": "auto"
     },
     "hbo": {
-      "entries": 93,
+      "entries": 94,
       "by_kind": {
-        "DOMAIN-SUFFIX": 91,
+        "DOMAIN-SUFFIX": 92,
         "USER-AGENT": 2
       },
       "title": "HBO",
@@ -193,10 +194,10 @@
       "origin": "auto"
     },
     "microsoft": {
-      "entries": 798,
+      "entries": 808,
       "by_kind": {
-        "DOMAIN-SUFFIX": 782,
-        "DOMAIN": 9,
+        "DOMAIN-SUFFIX": 784,
+        "DOMAIN": 17,
         "DOMAIN-KEYWORD": 4,
         "USER-AGENT": 3
       },
@@ -207,15 +208,15 @@
       "origin": "auto"
     },
     "netflix": {
-      "entries": 1568,
+      "entries": 1675,
       "by_kind": {
         "DOMAIN-SUFFIX": 30,
         "DOMAIN": 3,
         "DOMAIN-KEYWORD": 4,
         "DOMAIN-REGEX": 4,
         "USER-AGENT": 1,
-        "IP-CIDR": 1327,
-        "IP-CIDR6": 199
+        "IP-CIDR": 1350,
+        "IP-CIDR6": 283
       },
       "title": "Netflix",
       "heavy": false,
@@ -254,12 +255,12 @@
       "origin": "auto"
     },
     "social": {
-      "entries": 851,
+      "entries": 723,
       "by_kind": {
-        "DOMAIN-SUFFIX": 773,
-        "DOMAIN": 6,
-        "DOMAIN-KEYWORD": 5,
-        "IP-CIDR": 63,
+        "DOMAIN-SUFFIX": 699,
+        "DOMAIN": 9,
+        "DOMAIN-KEYWORD": 1,
+        "IP-CIDR": 10,
         "IP-CIDR6": 4
       },
       "title": "国际社交（Instagram / Discord / 其他）",
@@ -269,10 +270,10 @@
       "origin": "auto"
     },
     "spotify": {
-      "entries": 35,
+      "entries": 37,
       "by_kind": {
         "DOMAIN-SUFFIX": 24,
-        "DOMAIN": 6,
+        "DOMAIN": 8,
         "DOMAIN-KEYWORD": 2,
         "USER-AGENT": 1,
         "IP-CIDR": 2
@@ -299,10 +300,10 @@
       "origin": "auto"
     },
     "tiktok": {
-      "entries": 166,
+      "entries": 181,
       "by_kind": {
-        "DOMAIN-SUFFIX": 131,
-        "DOMAIN": 25,
+        "DOMAIN-SUFFIX": 145,
+        "DOMAIN": 26,
         "DOMAIN-KEYWORD": 9,
         "USER-AGENT": 1
       },
@@ -359,10 +360,10 @@
       "origin": "auto"
     },
     "us-finance": {
-      "entries": 446,
+      "entries": 447,
       "by_kind": {
         "DOMAIN-SUFFIX": 438,
-        "DOMAIN": 4,
+        "DOMAIN": 5,
         "DOMAIN-KEYWORD": 3,
         "USER-AGENT": 1
       },

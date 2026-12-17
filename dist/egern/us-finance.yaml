@@ -446,6 +446,7 @@ domain_set:
   - ck-content.imgix.net
   - creditkarmacdn-a.akamaihd.net
   - us.hsbc.com
+  - venmo.s3.amazonaws.com
 
 domain_keyword_set:
   - paypal

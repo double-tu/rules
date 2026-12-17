@@ -443,6 +443,7 @@ payload:
   - DOMAIN,ck-content.imgix.net
   - DOMAIN,creditkarmacdn-a.akamaihd.net
   - DOMAIN,us.hsbc.com
+  - DOMAIN,venmo.s3.amazonaws.com
   - DOMAIN-KEYWORD,paypal
   - DOMAIN-KEYWORD,zelle
   - DOMAIN-KEYWORD,zellepay
