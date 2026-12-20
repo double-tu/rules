@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T02:13:12Z",
+  "generated_at": "2026-12-20T02:29:00Z",
   "categories": {
     "adblock": {
       "entries": 8409,
@@ -80,10 +80,10 @@
       "origin": "auto"
     },
     "cn-direct": {
-      "entries": 125757,
+      "entries": 125642,
       "by_kind": {
-        "DOMAIN-SUFFIX": 112351,
-        "DOMAIN": 776,
+        "DOMAIN-SUFFIX": 112677,
+        "DOMAIN": 335,
         "DOMAIN-KEYWORD": 13,
         "USER-AGENT": 61,
         "IP-CIDR": 8244,
@@ -239,11 +239,12 @@
       "origin": "auto"
     },
     "proxy-global": {
-      "entries": 32428,
+      "entries": 32169,
       "by_kind": {
-        "DOMAIN-SUFFIX": 31118,
-        "DOMAIN": 805,
+        "DOMAIN-SUFFIX": 31348,
+        "DOMAIN": 310,
         "DOMAIN-KEYWORD": 13,
+        "DOMAIN-REGEX": 6,
         "USER-AGENT": 5,
         "IP-CIDR": 391,
         "IP-CIDR6": 96
