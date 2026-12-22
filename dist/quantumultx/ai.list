@@ -379,6 +379,7 @@ HOST,production-copilot-host.webpubsub.azure.com
 HOST,production-openaicom-storage.azureedge.net
 HOST,q-developer-integration.us-east-1.api.aws
 HOST,r.bing.com
+HOST,rum.browser-intake-datadoghq.com
 HOST,self.events.data.microsoft.com
 HOST,servd-anthropic-website.b-cdn.net
 HOST,server.codeium.com

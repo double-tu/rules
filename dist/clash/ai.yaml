@@ -379,6 +379,7 @@ payload:
   - DOMAIN,production-openaicom-storage.azureedge.net
   - DOMAIN,q-developer-integration.us-east-1.api.aws
   - DOMAIN,r.bing.com
+  - DOMAIN,rum.browser-intake-datadoghq.com
   - DOMAIN,self.events.data.microsoft.com
   - DOMAIN,servd-anthropic-website.b-cdn.net
   - DOMAIN,server.codeium.com

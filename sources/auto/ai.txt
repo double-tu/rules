@@ -380,6 +380,7 @@ DOMAIN,production-copilot-host.webpubsub.azure.com
 DOMAIN,production-openaicom-storage.azureedge.net
 DOMAIN,q-developer-integration.us-east-1.api.aws
 DOMAIN,r.bing.com
+DOMAIN,rum.browser-intake-datadoghq.com
 DOMAIN,self.events.data.microsoft.com
 DOMAIN,servd-anthropic-website.b-cdn.net
 DOMAIN,server.codeium.com
@@ -407,7 +408,9 @@ DOMAIN-REGEX,^chatgpt-async-webps-prod-\s+-\d+\.webpubsub\.azure\.com$
 DOMAIN-WILDCARD,scontent-*.xx.fbcdn.net
 IP-CIDR,160.79.104.0/21
 IP-CIDR,199.47.142.0/23
+IP-CIDR,24.199.123.28/32
 IP-CIDR,24.199.123.28/32,no-resolve
+IP-CIDR,64.23.132.171/32
 IP-CIDR,64.23.132.171/32,no-resolve
 IP-CIDR6,2604:f20::/32
 IP-CIDR6,2607:6bc0::/32

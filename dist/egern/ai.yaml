@@ -382,6 +382,7 @@ domain_set:
   - production-openaicom-storage.azureedge.net
   - q-developer-integration.us-east-1.api.aws
   - r.bing.com
+  - rum.browser-intake-datadoghq.com
   - self.events.data.microsoft.com
   - servd-anthropic-website.b-cdn.net
   - server.codeium.com
