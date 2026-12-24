@@ -11,6 +11,7 @@ HOST-SUFFIX,ai.meta.com
 HOST-SUFFIX,ai.studio
 HOST-SUFFIX,aidemos.meta.com
 HOST-SUFFIX,aihubmix.com
+HOST-SUFFIX,aiva.ai
 HOST-SUFFIX,algolia.net
 HOST-SUFFIX,ampcode.com
 HOST-SUFFIX,ampworkers.com
@@ -32,6 +33,7 @@ HOST-SUFFIX,auth0.com
 HOST-SUFFIX,aws.dev
 HOST-SUFFIX,awsapps.com
 HOST-SUFFIX,awsstatic.com
+HOST-SUFFIX,beatoven.ai
 HOST-SUFFIX,bfl.ai
 HOST-SUFFIX,bing-shopping.microsoft-falcon.io
 HOST-SUFFIX,bolt.new
@@ -118,6 +120,7 @@ HOST-SUFFIX,eigent.ai
 HOST-SUFFIX,elevenlabs.com
 HOST-SUFFIX,elevenlabs.io
 HOST-SUFFIX,elevenlabsusercontent.com
+HOST-SUFFIX,elevenmusic.io
 HOST-SUFFIX,envato-static.com
 HOST-SUFFIX,envato.com
 HOST-SUFFIX,envatousercontent.com
@@ -133,6 +136,7 @@ HOST-SUFFIX,firefly.adobe.io
 HOST-SUFFIX,fireworks.ai
 HOST-SUFFIX,fish.audio
 HOST-SUFFIX,flova.ai
+HOST-SUFFIX,flowmusic.app
 HOST-SUFFIX,g.ai
 HOST-SUFFIX,gamma.app
 HOST-SUFFIX,gateway.ai.cloudflare.com
@@ -151,6 +155,8 @@ HOST-SUFFIX,grokusercontent.com
 HOST-SUFFIX,groq.com
 HOST-SUFFIX,h2o.ai
 HOST-SUFFIX,hailuoai.video
+HOST-SUFFIX,happyhorse.com
+HOST-SUFFIX,happywan.com
 HOST-SUFFIX,hermes-agent.nousresearch.com
 HOST-SUFFIX,heygen.ai
 HOST-SUFFIX,heygen.com
@@ -187,6 +193,8 @@ HOST-SUFFIX,llama.com
 HOST-SUFFIX,llamameta.net
 HOST-SUFFIX,lmarena.ai
 HOST-SUFFIX,lmstudio.ai
+HOST-SUFFIX,loudly.com
+HOST-SUFFIX,loudme.ai
 HOST-SUFFIX,lovable.app
 HOST-SUFFIX,lovable.dev
 HOST-SUFFIX,lovableproject.com
@@ -195,6 +203,7 @@ HOST-SUFFIX,lpsnmedia.net
 HOST-SUFFIX,ltx.io
 HOST-SUFFIX,ltx.studio
 HOST-SUFFIX,lumalabs.ai
+HOST-SUFFIX,magnific.ai
 HOST-SUFFIX,magnific.com
 HOST-SUFFIX,manus.im
 HOST-SUFFIX,manuscdn.com
@@ -212,11 +221,14 @@ HOST-SUFFIX,modelcontextprotocol.net
 HOST-SUFFIX,modelcontextprotocol.org
 HOST-SUFFIX,moonshot.ai
 HOST-SUFFIX,mozilla.ai
+HOST-SUFFIX,mureka.ai
 HOST-SUFFIX,murf.ai
 HOST-SUFFIX,muse.ai
+HOST-SUFFIX,musicgpt.com
 HOST-SUFFIX,muthos.com
 HOST-SUFFIX,noiz.ai
 HOST-SUFFIX,notegpt.io
+HOST-SUFFIX,notegpt.jp
 HOST-SUFFIX,nousresearch.com
 HOST-SUFFIX,novelai.net
 HOST-SUFFIX,novita.ai
@@ -252,6 +264,7 @@ HOST-SUFFIX,plannotator.ai
 HOST-SUFFIX,poe.com
 HOST-SUFFIX,poecdn.net
 HOST-SUFFIX,pplx.ai
+HOST-SUFFIX,producer.ai
 HOST-SUFFIX,q.eu-central-1.amazonaws.com
 HOST-SUFFIX,q.us-east-1.amazonaws.com
 HOST-SUFFIX,qoder.com
@@ -268,6 +281,7 @@ HOST-SUFFIX,replicateassets.com
 HOST-SUFFIX,replit.app
 HOST-SUFFIX,replit.com
 HOST-SUFFIX,replit.dev
+HOST-SUFFIX,riffusion.com
 HOST-SUFFIX,runway.com
 HOST-SUFFIX,runwayml.com
 HOST-SUFFIX,seaart.ai
@@ -280,7 +294,9 @@ HOST-SUFFIX,sider.ai
 HOST-SUFFIX,sillylittleguy.org
 HOST-SUFFIX,skyreels.ai
 HOST-SUFFIX,smoot.apple.com
+HOST-SUFFIX,sonauto.ai
 HOST-SUFFIX,sora.com
+HOST-SUFFIX,soundraw.io
 HOST-SUFFIX,sourcegraph.com
 HOST-SUFFIX,spacexsi.com
 HOST-SUFFIX,speechify.ai
@@ -288,6 +304,7 @@ HOST-SUFFIX,speechify.com
 HOST-SUFFIX,spicywriter.com
 HOST-SUFFIX,sso.amazonaws.com
 HOST-SUFFIX,stability.ai
+HOST-SUFFIX,stableaudio.com
 HOST-SUFFIX,starling.zijieapi.com
 HOST-SUFFIX,statsigapi.net
 HOST-SUFFIX,stripe.com
@@ -307,10 +324,13 @@ HOST-SUFFIX,topview.ai
 HOST-SUFFIX,topviewai.app
 HOST-SUFFIX,trae-api-sg.mchost.guru
 HOST-SUFFIX,trae.ai
+HOST-SUFFIX,treblo.com
 HOST-SUFFIX,tripo3d.ai
 HOST-SUFFIX,tron-sg.bytelemon.com
 HOST-SUFFIX,tts.speech.azure.us
 HOST-SUFFIX,tts.speech.microsoft.com
+HOST-SUFFIX,tunee.ai
+HOST-SUFFIX,tunee.net
 HOST-SUFFIX,turn.livekit.cloud
 HOST-SUFFIX,typecast.ai
 HOST-SUFFIX,typesafe.ai
@@ -372,6 +392,7 @@ HOST,cdn.workos.com
 HOST,challenges.cloudflare.com
 HOST,chat.openai.com.cdn.cloudflare.net
 HOST,claude.site
+HOST,clawhub.com
 HOST,client-api.arkoselabs.com
 HOST,client-telemetry.us-east-1.amazonaws.com
 HOST,cloud.zed.dev
@@ -441,6 +462,7 @@ HOST,production-copilot-host-westus.webpubsub.azure.com
 HOST,production-copilot-host-westus3.webpubsub.azure.com
 HOST,production-copilot-host.webpubsub.azure.com
 HOST,production-openaicom-storage.azureedge.net
+HOST,prompt-to-audio.lovable.app
 HOST,q-developer-integration.us-east-1.api.aws
 HOST,r.bing.com
 HOST,rum.browser-intake-datadoghq.com
@@ -465,6 +487,7 @@ HOST,us-central1-speechifymobile.cloudfunctions.net
 HOST,v16-cc.capcut.com
 HOST,workos.imgix.net
 HOST,www.bing.com
+HOST,www.clawhub.com
 HOST-KEYWORD,anthropic
 HOST-KEYWORD,antigravity
 HOST-KEYWORD,chatgpt-async-webps-prod

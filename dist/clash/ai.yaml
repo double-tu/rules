@@ -11,6 +11,7 @@ payload:
   - DOMAIN-SUFFIX,ai.studio
   - DOMAIN-SUFFIX,aidemos.meta.com
   - DOMAIN-SUFFIX,aihubmix.com
+  - DOMAIN-SUFFIX,aiva.ai
   - DOMAIN-SUFFIX,algolia.net
   - DOMAIN-SUFFIX,ampcode.com
   - DOMAIN-SUFFIX,ampworkers.com
@@ -32,6 +33,7 @@ payload:
   - DOMAIN-SUFFIX,aws.dev
   - DOMAIN-SUFFIX,awsapps.com
   - DOMAIN-SUFFIX,awsstatic.com
+  - DOMAIN-SUFFIX,beatoven.ai
   - DOMAIN-SUFFIX,bfl.ai
   - DOMAIN-SUFFIX,bing-shopping.microsoft-falcon.io
   - DOMAIN-SUFFIX,bolt.new
@@ -118,6 +120,7 @@ payload:
   - DOMAIN-SUFFIX,elevenlabs.com
   - DOMAIN-SUFFIX,elevenlabs.io
   - DOMAIN-SUFFIX,elevenlabsusercontent.com
+  - DOMAIN-SUFFIX,elevenmusic.io
   - DOMAIN-SUFFIX,envato-static.com
   - DOMAIN-SUFFIX,envato.com
   - DOMAIN-SUFFIX,envatousercontent.com
@@ -133,6 +136,7 @@ payload:
   - DOMAIN-SUFFIX,fireworks.ai
   - DOMAIN-SUFFIX,fish.audio
   - DOMAIN-SUFFIX,flova.ai
+  - DOMAIN-SUFFIX,flowmusic.app
   - DOMAIN-SUFFIX,g.ai
   - DOMAIN-SUFFIX,gamma.app
   - DOMAIN-SUFFIX,gateway.ai.cloudflare.com
@@ -151,6 +155,8 @@ payload:
   - DOMAIN-SUFFIX,groq.com
   - DOMAIN-SUFFIX,h2o.ai
   - DOMAIN-SUFFIX,hailuoai.video
+  - DOMAIN-SUFFIX,happyhorse.com
+  - DOMAIN-SUFFIX,happywan.com
   - DOMAIN-SUFFIX,hermes-agent.nousresearch.com
   - DOMAIN-SUFFIX,heygen.ai
   - DOMAIN-SUFFIX,heygen.com
@@ -187,6 +193,8 @@ payload:
   - DOMAIN-SUFFIX,llamameta.net
   - DOMAIN-SUFFIX,lmarena.ai
   - DOMAIN-SUFFIX,lmstudio.ai
+  - DOMAIN-SUFFIX,loudly.com
+  - DOMAIN-SUFFIX,loudme.ai
   - DOMAIN-SUFFIX,lovable.app
   - DOMAIN-SUFFIX,lovable.dev
   - DOMAIN-SUFFIX,lovableproject.com
@@ -195,6 +203,7 @@ payload:
   - DOMAIN-SUFFIX,ltx.io
   - DOMAIN-SUFFIX,ltx.studio
   - DOMAIN-SUFFIX,lumalabs.ai
+  - DOMAIN-SUFFIX,magnific.ai
   - DOMAIN-SUFFIX,magnific.com
   - DOMAIN-SUFFIX,manus.im
   - DOMAIN-SUFFIX,manuscdn.com
@@ -212,11 +221,14 @@ payload:
   - DOMAIN-SUFFIX,modelcontextprotocol.org
   - DOMAIN-SUFFIX,moonshot.ai
   - DOMAIN-SUFFIX,mozilla.ai
+  - DOMAIN-SUFFIX,mureka.ai
   - DOMAIN-SUFFIX,murf.ai
   - DOMAIN-SUFFIX,muse.ai
+  - DOMAIN-SUFFIX,musicgpt.com
   - DOMAIN-SUFFIX,muthos.com
   - DOMAIN-SUFFIX,noiz.ai
   - DOMAIN-SUFFIX,notegpt.io
+  - DOMAIN-SUFFIX,notegpt.jp
   - DOMAIN-SUFFIX,nousresearch.com
   - DOMAIN-SUFFIX,novelai.net
   - DOMAIN-SUFFIX,novita.ai
@@ -252,6 +264,7 @@ payload:
   - DOMAIN-SUFFIX,poe.com
   - DOMAIN-SUFFIX,poecdn.net
   - DOMAIN-SUFFIX,pplx.ai
+  - DOMAIN-SUFFIX,producer.ai
   - DOMAIN-SUFFIX,q.eu-central-1.amazonaws.com
   - DOMAIN-SUFFIX,q.us-east-1.amazonaws.com
   - DOMAIN-SUFFIX,qoder.com
@@ -268,6 +281,7 @@ payload:
   - DOMAIN-SUFFIX,replit.app
   - DOMAIN-SUFFIX,replit.com
   - DOMAIN-SUFFIX,replit.dev
+  - DOMAIN-SUFFIX,riffusion.com
   - DOMAIN-SUFFIX,runway.com
   - DOMAIN-SUFFIX,runwayml.com
   - DOMAIN-SUFFIX,seaart.ai
@@ -280,7 +294,9 @@ payload:
   - DOMAIN-SUFFIX,sillylittleguy.org
   - DOMAIN-SUFFIX,skyreels.ai
   - DOMAIN-SUFFIX,smoot.apple.com
+  - DOMAIN-SUFFIX,sonauto.ai
   - DOMAIN-SUFFIX,sora.com
+  - DOMAIN-SUFFIX,soundraw.io
   - DOMAIN-SUFFIX,sourcegraph.com
   - DOMAIN-SUFFIX,spacexsi.com
   - DOMAIN-SUFFIX,speechify.ai
@@ -288,6 +304,7 @@ payload:
   - DOMAIN-SUFFIX,spicywriter.com
   - DOMAIN-SUFFIX,sso.amazonaws.com
   - DOMAIN-SUFFIX,stability.ai
+  - DOMAIN-SUFFIX,stableaudio.com
   - DOMAIN-SUFFIX,starling.zijieapi.com
   - DOMAIN-SUFFIX,statsigapi.net
   - DOMAIN-SUFFIX,stripe.com
@@ -307,10 +324,13 @@ payload:
   - DOMAIN-SUFFIX,topviewai.app
   - DOMAIN-SUFFIX,trae-api-sg.mchost.guru
   - DOMAIN-SUFFIX,trae.ai
+  - DOMAIN-SUFFIX,treblo.com
   - DOMAIN-SUFFIX,tripo3d.ai
   - DOMAIN-SUFFIX,tron-sg.bytelemon.com
   - DOMAIN-SUFFIX,tts.speech.azure.us
   - DOMAIN-SUFFIX,tts.speech.microsoft.com
+  - DOMAIN-SUFFIX,tunee.ai
+  - DOMAIN-SUFFIX,tunee.net
   - DOMAIN-SUFFIX,turn.livekit.cloud
   - DOMAIN-SUFFIX,typecast.ai
   - DOMAIN-SUFFIX,typesafe.ai
@@ -372,6 +392,7 @@ payload:
   - DOMAIN,challenges.cloudflare.com
   - DOMAIN,chat.openai.com.cdn.cloudflare.net
   - DOMAIN,claude.site
+  - DOMAIN,clawhub.com
   - DOMAIN,client-api.arkoselabs.com
   - DOMAIN,client-telemetry.us-east-1.amazonaws.com
   - DOMAIN,cloud.zed.dev
@@ -441,6 +462,7 @@ payload:
   - DOMAIN,production-copilot-host-westus3.webpubsub.azure.com
   - DOMAIN,production-copilot-host.webpubsub.azure.com
   - DOMAIN,production-openaicom-storage.azureedge.net
+  - DOMAIN,prompt-to-audio.lovable.app
   - DOMAIN,q-developer-integration.us-east-1.api.aws
   - DOMAIN,r.bing.com
   - DOMAIN,rum.browser-intake-datadoghq.com
@@ -465,6 +487,7 @@ payload:
   - DOMAIN,v16-cc.capcut.com
   - DOMAIN,workos.imgix.net
   - DOMAIN,www.bing.com
+  - DOMAIN,www.clawhub.com
   - DOMAIN-KEYWORD,anthropic
   - DOMAIN-KEYWORD,antigravity
   - DOMAIN-KEYWORD,chatgpt-async-webps-prod

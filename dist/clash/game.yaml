@@ -422,6 +422,7 @@ payload:
   - DOMAIN-SUFFIX,humancoexperience.com
   - DOMAIN-SUFFIX,humblebundle.com
   - DOMAIN-SUFFIX,hutpromos.com
+  - DOMAIN-SUFFIX,hygxbgd.com
   - DOMAIN-SUFFIX,hyprsense.com
   - DOMAIN-SUFFIX,i3839.com
   - DOMAIN-SUFFIX,ihykb.com
@@ -502,6 +503,8 @@ payload:
   - DOMAIN-SUFFIX,limbuscompanycdn.org
   - DOMAIN-SUFFIX,lingxigames.com
   - DOMAIN-SUFFIX,liuxing.com
+  - DOMAIN-SUFFIX,log-upload-os.hoyoverse.com
+  - DOMAIN-SUFFIX,log-upload.mihoyo.com
   - DOMAIN-SUFFIX,lol-europe.com
   - DOMAIN-SUFFIX,lolclub.org
   - DOMAIN-SUFFIX,lolespor.com
@@ -553,6 +556,7 @@ payload:
   - DOMAIN-SUFFIX,mihayou.com
   - DOMAIN-SUFFIX,mihoyo.com
   - DOMAIN-SUFFIX,mihoyocg.com
+  - DOMAIN-SUFFIX,mihoyocloud.com
   - DOMAIN-SUFFIX,mihoyogift.com
   - DOMAIN-SUFFIX,mihoyomall.com
   - DOMAIN-SUFFIX,miitomo.com

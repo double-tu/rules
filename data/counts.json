@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T03:32:23Z",
+  "generated_at": "2026-12-24T03:37:19Z",
   "categories": {
     "adblock": {
       "entries": 8409,
@@ -18,10 +18,10 @@
       "origin": "auto"
     },
     "ai": {
-      "entries": 485,
+      "entries": 508,
       "by_kind": {
-        "DOMAIN-SUFFIX": 334,
-        "DOMAIN": 130,
+        "DOMAIN-SUFFIX": 354,
+        "DOMAIN": 133,
         "DOMAIN-KEYWORD": 12,
         "DOMAIN-REGEX": 2,
         "DOMAIN-WILDCARD": 1,
@@ -110,9 +110,9 @@
       "origin": "auto"
     },
     "game": {
-      "entries": 1314,
+      "entries": 1318,
       "by_kind": {
-        "DOMAIN-SUFFIX": 1167,
+        "DOMAIN-SUFFIX": 1171,
         "DOMAIN": 81,
         "DOMAIN-KEYWORD": 4,
         "DOMAIN-REGEX": 4,
@@ -138,14 +138,14 @@
       "origin": "auto"
     },
     "google": {
-      "entries": 7608,
+      "entries": 7643,
       "by_kind": {
         "DOMAIN-SUFFIX": 904,
         "DOMAIN": 33,
         "DOMAIN-KEYWORD": 5,
         "USER-AGENT": 3,
-        "IP-CIDR": 3035,
-        "IP-CIDR6": 3628
+        "IP-CIDR": 3048,
+        "IP-CIDR6": 3650
       },
       "title": "谷歌服务",
       "heavy": false,

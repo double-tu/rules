@@ -12,6 +12,7 @@ domain_suffix_set:
   - ai.studio
   - aidemos.meta.com
   - aihubmix.com
+  - aiva.ai
   - algolia.net
   - ampcode.com
   - ampworkers.com
@@ -33,6 +34,7 @@ domain_suffix_set:
   - aws.dev
   - awsapps.com
   - awsstatic.com
+  - beatoven.ai
   - bfl.ai
   - bing-shopping.microsoft-falcon.io
   - bolt.new
@@ -119,6 +121,7 @@ domain_suffix_set:
   - elevenlabs.com
   - elevenlabs.io
   - elevenlabsusercontent.com
+  - elevenmusic.io
   - envato-static.com
   - envato.com
   - envatousercontent.com
@@ -134,6 +137,7 @@ domain_suffix_set:
   - fireworks.ai
   - fish.audio
   - flova.ai
+  - flowmusic.app
   - g.ai
   - gamma.app
   - gateway.ai.cloudflare.com
@@ -152,6 +156,8 @@ domain_suffix_set:
   - groq.com
   - h2o.ai
   - hailuoai.video
+  - happyhorse.com
+  - happywan.com
   - hermes-agent.nousresearch.com
   - heygen.ai
   - heygen.com
@@ -188,6 +194,8 @@ domain_suffix_set:
   - llamameta.net
   - lmarena.ai
   - lmstudio.ai
+  - loudly.com
+  - loudme.ai
   - lovable.app
   - lovable.dev
   - lovableproject.com
@@ -196,6 +204,7 @@ domain_suffix_set:
   - ltx.io
   - ltx.studio
   - lumalabs.ai
+  - magnific.ai
   - magnific.com
   - manus.im
   - manuscdn.com
@@ -213,11 +222,14 @@ domain_suffix_set:
   - modelcontextprotocol.org
   - moonshot.ai
   - mozilla.ai
+  - mureka.ai
   - murf.ai
   - muse.ai
+  - musicgpt.com
   - muthos.com
   - noiz.ai
   - notegpt.io
+  - notegpt.jp
   - nousresearch.com
   - novelai.net
   - novita.ai
@@ -253,6 +265,7 @@ domain_suffix_set:
   - poe.com
   - poecdn.net
   - pplx.ai
+  - producer.ai
   - q.eu-central-1.amazonaws.com
   - q.us-east-1.amazonaws.com
   - qoder.com
@@ -269,6 +282,7 @@ domain_suffix_set:
   - replit.app
   - replit.com
   - replit.dev
+  - riffusion.com
   - runway.com
   - runwayml.com
   - seaart.ai
@@ -281,7 +295,9 @@ domain_suffix_set:
   - sillylittleguy.org
   - skyreels.ai
   - smoot.apple.com
+  - sonauto.ai
   - sora.com
+  - soundraw.io
   - sourcegraph.com
   - spacexsi.com
   - speechify.ai
@@ -289,6 +305,7 @@ domain_suffix_set:
   - spicywriter.com
   - sso.amazonaws.com
   - stability.ai
+  - stableaudio.com
   - starling.zijieapi.com
   - statsigapi.net
   - stripe.com
@@ -308,10 +325,13 @@ domain_suffix_set:
   - topviewai.app
   - trae-api-sg.mchost.guru
   - trae.ai
+  - treblo.com
   - tripo3d.ai
   - tron-sg.bytelemon.com
   - tts.speech.azure.us
   - tts.speech.microsoft.com
+  - tunee.ai
+  - tunee.net
   - turn.livekit.cloud
   - typecast.ai
   - typesafe.ai
@@ -375,6 +395,7 @@ domain_set:
   - challenges.cloudflare.com
   - chat.openai.com.cdn.cloudflare.net
   - claude.site
+  - clawhub.com
   - client-api.arkoselabs.com
   - client-telemetry.us-east-1.amazonaws.com
   - cloud.zed.dev
@@ -444,6 +465,7 @@ domain_set:
   - production-copilot-host-westus3.webpubsub.azure.com
   - production-copilot-host.webpubsub.azure.com
   - production-openaicom-storage.azureedge.net
+  - prompt-to-audio.lovable.app
   - q-developer-integration.us-east-1.api.aws
   - r.bing.com
   - rum.browser-intake-datadoghq.com
@@ -468,6 +490,7 @@ domain_set:
   - v16-cc.capcut.com
   - workos.imgix.net
   - www.bing.com
+  - www.clawhub.com
 
 domain_keyword_set:
   - anthropic
