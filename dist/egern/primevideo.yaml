@@ -12,7 +12,6 @@ domain_suffix_set:
   - atv-ps.amazon.com
   - avodmp4s3ww-a.akamaihd.net
   - fls-na.amazon.com
-  - llnwd.net
   - media-amazon.com
   - prime-video.com
   - primevideo.cc
@@ -36,6 +35,7 @@ domain_set:
   - images-fe.ssl-images-amazon.com
   - images-na.ssl-images-amazon.com
   - msh.amazon.co.uk
+  - prod.service.minerva.devices.a2z.com
   - static.siege-amazon.com
   - www.amazon.com
 

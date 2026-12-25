@@ -50,7 +50,7 @@
     ]
   },
   "microsoft": {
-    "count": 11,
+    "count": 9,
     "sample": [
       "azure",
       "bing",
@@ -58,8 +58,6 @@
       "img-prod-cms-rt-microsoft-com",
       "microsoft",
       "office",
-      "onedrive",
-      "onedriveupdater",
       "skype",
       "windows",
       "xbox"

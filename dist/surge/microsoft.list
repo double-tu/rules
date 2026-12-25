@@ -589,7 +589,6 @@ DOMAIN-SUFFIX,omniroot.com
 DOMAIN-SUFFIX,oneclient.sfx.ms
 DOMAIN-SUFFIX,onecollector.cloudapp.aria
 DOMAIN-SUFFIX,onecollector.cloudapp.aria.akadns.net
-DOMAIN-SUFFIX,onedrive
 DOMAIN-SUFFIX,onedrive.co
 DOMAIN-SUFFIX,onedrive.co.uk
 DOMAIN-SUFFIX,onedrive.com
@@ -597,7 +596,6 @@ DOMAIN-SUFFIX,onedrive.eu
 DOMAIN-SUFFIX,onedrive.live.com
 DOMAIN-SUFFIX,onedrive.net
 DOMAIN-SUFFIX,onedrive.org
-DOMAIN-SUFFIX,onedriveupdater
 DOMAIN-SUFFIX,onenote.com
 DOMAIN-SUFFIX,onenote.net
 DOMAIN-SUFFIX,onestore.ms

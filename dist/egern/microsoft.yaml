@@ -590,7 +590,6 @@ domain_suffix_set:
   - oneclient.sfx.ms
   - onecollector.cloudapp.aria
   - onecollector.cloudapp.aria.akadns.net
-  - onedrive
   - onedrive.co
   - onedrive.co.uk
   - onedrive.com
@@ -598,7 +597,6 @@ domain_suffix_set:
   - onedrive.live.com
   - onedrive.net
   - onedrive.org
-  - onedriveupdater
   - onenote.com
   - onenote.net
   - onestore.ms

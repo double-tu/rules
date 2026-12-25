@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T03:37:19Z",
+  "generated_at": "2026-12-25T03:18:42Z",
   "categories": {
     "adblock": {
       "entries": 8409,
@@ -18,9 +18,9 @@
       "origin": "auto"
     },
     "ai": {
-      "entries": 508,
+      "entries": 509,
       "by_kind": {
-        "DOMAIN-SUFFIX": 354,
+        "DOMAIN-SUFFIX": 355,
         "DOMAIN": 133,
         "DOMAIN-KEYWORD": 12,
         "DOMAIN-REGEX": 2,
@@ -110,9 +110,9 @@
       "origin": "auto"
     },
     "game": {
-      "entries": 1318,
+      "entries": 1425,
       "by_kind": {
-        "DOMAIN-SUFFIX": 1171,
+        "DOMAIN-SUFFIX": 1278,
         "DOMAIN": 81,
         "DOMAIN-KEYWORD": 4,
         "DOMAIN-REGEX": 4,
@@ -138,9 +138,9 @@
       "origin": "auto"
     },
     "google": {
-      "entries": 7643,
+      "entries": 7644,
       "by_kind": {
-        "DOMAIN-SUFFIX": 904,
+        "DOMAIN-SUFFIX": 905,
         "DOMAIN": 33,
         "DOMAIN-KEYWORD": 5,
         "USER-AGENT": 3,
@@ -194,9 +194,9 @@
       "origin": "auto"
     },
     "microsoft": {
-      "entries": 808,
+      "entries": 806,
       "by_kind": {
-        "DOMAIN-SUFFIX": 784,
+        "DOMAIN-SUFFIX": 782,
         "DOMAIN": 17,
         "DOMAIN-KEYWORD": 4,
         "USER-AGENT": 3
@@ -227,8 +227,8 @@
     "primevideo": {
       "entries": 37,
       "by_kind": {
-        "DOMAIN-SUFFIX": 20,
-        "DOMAIN": 14,
+        "DOMAIN-SUFFIX": 19,
+        "DOMAIN": 15,
         "DOMAIN-KEYWORD": 1,
         "USER-AGENT": 2
       },

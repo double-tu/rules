@@ -8,6 +8,7 @@ domain_suffix_set:
   - ai.azure.com
   - ai.cloudflare.com
   - ai.com
+  - ai.dev
   - ai.meta.com
   - ai.studio
   - aidemos.meta.com
