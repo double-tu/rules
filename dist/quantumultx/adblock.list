@@ -2370,6 +2370,7 @@ HOST-SUFFIX,fadrvppkhuhdhs.com
 HOST-SUFFIX,fagmiethe.com
 HOST-SUFFIX,falsehood67.top
 HOST-SUFFIX,fan-yong.com
+HOST-SUFFIX,fancyapi.com
 HOST-SUFFIX,fanyi100.com.cn
 HOST-SUFFIX,faoda4xd2.com
 HOST-SUFFIX,farm-cn.plista.com
@@ -4252,6 +4253,7 @@ HOST-SUFFIX,pfh01c50p.com
 HOST-SUFFIX,pfk94y5ke.com
 HOST-SUFFIX,pg-ad-b1.nosdn.127.net
 HOST-SUFFIX,pgiguiqult.com
+HOST-SUFFIX,pglstatp-toutiao.com
 HOST-SUFFIX,phampheane.com
 HOST-SUFFIX,phbyrmvjn.icu
 HOST-SUFFIX,phikondzio.com
@@ -6480,6 +6482,7 @@ HOST,ad.k.21cn.com
 HOST,ad.life.360.cn
 HOST,ad.maoyan.com
 HOST,ad.mobile.youku.com
+HOST,ad.nbxskeji.com
 HOST,ad.partner.gifshow.com
 HOST,ad.period-calendar.com
 HOST,ad.player.baidu.com
@@ -6823,11 +6826,13 @@ HOST,c.bing.com
 HOST,c.clarity.ms
 HOST,c.etoolads.cn
 HOST,c.evidon.com
+HOST,c.gdt.qq.com
 HOST,c.gj.qq.com
 HOST,c.kuaiduizuoye.com
 HOST,c.sayhi.360.cn
 HOST,c1wx.lianwangtech.com
 HOST,c2.gdt.qq.com
+HOST,c3.gdt.qq.com
 HOST,canvas-cdn.gdt.qq.com
 HOST,catalog.fjwhcbsh.com
 HOST,cbjs.baidu.com
@@ -7292,6 +7297,7 @@ HOST,recmd-cmp.hismarttv.com
 HOST,recommend-drcn.hms.dbankcloud.cn
 HOST,regist.fotoable.com
 HOST,report.dxunion.cn
+HOST,report.shunchangzhixing.com
 HOST,report.tencentmusic.com
 HOST,report.tv.kohesport.qq.com
 HOST,res.hubcloud.com.cn
@@ -7337,6 +7343,7 @@ HOST,saxysec.com
 HOST,scs.openspeech.cn
 HOST,sdapprecv.app.cntvwb.cn
 HOST,sdk-ab-config.qquanquan.com
+HOST,sdk-adx.shanghailingye.cn
 HOST,sdk-cache.video.ptqy.gitv.tv
 HOST,sdk-track.66mobi.com
 HOST,sdk.1rtb.net
@@ -7361,6 +7368,7 @@ HOST,sdkconfig.ad.intl.xiaomi.com
 HOST,sdkconfig.ad.xiaomi.com
 HOST,sdkconfig.play.aiseet.atianqi.com
 HOST,sdkconfig.video.qq.com
+HOST,sdkg.fancyapi.com
 HOST,sdklog.zhangyuyidong.cn
 HOST,sdkoptedge.chinanetcenter.com
 HOST,sdkreport.e.qq.com
@@ -7378,6 +7386,7 @@ HOST,service.changhong.upgrade2.huan.tv
 HOST,service.vmos.cn
 HOST,sf16-static.i18n-pglstatp.com
 HOST,sf3-fe-tos.pglstatp-toutiao.com
+HOST,sf6-fe-tos.pglstatp-toutiao.com
 HOST,shihuo-new.log.shihuocdn.cn
 HOST,shihuo.log.shihuocdn.cn
 HOST,shouji.sogou.com
@@ -7401,6 +7410,7 @@ HOST,stat.dongqiudi.com
 HOST,stat.y.qq.com
 HOST,static-s.iqiyi.com
 HOST,static.ads-twitter.com
+HOST,static.fancyapi.com
 HOST,statichf.shihuocdn.cn
 HOST,statics.woozooo.com
 HOST,stats.wp.com
@@ -7443,6 +7453,7 @@ HOST,tj.b.qq.com
 HOST,tj.video.qq.com
 HOST,tk.anythinktech.com
 HOST,tk.statisticslinks.com
+HOST,tm.sigmob.cn
 HOST,tmead.y.qq.com
 HOST,tmeadcomm.y.qq.com
 HOST,tmfmazu-wangka.m.qq.com
@@ -7488,6 +7499,7 @@ HOST,tracking.intl.miui.com
 HOST,tracking.miui.com
 HOST,tracking.rus.miui.com
 HOST,tracklog.58.com
+HOST,tstatic.66mobi.com
 HOST,tuiguang.meitu.com
 HOST,tunion-api.m.taobao.com
 HOST,tvapp.hpplay.cn
@@ -7505,6 +7517,7 @@ HOST,udcm.yahoo.com
 HOST,uedas.qidian.com
 HOST,uhabo.com
 HOST,ulog-sdk.gifshow.com
+HOST,ulog-sdk.ksapisrv.com
 HOST,ulogjs.gifshow.com
 HOST,ulogs.umeng.com
 HOST,ulogs.umengcloud.com
@@ -7513,6 +7526,7 @@ HOST,umengjmacs.m.taobao.com
 HOST,umini.shujupie.com
 HOST,union-mlog.bigda.com
 HOST,union-record.oss-cn-zhangjiakou.aliyuncs.com
+HOST,union.eff.qq.com
 HOST,union.macoms.la
 HOST,unityads.unity3d.com
 HOST,upc.zztfly.com
@@ -7528,6 +7542,7 @@ HOST,utoken.umeng.com
 HOST,v.110route.cn
 HOST,v.adintl.cn
 HOST,v.adx.hubcloud.com.cn
+HOST,v.gdt.qq.com
 HOST,v1-ad.video.yximgs.com
 HOST,v1.log.moji.com
 HOST,v2-ad.video.yximgs.com
@@ -7537,6 +7552,7 @@ HOST,v2.reachmax.cn
 HOST,v2mi.gdt.qq.com
 HOST,v3-ad.video.yximgs.com
 HOST,v3.gdt.qq.com
+HOST,v3mi.gdt.qq.com
 HOST,vcardsdkservice.vivo.com.cn
 HOST,vd6.l.qq.com
 HOST,vdapprecv.app.cntvwb.cn
