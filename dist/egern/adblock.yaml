@@ -6723,6 +6723,7 @@ domain_set:
   - analysis.yozocloud.cn
   - analytics-api.samsunghealthcn.com
   - analytics.adjust.cn
+  - analytics.map.qq.com
   - analytics.oceanengine.com
   - analytics.pinterest.com
   - analytics.pointdrive.linkedin.com
@@ -6731,6 +6732,7 @@ domain_set:
   - analytics.s3.amazonaws.com
   - analytics.slashdotmedia.com
   - analytics.tiktok.com
+  - analytics.us.tiktok.com
   - analytics.woozooo.com
   - analyticsengine.s3.amazonaws.com
   - analyze.lemurbrowser.com
@@ -6802,6 +6804,7 @@ domain_set:
   - bdapi-in-ads.realmemobile.com
   - bdapi.ads.oppomobile.com
   - bdcdncnc.inter.71edge.com
+  - bdlog.tanx.com
   - beacon-api.aliyuncs.com
   - beacon.qq.com
   - beaconcdn.qq.com
@@ -6817,7 +6820,9 @@ domain_set:
   - books-analytics-events.apple.com
   - boost-cmp.hismarttv.com
   - bootpreload.uve.weibo.com
+  - bootrealtime.uve.weibo.com
   - brandadsstatic.vivo.com.cn
+  - brandvideo.biz.weibo.com
   - browser.events.data.msn.cn
   - browser.events.data.msn.com
   - browsercfg-drcn.cloud.dbankcloud.cn
@@ -6855,6 +6860,7 @@ domain_set:
   - cf-ads.pinger.com
   - cfg.imtt.qq.com
   - chat1.jd.com
+  - cheka.biz.weibo.com
   - chiq-cloud.com
   - ck.ads.oppomobile.com
   - click.chinaliftoff.io
@@ -6936,6 +6942,7 @@ domain_set:
   - events.reddit.com
   - events.redditmedia.com
   - eventv1.leidong.rayenergytech.com
+  - ex.m.jd.com
   - exp.360in.com
   - fancyapi.com
   - fclog.baidu.com
@@ -7034,6 +7041,7 @@ domain_set:
   - ifengad.3g.ifeng.com
   - ifs.tanx.com
   - ii.gdt.qq.com
+  - im-x.jd.com
   - image-ad.sm.cn
   - image.hpplay.cn
   - images.outbrainimg.com
@@ -7075,6 +7083,7 @@ domain_set:
   - js.users.51.la
   - jswebcollects.kugou.com
   - kad.gotokeep.com
+  - kadmimage.biz.weibo.com
   - kde.qq.com
   - kepler.jd.com
   - kgmobilestat.kugou.com
@@ -7282,6 +7291,8 @@ domain_set:
   - pms.mb.qq.com
   - policy.video.ptqy.gitv.tv
   - pos.baidu.com
+  - preload-click.uve.weibo.com
+  - preload-impression.uve.weibo.com
   - prod-mediate-events.applovin.com
   - prom-sdkv2.jysper.net
   - promotion-partner.kuaishou.com
@@ -7363,9 +7374,12 @@ domain_set:
   - sdk.markmedia.com.cn
   - sdk.mobads.adwangmai.com
   - sdk.zhangyuyidong.cn
+  - sdkaction.biz.weibo.com
   - sdkapi.cloooud.com
   - sdkapp.uve.weibo.com
   - sdkauth.hpplay.cn
+  - sdkclick.biz.weibo.com
+  - sdkclick.uve.weibo.com
   - sdkconf.avlyun.com
   - sdkconfig.ad.intl.xiaomi.com
   - sdkconfig.ad.xiaomi.com
@@ -7373,6 +7387,7 @@ domain_set:
   - sdkconfig.video.qq.com
   - sdkg.fancyapi.com
   - sdklog.zhangyuyidong.cn
+  - sdkmonitor.biz.weibo.com
   - sdkoptedge.chinanetcenter.com
   - sdkreport.e.qq.com
   - sdktmp.hubcloud.com.cn
@@ -7383,6 +7398,7 @@ domain_set:
   - search5-search.ixigua.com
   - securemetrics.apple.com
   - securepubads.g.doubleclick.net
+  - seeds-sina.xycdn.com
   - sensors-log.dongqiudi.com
   - sentry.music.163.com
   - service.changhong.upgrade2.huan.tv
@@ -7390,6 +7406,7 @@ domain_set:
   - sf16-static.i18n-pglstatp.com
   - sf3-fe-tos.pglstatp-toutiao.com
   - sf6-fe-tos.pglstatp-toutiao.com
+  - sh.jd.com
   - shihuo-new.log.shihuocdn.cn
   - shihuo.log.shihuocdn.cn
   - shouji.sogou.com
@@ -7421,6 +7438,7 @@ domain_set:
   - stg-data.ads.heytapmobi.com
   - stun.hitv.com
   - success.ctobsnssdk.com
+  - sugar.zhihu.com
   - supply.inmobicdn.net
   - sv-video.play.aiseet.atianqi.com
   - syh-imp.cdnjtzy.com
@@ -7476,6 +7494,7 @@ domain_set:
   - tnc3-bjlgy.toutiaoapi.com
   - tobapplog.ctobsnssdk.com
   - toblog.ctobsnssdk.com
+  - toblog.volceapplog.com
   - token.safebrowsing.apple
   - toots-a.akamaihd.net
   - tpa-hcdn.iqiyi.com
@@ -7571,6 +7590,7 @@ domain_set:
   - virusinfo-cloudscan-cn.heytapmobi.com
   - vlive.qqvideo.tc.qq.com
   - volc.bj.ad.track.66mobi.com
+  - vs.biz.weibo.com
   - vungle.com
   - w.l.qq.com
   - w1.askwai.com
@@ -7579,6 +7599,8 @@ domain_set:
   - wa.gtimg.com
   - watson.microsoft.com
   - watson.telemetry.microsoft.com
+  - wbapp.mobile.sina.cn
+  - wbapp.uve.weibo.com
   - wc.51.la
   - wcp.taobao.com
   - weather-analytics-events.apple.com

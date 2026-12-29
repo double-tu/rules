@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-28T03:08:37Z",
+  "generated_at": "2026-12-29T04:49:47Z",
   "categories": {
     "adblock": {
-      "entries": 8425,
+      "entries": 8447,
       "by_kind": {
         "DOMAIN-SUFFIX": 6431,
-        "DOMAIN": 1192,
+        "DOMAIN": 1214,
         "DOMAIN-KEYWORD": 284,
         "URL-REGEX": 14,
         "IP-CIDR": 501,
@@ -125,11 +125,12 @@
       "origin": "auto"
     },
     "github": {
-      "entries": 77,
+      "entries": 58,
       "by_kind": {
         "DOMAIN-SUFFIX": 46,
-        "DOMAIN": 30,
-        "DOMAIN-KEYWORD": 1
+        "DOMAIN": 10,
+        "DOMAIN-KEYWORD": 1,
+        "DOMAIN-REGEX": 1
       },
       "title": "GitHub",
       "heavy": false,
@@ -138,9 +139,9 @@
       "origin": "auto"
     },
     "google": {
-      "entries": 7644,
+      "entries": 7658,
       "by_kind": {
-        "DOMAIN-SUFFIX": 905,
+        "DOMAIN-SUFFIX": 919,
         "DOMAIN": 33,
         "DOMAIN-KEYWORD": 5,
         "USER-AGENT": 3,
@@ -256,10 +257,10 @@
       "origin": "auto"
     },
     "social": {
-      "entries": 868,
+      "entries": 869,
       "by_kind": {
         "DOMAIN-SUFFIX": 699,
-        "DOMAIN": 9,
+        "DOMAIN": 10,
         "DOMAIN-KEYWORD": 1,
         "IP-CIDR": 107,
         "IP-CIDR6": 52
@@ -386,10 +387,10 @@
       "origin": "manual"
     },
     "youtube": {
-      "entries": 194,
+      "entries": 213,
       "by_kind": {
-        "DOMAIN-SUFFIX": 180,
-        "DOMAIN": 3,
+        "DOMAIN-SUFFIX": 194,
+        "DOMAIN": 8,
         "DOMAIN-KEYWORD": 1,
         "USER-AGENT": 7,
         "IP-CIDR": 2,

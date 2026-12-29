@@ -712,6 +712,7 @@ domain_set:
   - hammerandchisel.ssl.zendesk.com
   - licdn.cn.cdn20.com
   - linkedin.sc.omtrdc.net
+  - o30969.ingest.us.sentry.io
 
 domain_keyword_set:
   - instagram

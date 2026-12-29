@@ -709,6 +709,7 @@ DOMAIN,fbcdn-a.akamaihd.net
 DOMAIN,hammerandchisel.ssl.zendesk.com
 DOMAIN,licdn.cn.cdn20.com
 DOMAIN,linkedin.sc.omtrdc.net
+DOMAIN,o30969.ingest.us.sentry.io
 DOMAIN-KEYWORD,instagram
 IP-CIDR,102.132.112.0/24
 IP-CIDR,102.132.115.0/24

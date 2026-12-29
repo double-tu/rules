@@ -6720,6 +6720,7 @@ HOST,analysis.chatglm.cn
 HOST,analysis.yozocloud.cn
 HOST,analytics-api.samsunghealthcn.com
 HOST,analytics.adjust.cn
+HOST,analytics.map.qq.com
 HOST,analytics.oceanengine.com
 HOST,analytics.pinterest.com
 HOST,analytics.pointdrive.linkedin.com
@@ -6728,6 +6729,7 @@ HOST,analytics.rayjump.com
 HOST,analytics.s3.amazonaws.com
 HOST,analytics.slashdotmedia.com
 HOST,analytics.tiktok.com
+HOST,analytics.us.tiktok.com
 HOST,analytics.woozooo.com
 HOST,analyticsengine.s3.amazonaws.com
 HOST,analyze.lemurbrowser.com
@@ -6799,6 +6801,7 @@ HOST,bdapi-ads.realmemobile.com
 HOST,bdapi-in-ads.realmemobile.com
 HOST,bdapi.ads.oppomobile.com
 HOST,bdcdncnc.inter.71edge.com
+HOST,bdlog.tanx.com
 HOST,beacon-api.aliyuncs.com
 HOST,beacon.qq.com
 HOST,beaconcdn.qq.com
@@ -6814,7 +6817,9 @@ HOST,bj.ad.track.66mobi.com
 HOST,books-analytics-events.apple.com
 HOST,boost-cmp.hismarttv.com
 HOST,bootpreload.uve.weibo.com
+HOST,bootrealtime.uve.weibo.com
 HOST,brandadsstatic.vivo.com.cn
+HOST,brandvideo.biz.weibo.com
 HOST,browser.events.data.msn.cn
 HOST,browser.events.data.msn.com
 HOST,browsercfg-drcn.cloud.dbankcloud.cn
@@ -6852,6 +6857,7 @@ HOST,cdn.ynuf.aliapp.org
 HOST,cf-ads.pinger.com
 HOST,cfg.imtt.qq.com
 HOST,chat1.jd.com
+HOST,cheka.biz.weibo.com
 HOST,chiq-cloud.com
 HOST,ck.ads.oppomobile.com
 HOST,click.chinaliftoff.io
@@ -6933,6 +6939,7 @@ HOST,events-drcn.op.dbankcloud.cn
 HOST,events.reddit.com
 HOST,events.redditmedia.com
 HOST,eventv1.leidong.rayenergytech.com
+HOST,ex.m.jd.com
 HOST,exp.360in.com
 HOST,fancyapi.com
 HOST,fclog.baidu.com
@@ -7031,6 +7038,7 @@ HOST,ifacelog.iqiyi.com
 HOST,ifengad.3g.ifeng.com
 HOST,ifs.tanx.com
 HOST,ii.gdt.qq.com
+HOST,im-x.jd.com
 HOST,image-ad.sm.cn
 HOST,image.hpplay.cn
 HOST,images.outbrainimg.com
@@ -7072,6 +7080,7 @@ HOST,js-ad.a.yximgs.com
 HOST,js.users.51.la
 HOST,jswebcollects.kugou.com
 HOST,kad.gotokeep.com
+HOST,kadmimage.biz.weibo.com
 HOST,kde.qq.com
 HOST,kepler.jd.com
 HOST,kgmobilestat.kugou.com
@@ -7279,6 +7288,8 @@ HOST,plbslog.umeng.com
 HOST,pms.mb.qq.com
 HOST,policy.video.ptqy.gitv.tv
 HOST,pos.baidu.com
+HOST,preload-click.uve.weibo.com
+HOST,preload-impression.uve.weibo.com
 HOST,prod-mediate-events.applovin.com
 HOST,prom-sdkv2.jysper.net
 HOST,promotion-partner.kuaishou.com
@@ -7360,9 +7371,12 @@ HOST,sdk.hzzfcm.com
 HOST,sdk.markmedia.com.cn
 HOST,sdk.mobads.adwangmai.com
 HOST,sdk.zhangyuyidong.cn
+HOST,sdkaction.biz.weibo.com
 HOST,sdkapi.cloooud.com
 HOST,sdkapp.uve.weibo.com
 HOST,sdkauth.hpplay.cn
+HOST,sdkclick.biz.weibo.com
+HOST,sdkclick.uve.weibo.com
 HOST,sdkconf.avlyun.com
 HOST,sdkconfig.ad.intl.xiaomi.com
 HOST,sdkconfig.ad.xiaomi.com
@@ -7370,6 +7384,7 @@ HOST,sdkconfig.play.aiseet.atianqi.com
 HOST,sdkconfig.video.qq.com
 HOST,sdkg.fancyapi.com
 HOST,sdklog.zhangyuyidong.cn
+HOST,sdkmonitor.biz.weibo.com
 HOST,sdkoptedge.chinanetcenter.com
 HOST,sdkreport.e.qq.com
 HOST,sdktmp.hubcloud.com.cn
@@ -7380,6 +7395,7 @@ HOST,search5-search-hl.ixigua.com
 HOST,search5-search.ixigua.com
 HOST,securemetrics.apple.com
 HOST,securepubads.g.doubleclick.net
+HOST,seeds-sina.xycdn.com
 HOST,sensors-log.dongqiudi.com
 HOST,sentry.music.163.com
 HOST,service.changhong.upgrade2.huan.tv
@@ -7387,6 +7403,7 @@ HOST,service.vmos.cn
 HOST,sf16-static.i18n-pglstatp.com
 HOST,sf3-fe-tos.pglstatp-toutiao.com
 HOST,sf6-fe-tos.pglstatp-toutiao.com
+HOST,sh.jd.com
 HOST,shihuo-new.log.shihuocdn.cn
 HOST,shihuo.log.shihuocdn.cn
 HOST,shouji.sogou.com
@@ -7418,6 +7435,7 @@ HOST,statsigapi.net
 HOST,stg-data.ads.heytapmobi.com
 HOST,stun.hitv.com
 HOST,success.ctobsnssdk.com
+HOST,sugar.zhihu.com
 HOST,supply.inmobicdn.net
 HOST,sv-video.play.aiseet.atianqi.com
 HOST,syh-imp.cdnjtzy.com
@@ -7473,6 +7491,7 @@ HOST,tnc3-bjlgy.snssdk.com
 HOST,tnc3-bjlgy.toutiaoapi.com
 HOST,tobapplog.ctobsnssdk.com
 HOST,toblog.ctobsnssdk.com
+HOST,toblog.volceapplog.com
 HOST,token.safebrowsing.apple
 HOST,toots-a.akamaihd.net
 HOST,tpa-hcdn.iqiyi.com
@@ -7568,6 +7587,7 @@ HOST,vipgslb.hpplay.cn
 HOST,virusinfo-cloudscan-cn.heytapmobi.com
 HOST,vlive.qqvideo.tc.qq.com
 HOST,volc.bj.ad.track.66mobi.com
+HOST,vs.biz.weibo.com
 HOST,vungle.com
 HOST,w.l.qq.com
 HOST,w1.askwai.com
@@ -7576,6 +7596,8 @@ HOST,w1.kskwai.com
 HOST,wa.gtimg.com
 HOST,watson.microsoft.com
 HOST,watson.telemetry.microsoft.com
+HOST,wbapp.mobile.sina.cn
+HOST,wbapp.uve.weibo.com
 HOST,wc.51.la
 HOST,wcp.taobao.com
 HOST,weather-analytics-events.apple.com

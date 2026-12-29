@@ -709,6 +709,7 @@ HOST,fbcdn-a.akamaihd.net
 HOST,hammerandchisel.ssl.zendesk.com
 HOST,licdn.cn.cdn20.com
 HOST,linkedin.sc.omtrdc.net
+HOST,o30969.ingest.us.sentry.io
 HOST-KEYWORD,instagram
 IP-CIDR,102.132.112.0/24
 IP-CIDR,102.132.115.0/24
