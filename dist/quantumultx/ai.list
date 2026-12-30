@@ -145,6 +145,7 @@ HOST-SUFFIX,gateway.icloud.com
 HOST-SUFFIX,gemma.ai
 HOST-SUFFIX,genspark.ai
 HOST-SUFFIX,githubcopilot.com
+HOST-SUFFIX,google.ai
 HOST-SUFFIX,grammarly.com
 HOST-SUFFIX,grazie.ai
 HOST-SUFFIX,grazie.aws.intellij.net
@@ -362,6 +363,7 @@ HOST,aigc.s3.amazonaws.com
 HOST,anthropic-com.ghost.io
 HOST,anthropic.auth0.com
 HOST,anthropic.com.cdn.cloudflare.net
+HOST,antigravity-cli-auto-updater-974169037036.us-central1.run.app
 HOST,antigravity-unleash.goog
 HOST,antigravity.static.usercontent.goog
 HOST,api.cloudflare.com
@@ -434,6 +436,7 @@ HOST,in.appcenter.ms
 HOST,integrate.api.nvidia.com
 HOST,js.stripe.com
 HOST,kieai.redpandaai.co
+HOST,lh3.googleusercontent.com
 HOST,llama.developer.meta.com
 HOST,location.microsoft.com
 HOST,o1158394.ingest.us.sentry.io

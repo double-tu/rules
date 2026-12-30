@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-29T04:49:47Z",
+  "generated_at": "2026-12-30T03:40:14Z",
   "categories": {
     "adblock": {
-      "entries": 8447,
+      "entries": 8443,
       "by_kind": {
         "DOMAIN-SUFFIX": 6431,
-        "DOMAIN": 1214,
+        "DOMAIN": 1210,
         "DOMAIN-KEYWORD": 284,
         "URL-REGEX": 14,
         "IP-CIDR": 501,
@@ -18,10 +18,10 @@
       "origin": "auto"
     },
     "ai": {
-      "entries": 509,
+      "entries": 512,
       "by_kind": {
-        "DOMAIN-SUFFIX": 355,
-        "DOMAIN": 133,
+        "DOMAIN-SUFFIX": 356,
+        "DOMAIN": 135,
         "DOMAIN-KEYWORD": 12,
         "DOMAIN-REGEX": 2,
         "DOMAIN-WILDCARD": 1,
@@ -139,9 +139,9 @@
       "origin": "auto"
     },
     "google": {
-      "entries": 7658,
+      "entries": 7659,
       "by_kind": {
-        "DOMAIN-SUFFIX": 919,
+        "DOMAIN-SUFFIX": 920,
         "DOMAIN": 33,
         "DOMAIN-KEYWORD": 5,
         "USER-AGENT": 3,
@@ -155,9 +155,10 @@
       "origin": "auto"
     },
     "hbo": {
-      "entries": 94,
+      "entries": 95,
       "by_kind": {
         "DOMAIN-SUFFIX": 92,
+        "DOMAIN": 1,
         "USER-AGENT": 2
       },
       "title": "HBO",
@@ -195,9 +196,9 @@
       "origin": "auto"
     },
     "microsoft": {
-      "entries": 806,
+      "entries": 808,
       "by_kind": {
-        "DOMAIN-SUFFIX": 782,
+        "DOMAIN-SUFFIX": 784,
         "DOMAIN": 17,
         "DOMAIN-KEYWORD": 4,
         "USER-AGENT": 3
@@ -257,9 +258,9 @@
       "origin": "auto"
     },
     "social": {
-      "entries": 869,
+      "entries": 871,
       "by_kind": {
-        "DOMAIN-SUFFIX": 699,
+        "DOMAIN-SUFFIX": 701,
         "DOMAIN": 10,
         "DOMAIN-KEYWORD": 1,
         "IP-CIDR": 107,

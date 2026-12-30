@@ -6580,7 +6580,6 @@ domain_set:
   - ads.daydaycook.com.cn
   - ads.finance.yahoo.com
   - ads.flurry.com
-  - ads.google.cn
   - ads.huan.tv
   - ads.huantest.com
   - ads.icloseli.cn
@@ -6623,7 +6622,6 @@ domain_set:
   - adse.wsa.ximalaya.com
   - adse.ximalaya.com
   - adsebs.ximalaya.com
-  - adsense.google.cn
   - adserver.pandora.com
   - adserver.unityads.unity3d.com
   - adservice.google.com
@@ -6814,7 +6812,6 @@ domain_set:
   - bgg.baidu.com
   - bianxian.com
   - bid.shanghailingye.cn
-  - biz.weibo.com
   - bj-td-menta-01-callback.advlion.com
   - bj.ad.track.66mobi.com
   - books-analytics-events.apple.com
@@ -6966,7 +6963,6 @@ domain_set:
   - galaxy.bjcathay.com
   - game.loveota.com
   - gdfp.gifshow.com
-  - gemini.yahoo.com
   - geo.yahoo.com
   - geo2.adobe.com
   - getui.cn

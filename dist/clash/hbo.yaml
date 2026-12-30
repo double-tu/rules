@@ -93,3 +93,4 @@ payload:
   - DOMAIN-SUFFIX,s3-ap-southeast-1.amazonaws.com
   - DOMAIN-SUFFIX,warnermediacdn.com
   - DOMAIN-SUFFIX,youboranqs01.com
+  - DOMAIN,d1mgq2hv32qvw2.cloudfront.net

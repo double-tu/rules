@@ -100,6 +100,7 @@ HOST-SUFFIX,azurecosmosdb.info
 HOST-SUFFIX,azurecosmosdb.net
 HOST-SUFFIX,azurecr-test.cn
 HOST-SUFFIX,azurecr.cn
+HOST-SUFFIX,azurecr.io
 HOST-SUFFIX,azuredatabricks.net
 HOST-SUFFIX,azuredevopslaunch.com
 HOST-SUFFIX,azuredigitaltwin.com
@@ -301,6 +302,7 @@ HOST-SUFFIX,img-prod-cms-rt-microsoft-com.akamaized.net
 HOST-SUFFIX,img-s-msn-com.akamaized.net
 HOST-SUFFIX,ingads.com
 HOST-SUFFIX,insiderdevtour.com
+HOST-SUFFIX,int-azure-api.net
 HOST-SUFFIX,internetexplorer.co
 HOST-SUFFIX,internetexplorer.com
 HOST-SUFFIX,intunewiki.com

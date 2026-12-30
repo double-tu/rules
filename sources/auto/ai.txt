@@ -146,6 +146,7 @@ DOMAIN-SUFFIX,gateway.icloud.com
 DOMAIN-SUFFIX,gemma.ai
 DOMAIN-SUFFIX,genspark.ai
 DOMAIN-SUFFIX,githubcopilot.com
+DOMAIN-SUFFIX,google.ai
 DOMAIN-SUFFIX,grammarly.com
 DOMAIN-SUFFIX,grazie.ai
 DOMAIN-SUFFIX,grazie.aws.intellij.net
@@ -363,6 +364,7 @@ DOMAIN,aigc.s3.amazonaws.com
 DOMAIN,anthropic-com.ghost.io
 DOMAIN,anthropic.auth0.com
 DOMAIN,anthropic.com.cdn.cloudflare.net
+DOMAIN,antigravity-cli-auto-updater-974169037036.us-central1.run.app
 DOMAIN,antigravity-unleash.goog
 DOMAIN,antigravity.static.usercontent.goog
 DOMAIN,api.cloudflare.com
@@ -435,6 +437,7 @@ DOMAIN,in.appcenter.ms
 DOMAIN,integrate.api.nvidia.com
 DOMAIN,js.stripe.com
 DOMAIN,kieai.redpandaai.co
+DOMAIN,lh3.googleusercontent.com
 DOMAIN,llama.developer.meta.com
 DOMAIN,location.microsoft.com
 DOMAIN,o1158394.ingest.us.sentry.io

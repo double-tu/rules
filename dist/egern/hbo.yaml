@@ -95,6 +95,9 @@ domain_suffix_set:
   - warnermediacdn.com
   - youboranqs01.com
 
+domain_set:
+  - d1mgq2hv32qvw2.cloudfront.net
+
 user_agent_set:
   - "hbo%20now*"
   - "hbomax*"
