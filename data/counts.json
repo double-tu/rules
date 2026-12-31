@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-30T03:40:14Z",
+  "generated_at": "2026-12-31T03:49:12Z",
   "categories": {
     "adblock": {
-      "entries": 8443,
+      "entries": 8456,
       "by_kind": {
         "DOMAIN-SUFFIX": 6431,
-        "DOMAIN": 1210,
+        "DOMAIN": 1223,
         "DOMAIN-KEYWORD": 284,
         "URL-REGEX": 14,
         "IP-CIDR": 501,
@@ -18,10 +18,10 @@
       "origin": "auto"
     },
     "ai": {
-      "entries": 512,
+      "entries": 543,
       "by_kind": {
-        "DOMAIN-SUFFIX": 356,
-        "DOMAIN": 135,
+        "DOMAIN-SUFFIX": 379,
+        "DOMAIN": 143,
         "DOMAIN-KEYWORD": 12,
         "DOMAIN-REGEX": 2,
         "DOMAIN-WILDCARD": 1,

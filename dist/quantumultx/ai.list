@@ -3,6 +3,7 @@
 
 HOST-SUFFIX,302.ai
 HOST-SUFFIX,abtestvm-sg.bytedance.com
+HOST-SUFFIX,acestudio.ai
 HOST-SUFFIX,agentclientprotocol.com
 HOST-SUFFIX,ai.azure.com
 HOST-SUFFIX,ai.cloudflare.com
@@ -13,6 +14,7 @@ HOST-SUFFIX,ai.studio
 HOST-SUFFIX,aidemos.meta.com
 HOST-SUFFIX,aihubmix.com
 HOST-SUFFIX,aiva.ai
+HOST-SUFFIX,akool.com
 HOST-SUFFIX,algolia.net
 HOST-SUFFIX,ampcode.com
 HOST-SUFFIX,ampworkers.com
@@ -26,7 +28,9 @@ HOST-SUFFIX,anythingllm.com
 HOST-SUFFIX,api.microsoftapp.net
 HOST-SUFFIX,api.statsig.com
 HOST-SUFFIX,apps.mzstatic.com
+HOST-SUFFIX,arcads.ai
 HOST-SUFFIX,arena.ai
+HOST-SUFFIX,arpeggi.io
 HOST-SUFFIX,artificialanalysis.ai
 HOST-SUFFIX,atmeta.com
 HOST-SUFFIX,augmentcode.com
@@ -38,8 +42,11 @@ HOST-SUFFIX,beatoven.ai
 HOST-SUFFIX,bfl.ai
 HOST-SUFFIX,bing-shopping.microsoft-falcon.io
 HOST-SUFFIX,bolt.new
+HOST-SUFFIX,boomy.com
 HOST-SUFFIX,bytegate-sg.byteintlapi.com
 HOST-SUFFIX,byteoversea.com
+HOST-SUFFIX,captions-cdn.xyz
+HOST-SUFFIX,captions.ai
 HOST-SUFFIX,cartesia.ai
 HOST-SUFFIX,cdn-luma.com
 HOST-SUFFIX,cerebras.ai
@@ -91,6 +98,7 @@ HOST-SUFFIX,copilot.cloud.microsoft
 HOST-SUFFIX,copilot.com
 HOST-SUFFIX,copilot.microsoft.com
 HOST-SUFFIX,coze.com
+HOST-SUFFIX,creatify.ai
 HOST-SUFFIX,crewai.com
 HOST-SUFFIX,crixet.com
 HOST-SUFFIX,cursor-cdn.com
@@ -99,6 +107,7 @@ HOST-SUFFIX,cursor.sh
 HOST-SUFFIX,cursorapi.com
 HOST-SUFFIX,cursorvm.com
 HOST-SUFFIX,customvoice.api.speech.microsoft.com
+HOST-SUFFIX,d-id.com
 HOST-SUFFIX,deepgram.com
 HOST-SUFFIX,deepinfra.com
 HOST-SUFFIX,deepwiki.com
@@ -136,6 +145,8 @@ HOST-SUFFIX,firefly.adobe.com
 HOST-SUFFIX,firefly.adobe.io
 HOST-SUFFIX,fireworks.ai
 HOST-SUFFIX,fish.audio
+HOST-SUFFIX,flora.ai
+HOST-SUFFIX,florafauna.ai
 HOST-SUFFIX,flova.ai
 HOST-SUFFIX,flowmusic.app
 HOST-SUFFIX,g.ai
@@ -159,6 +170,7 @@ HOST-SUFFIX,h2o.ai
 HOST-SUFFIX,hailuoai.video
 HOST-SUFFIX,happyhorse.com
 HOST-SUFFIX,happywan.com
+HOST-SUFFIX,hedra.com
 HOST-SUFFIX,hermes-agent.nousresearch.com
 HOST-SUFFIX,heygen.ai
 HOST-SUFFIX,heygen.com
@@ -181,6 +193,8 @@ HOST-SUFFIX,kilo.ai
 HOST-SUFFIX,kilo.codes
 HOST-SUFFIX,kimi.ai
 HOST-SUFFIX,kiro.dev
+HOST-SUFFIX,kits.ai
+HOST-SUFFIX,kitsstorage.com
 HOST-SUFFIX,kling.ai
 HOST-SUFFIX,krea.ai
 HOST-SUFFIX,langchain.com
@@ -216,6 +230,7 @@ HOST-SUFFIX,metaaiusercontent.com
 HOST-SUFFIX,metaaivm.com
 HOST-SUFFIX,midjourney.com
 HOST-SUFFIX,minimax.io
+HOST-SUFFIX,mirage.app
 HOST-SUFFIX,mistral.ai
 HOST-SUFFIX,modelcontextprotocol.com
 HOST-SUFFIX,modelcontextprotocol.io
@@ -223,6 +238,7 @@ HOST-SUFFIX,modelcontextprotocol.net
 HOST-SUFFIX,modelcontextprotocol.org
 HOST-SUFFIX,moonshot.ai
 HOST-SUFFIX,mozilla.ai
+HOST-SUFFIX,mubert.com
 HOST-SUFFIX,mureka.ai
 HOST-SUFFIX,murf.ai
 HOST-SUFFIX,muse.ai
@@ -254,6 +270,7 @@ HOST-SUFFIX,openclaw.ai
 HOST-SUFFIX,opencode.ai
 HOST-SUFFIX,openrouter.ai
 HOST-SUFFIX,openspec.dev
+HOST-SUFFIX,opus.pro
 HOST-SUFFIX,otter.ai
 HOST-SUFFIX,oystermercury.top
 HOST-SUFFIX,perplexity.ai
@@ -265,6 +282,7 @@ HOST-SUFFIX,pixverse.ai
 HOST-SUFFIX,plannotator.ai
 HOST-SUFFIX,poe.com
 HOST-SUFFIX,poecdn.net
+HOST-SUFFIX,pollo.ai
 HOST-SUFFIX,pplx.ai
 HOST-SUFFIX,producer.ai
 HOST-SUFFIX,q.eu-central-1.amazonaws.com
@@ -284,6 +302,7 @@ HOST-SUFFIX,replit.app
 HOST-SUFFIX,replit.com
 HOST-SUFFIX,replit.dev
 HOST-SUFFIX,riffusion.com
+HOST-SUFFIX,runninghub.ai
 HOST-SUFFIX,runway.com
 HOST-SUFFIX,runwayml.com
 HOST-SUFFIX,seaart.ai
@@ -310,6 +329,8 @@ HOST-SUFFIX,stableaudio.com
 HOST-SUFFIX,starling.zijieapi.com
 HOST-SUFFIX,statsigapi.net
 HOST-SUFFIX,stripe.com
+HOST-SUFFIX,submagic.co
+HOST-SUFFIX,submagic.pro
 HOST-SUFFIX,suno.ai
 HOST-SUFFIX,suno.com
 HOST-SUFFIX,synthesia.io
@@ -319,6 +340,7 @@ HOST-SUFFIX,tabnine.com
 HOST-SUFFIX,talkai.info
 HOST-SUFFIX,tapnow.ai
 HOST-SUFFIX,tapnow.plus
+HOST-SUFFIX,tdacestudio.com
 HOST-SUFFIX,themeforest.net
 HOST-SUFFIX,together.ai
 HOST-SUFFIX,together.xyz
@@ -349,6 +371,7 @@ HOST-SUFFIX,voice.speech.microsoft.com
 HOST-SUFFIX,voyageai.com
 HOST-SUFFIX,wan.video
 HOST-SUFFIX,wavespeed.ai
+HOST-SUFFIX,weavy.ai
 HOST-SUFFIX,windsurf.build
 HOST-SUFFIX,windsurf.com
 HOST-SUFFIX,x.ai
@@ -381,6 +404,7 @@ HOST,ark-acg-ap-southeast-1.tos-ap-southeast-1.volces.com
 HOST,ark-content-generation-ap-southeast-1.tos-ap-southeast-1.volces.com
 HOST,ark-content-generation-v2-ap-southeast-1.tos-ap-southeast-1.volces.com
 HOST,ark.ap-southeast.bytepluses.com
+HOST,arpeggi-prod-public.s3.us-west-2.amazonaws.com
 HOST,assets.msn.com
 HOST,aws-language-servers.us-east-1.amazonaws.com
 HOST,aws-toolkit-language-servers.amazonaws.com
@@ -410,6 +434,10 @@ HOST,copilot-workspace.githubnext.com
 HOST,copilot.microsoft.com
 HOST,copilotprodattachments.blob.core.windows.net
 HOST,cp4.cloudflare.com
+HOST,d-id-animations-prod.s3.us-west-2.amazonaws.com
+HOST,d-id-clips-prod.s3.us-west-2.amazonaws.com
+HOST,d-id-public-bucket.s3.us-west-2.amazonaws.com
+HOST,d-id-talks-prod.s3.us-west-2.amazonaws.com
 HOST,default.exp-tas.com
 HOST,developer.meta.com
 HOST,dnznrvs05pmza.cloudfront.net
@@ -469,6 +497,8 @@ HOST,production-openaicom-storage.azureedge.net
 HOST,prompt-to-audio.lovable.app
 HOST,q-developer-integration.us-east-1.api.aws
 HOST,r.bing.com
+HOST,rh-hk-canvas-files.xiaoyaoyou.com
+HOST,rh-hk-images.xiaoyaoyou.com
 HOST,rum.browser-intake-datadoghq.com
 HOST,runway-static-assets.s3.amazonaws.com
 HOST,self.events.data.microsoft.com
@@ -489,6 +519,7 @@ HOST,tempfile.aiquickdraw.com
 HOST,tempfile.redpandaai.co
 HOST,us-central1-speechifymobile.cloudfunctions.net
 HOST,v16-cc.capcut.com
+HOST,weave.figma.com
 HOST,workos.imgix.net
 HOST,www.bing.com
 HOST,www.clawhub.com

@@ -6811,6 +6811,7 @@ HOST,bianxian.com
 HOST,bid.shanghailingye.cn
 HOST,bj-td-menta-01-callback.advlion.com
 HOST,bj.ad.track.66mobi.com
+HOST,bjuser.jpush.cn
 HOST,books-analytics-events.apple.com
 HOST,boost-cmp.hismarttv.com
 HOST,bootpreload.uve.weibo.com
@@ -6851,6 +6852,8 @@ HOST,cdn.hpplay.com.cn
 HOST,cdn.iads.unitychina.cn
 HOST,cdn.liftoff-creatives.io
 HOST,cdn.ynuf.aliapp.org
+HOST,ce3e75d5-ipv6.jpush.cn
+HOST,ce3e75d5.jpush.cn
 HOST,cf-ads.pinger.com
 HOST,cfg.imtt.qq.com
 HOST,chat1.jd.com
@@ -6878,6 +6881,7 @@ HOST,commercial.shouji.360.cn
 HOST,conf.hpplay.cn
 HOST,config.chsmarttv.com
 HOST,config.inmobi.com
+HOST,config.jpush.cn
 HOST,config.unityads.unity3d.com
 HOST,counter.kingsoft.com
 HOST,counter.ksosoft.com
@@ -7035,6 +7039,7 @@ HOST,ifengad.3g.ifeng.com
 HOST,ifs.tanx.com
 HOST,ii.gdt.qq.com
 HOST,im-x.jd.com
+HOST,im64.jpush.cn
 HOST,image-ad.sm.cn
 HOST,image.hpplay.cn
 HOST,images.outbrainimg.com
@@ -7334,6 +7339,7 @@ HOST,rt.applvn.com
 HOST,rtb.adxsenmeng.com
 HOST,rtb.voiceads.cn
 HOST,s.amazon-adsystem.com
+HOST,s.jpush.cn
 HOST,s1.cdn-sg.advlion.com
 HOST,s8t.teads.tv
 HOST,saad.ms.zhangyue.net
@@ -7404,6 +7410,7 @@ HOST,shihuo-new.log.shihuocdn.cn
 HOST,shihuo.log.shihuocdn.cn
 HOST,shouji.sogou.com
 HOST,sigmob.com
+HOST,sis-ipv6.jpush.cn
 HOST,skdisplay.jd.com
 HOST,sl.hpplay.cn
 HOST,slb-p2p.vcloud.ks-live.com
@@ -7416,6 +7423,8 @@ HOST,snowflake.qq.com
 HOST,splashimgbssdl.yun.kugou.com
 HOST,splashqqlive.gtimg.com
 HOST,ssapi.anythinktech.com
+HOST,ssp-sdk-api.jiguang.cn
+HOST,ssp-sdk-status.jiguang.cn
 HOST,ssp.cloooud.com
 HOST,staging-notify.sec.miui.com
 HOST,stat.10jqka.com.cn
@@ -7426,6 +7435,8 @@ HOST,static.ads-twitter.com
 HOST,static.fancyapi.com
 HOST,statichf.shihuocdn.cn
 HOST,statics.woozooo.com
+HOST,stats-ipv6.jpush.cn
+HOST,stats.jpush.cn
 HOST,stats.wp.com
 HOST,statsigapi.net
 HOST,stg-data.ads.heytapmobi.com
@@ -7514,6 +7525,7 @@ HOST,tracking.intl.miui.com
 HOST,tracking.miui.com
 HOST,tracking.rus.miui.com
 HOST,tracklog.58.com
+HOST,tsis.jpush.cn
 HOST,tstatic.66mobi.com
 HOST,tuiguang.meitu.com
 HOST,tunion-api.m.taobao.com
@@ -7552,6 +7564,7 @@ HOST,upgrade-update.hismarttv.com
 HOST,ups.ksmobile.net
 HOST,uranus.jd.com
 HOST,us.l.qq.com
+HOST,user.jpush.cn
 HOST,usr-api.aiclk.com
 HOST,utoken.umeng.com
 HOST,v.110route.cn

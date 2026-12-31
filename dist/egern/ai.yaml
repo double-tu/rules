@@ -4,6 +4,7 @@
 domain_suffix_set:
   - 302.ai
   - abtestvm-sg.bytedance.com
+  - acestudio.ai
   - agentclientprotocol.com
   - ai.azure.com
   - ai.cloudflare.com
@@ -14,6 +15,7 @@ domain_suffix_set:
   - aidemos.meta.com
   - aihubmix.com
   - aiva.ai
+  - akool.com
   - algolia.net
   - ampcode.com
   - ampworkers.com
@@ -27,7 +29,9 @@ domain_suffix_set:
   - api.microsoftapp.net
   - api.statsig.com
   - apps.mzstatic.com
+  - arcads.ai
   - arena.ai
+  - arpeggi.io
   - artificialanalysis.ai
   - atmeta.com
   - augmentcode.com
@@ -39,8 +43,11 @@ domain_suffix_set:
   - bfl.ai
   - bing-shopping.microsoft-falcon.io
   - bolt.new
+  - boomy.com
   - bytegate-sg.byteintlapi.com
   - byteoversea.com
+  - captions-cdn.xyz
+  - captions.ai
   - cartesia.ai
   - cdn-luma.com
   - cerebras.ai
@@ -92,6 +99,7 @@ domain_suffix_set:
   - copilot.com
   - copilot.microsoft.com
   - coze.com
+  - creatify.ai
   - crewai.com
   - crixet.com
   - cursor-cdn.com
@@ -100,6 +108,7 @@ domain_suffix_set:
   - cursorapi.com
   - cursorvm.com
   - customvoice.api.speech.microsoft.com
+  - d-id.com
   - deepgram.com
   - deepinfra.com
   - deepwiki.com
@@ -137,6 +146,8 @@ domain_suffix_set:
   - firefly.adobe.io
   - fireworks.ai
   - fish.audio
+  - flora.ai
+  - florafauna.ai
   - flova.ai
   - flowmusic.app
   - g.ai
@@ -160,6 +171,7 @@ domain_suffix_set:
   - hailuoai.video
   - happyhorse.com
   - happywan.com
+  - hedra.com
   - hermes-agent.nousresearch.com
   - heygen.ai
   - heygen.com
@@ -182,6 +194,8 @@ domain_suffix_set:
   - kilo.codes
   - kimi.ai
   - kiro.dev
+  - kits.ai
+  - kitsstorage.com
   - kling.ai
   - krea.ai
   - langchain.com
@@ -217,6 +231,7 @@ domain_suffix_set:
   - metaaivm.com
   - midjourney.com
   - minimax.io
+  - mirage.app
   - mistral.ai
   - modelcontextprotocol.com
   - modelcontextprotocol.io
@@ -224,6 +239,7 @@ domain_suffix_set:
   - modelcontextprotocol.org
   - moonshot.ai
   - mozilla.ai
+  - mubert.com
   - mureka.ai
   - murf.ai
   - muse.ai
@@ -255,6 +271,7 @@ domain_suffix_set:
   - opencode.ai
   - openrouter.ai
   - openspec.dev
+  - opus.pro
   - otter.ai
   - oystermercury.top
   - perplexity.ai
@@ -266,6 +283,7 @@ domain_suffix_set:
   - plannotator.ai
   - poe.com
   - poecdn.net
+  - pollo.ai
   - pplx.ai
   - producer.ai
   - q.eu-central-1.amazonaws.com
@@ -285,6 +303,7 @@ domain_suffix_set:
   - replit.com
   - replit.dev
   - riffusion.com
+  - runninghub.ai
   - runway.com
   - runwayml.com
   - seaart.ai
@@ -311,6 +330,8 @@ domain_suffix_set:
   - starling.zijieapi.com
   - statsigapi.net
   - stripe.com
+  - submagic.co
+  - submagic.pro
   - suno.ai
   - suno.com
   - synthesia.io
@@ -320,6 +341,7 @@ domain_suffix_set:
   - talkai.info
   - tapnow.ai
   - tapnow.plus
+  - tdacestudio.com
   - themeforest.net
   - together.ai
   - together.xyz
@@ -350,6 +372,7 @@ domain_suffix_set:
   - voyageai.com
   - wan.video
   - wavespeed.ai
+  - weavy.ai
   - windsurf.build
   - windsurf.com
   - x.ai
@@ -384,6 +407,7 @@ domain_set:
   - ark-content-generation-ap-southeast-1.tos-ap-southeast-1.volces.com
   - ark-content-generation-v2-ap-southeast-1.tos-ap-southeast-1.volces.com
   - ark.ap-southeast.bytepluses.com
+  - arpeggi-prod-public.s3.us-west-2.amazonaws.com
   - assets.msn.com
   - aws-language-servers.us-east-1.amazonaws.com
   - aws-toolkit-language-servers.amazonaws.com
@@ -413,6 +437,10 @@ domain_set:
   - copilot.microsoft.com
   - copilotprodattachments.blob.core.windows.net
   - cp4.cloudflare.com
+  - d-id-animations-prod.s3.us-west-2.amazonaws.com
+  - d-id-clips-prod.s3.us-west-2.amazonaws.com
+  - d-id-public-bucket.s3.us-west-2.amazonaws.com
+  - d-id-talks-prod.s3.us-west-2.amazonaws.com
   - default.exp-tas.com
   - developer.meta.com
   - dnznrvs05pmza.cloudfront.net
@@ -472,6 +500,8 @@ domain_set:
   - prompt-to-audio.lovable.app
   - q-developer-integration.us-east-1.api.aws
   - r.bing.com
+  - rh-hk-canvas-files.xiaoyaoyou.com
+  - rh-hk-images.xiaoyaoyou.com
   - rum.browser-intake-datadoghq.com
   - runway-static-assets.s3.amazonaws.com
   - self.events.data.microsoft.com
@@ -492,6 +522,7 @@ domain_set:
   - tempfile.redpandaai.co
   - us-central1-speechifymobile.cloudfunctions.net
   - v16-cc.capcut.com
+  - weave.figma.com
   - workos.imgix.net
   - www.bing.com
   - www.clawhub.com
