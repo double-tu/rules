@@ -203,7 +203,6 @@ domain_suffix_set:
   - lcicat.org
   - lcicollections.org
   - leonardo.ai
-  - lf3-static.bytednsdoc.com
   - livekit.cloud
   - liveperson.net
   - llama.com
@@ -327,7 +326,6 @@ domain_suffix_set:
   - sso.amazonaws.com
   - stability.ai
   - stableaudio.com
-  - starling.zijieapi.com
   - statsigapi.net
   - stripe.com
   - submagic.co
@@ -349,6 +347,7 @@ domain_suffix_set:
   - topviewai.app
   - trae-api-sg.mchost.guru
   - trae.ai
+  - traecdn.ai
   - treblo.com
   - tripo3d.ai
   - tron-sg.bytelemon.com
@@ -375,6 +374,7 @@ domain_suffix_set:
   - weavy.ai
   - windsurf.build
   - windsurf.com
+  - workbuddy.ai
   - x.ai
   - you.com
   - youmind.ai

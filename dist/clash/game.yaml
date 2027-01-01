@@ -156,6 +156,7 @@ payload:
   - DOMAIN-SUFFIX,blzmedia-a.akamaihd.net
   - DOMAIN-SUFFIX,blznav.akamaized.net
   - DOMAIN-SUFFIX,blzstatic.cn
+  - DOMAIN-SUFFIX,blzstatic.com
   - DOMAIN-SUFFIX,bnet.163.com
   - DOMAIN-SUFFIX,bnetcmsus-a.akamaihd.net
   - DOMAIN-SUFFIX,bnetproduct-a.akamaihd.net
@@ -455,6 +456,7 @@ payload:
   - DOMAIN-SUFFIX,hycdn.cn
   - DOMAIN-SUFFIX,hycdn.com
   - DOMAIN-SUFFIX,hygxbgd.com
+  - DOMAIN-SUFFIX,hyhudong.com
   - DOMAIN-SUFFIX,hypergryph.cn
   - DOMAIN-SUFFIX,hypergryph.com
   - DOMAIN-SUFFIX,hypergryph.com.cn
@@ -581,6 +583,7 @@ payload:
   - DOMAIN-SUFFIX,maindown4399.com
   - DOMAIN-SUFFIX,majsoul-hk-client.cn-hongkong.log.aliyuncs.com
   - DOMAIN-SUFFIX,makearmanotwar.com
+  - DOMAIN-SUFFIX,manjuu.com
   - DOMAIN-SUFFIX,marioandluigidreamteam.com
   - DOMAIN-SUFFIX,mariobroswii.com
   - DOMAIN-SUFFIX,mariokart.cn
